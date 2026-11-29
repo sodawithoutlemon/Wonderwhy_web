@@ -1,95 +1,95 @@
 {
-  "day": "2026-11-26",
+  "day": "2026-11-29",
   "edition": "en",
   "items": [
     {
-      "category": "National",
-      "headline": "Macy’s Thanksgiving Day Parade postponed to Saturday",
-      "summary": "The Macy’s Thanksgiving Day Parade has been postponed because of expected severe weather.",
+      "category": "Entertainment",
+      "headline": "David Fincher says his Cliff Booth film could be his last",
+      "summary": "David Fincher says The Further Mis-Adventures of Cliff Booth could be his last movie.",
+      "sources": 3
+    },
+    {
+      "category": "Entertainment",
+      "headline": "Danny Trejo says he tried to leave Daily Wire’s pro-ICE film",
+      "summary": "Danny Trejo says he tried to leave “Pawn Shop,” a pro-ICE film from Ben Shapiro’s Daily Wire, but was told the company would sue him.",
       "sources": 3
     },
     {
       "category": "Sports",
-      "headline": "Russell calls Verstappen’s criticism after Las Vegas Grand Prix amusing",
-      "summary": "George Russell says he found Max Verstappen’s criticism of him after the Las Vegas Grand Prix “quite amusing.",
+      "headline": "Manchester City plans complaint over decisions in Arsenal match",
+      "summary": "Manchester City plans to file an official complaint over several key decisions in its match against Arsenal.",
       "sources": 2
     },
     {
       "category": "Sports",
-      "headline": "Oliver Bearman to continue with Haas in 2027",
-      "summary": "Britain's Oliver Bearman will continue racing for Haas in Formula 1 in 2027.",
-      "sources": 2
-    },
-    {
-      "category": "Entertainment",
-      "headline": "Constance Wang calls her portrayal in Netflix’s “The Altruists” stereotypical and racist",
-      "summary": "Former FTX chief operating officer Constance Wang criticized her portrayal in Netflix’s limited series “The Altruists.",
-      "sources": 2
-    },
-    {
-      "category": "Technology",
-      "headline": "FCC approves SpaceX plan for up to 1 million AI satellites",
-      "summary": "The Federal Communications Commission has approved SpaceX’s plan to deploy up to 1 million satellites equipped with AI chips.",
-      "sources": 2
-    },
-    {
-      "category": "Sports",
-      "headline": "Botham returns as Morgan-Williams prepares for first start",
-      "summary": "Wales will make 5 changes for its Nations Championship finale against Japan.",
+      "headline": "Wizards fire Brian Keefe 20 games into the season",
+      "summary": "The Washington Wizards fired head coach Brian Keefe 20 games into the 2026-27 NBA season.",
       "sources": 2
     },
     {
       "category": "World",
-      "headline": "North Korea expels Swiss diplomat amid dispute linked to children’s camp",
-      "summary": "North Korea has expelled a Swiss diplomat from Pyongyang. Al Jazeera says the dispute centers on the Songdowon International Children’s Camp, while BBC World describes it as a sanctions row.",
+      "headline": "Costa Rica bars Francesca Albanese from entering the country",
+      "summary": "Costa Rica stopped Francesca Albanese, the United Nations Special Rapporteur on the Palestinian territories, from entering the country.",
+      "sources": 2
+    },
+    {
+      "category": "Sports",
+      "headline": "Everton and Liverpool players rated after Premier League match",
+      "summary": "Everton and Liverpool met in a Premier League match, followed by player ratings for both teams.",
+      "sources": 2
+    },
+    {
+      "category": "World",
+      "headline": "Tribunal rejects Argentina’s bid to stop Falklands oil drilling",
+      "summary": "An international tribunal rejected Argentina’s request to halt an offshore oil project in waters around the Falkland Islands.",
+      "sources": 2
+    },
+    {
+      "category": "National",
+      "headline": "Macy's Thanksgiving Day Parade marches after weather delay",
+      "summary": "The Macy's Thanksgiving Day Parade took place in New York City after a weather delay.",
       "sources": 2
     },
     {
       "category": "Technology",
-      "headline": "Alienware Aurora priced at $1,900 in early Black Friday deal",
-      "summary": "An Alienware Aurora desktop is being offered for $1,900 as an early Black Friday deal.",
-      "sources": 2
+      "headline": "How to limit iPhone charging to 80%",
+      "summary": "Apple gives iPhone users options for limiting how much their phones charge.",
+      "sources": 1
     },
     {
-      "category": "Entertainment",
-      "headline": "Richard Hammond says he declined a BBC approach to return to Top Gear",
-      "summary": "Richard Hammond says the BBC approached him about returning to Top Gear as the motoring show prepares for a reboot.",
-      "sources": 2
+      "category": "Business",
+      "headline": "Buyer in their 70s asks whether to put son on BMW X1 title",
+      "summary": "A buyer in their 70s is preparing to purchase a new BMW X1. They are considering whether to put their only son on the title.",
+      "sources": 1
     },
     {
-      "category": "Entertainment",
-      "headline": "New book alleges Bob Iger got Disney employee pregnant during affair",
-      "summary": "A forthcoming biography of Bob Iger alleges that he got a Disney employee pregnant during an affair in the 1990s.",
-      "sources": 2
-    },
-    {
-      "category": "National",
-      "headline": "Thanksgiving travel disrupted by storms and heavy traffic",
-      "summary": "Thanksgiving travel is underway across the U. S.",
-      "sources": 2
-    },
-    {
-      "category": "Politics",
-      "headline": "Trump administration proposes tariffs on China, EU and other economies",
-      "summary": "The Trump administration is moving to raise tariffs on imports from China, the European Union, and other economies.",
-      "sources": 2
-    },
-    {
-      "category": "National",
-      "headline": "Steelers release Aaron Rodgers after he criticizes coach over benching",
-      "summary": "The Pittsburgh Steelers released quarterback Aaron Rodgers after benching him.",
-      "sources": 2
-    },
-    {
-      "category": "Science",
-      "headline": "Dragonflies eat insects and each other during autumn migrations",
-      "summary": "New research shows that dragonflies eat a range of insects, and sometimes each other, during their autumn migrations.",
+      "category": "Business",
+      "headline": "A stock-market bottom may be forming, but the Fed remains uncertain",
+      "summary": "A stock-market bottom may be taking shape, but the Federal Reserve remains a wild card.",
       "sources": 1
     },
     {
       "category": "Politics",
-      "headline": "Giving thanks for American progress can encourage hope",
-      "summary": "Giving thanks for American progress can help people adopt a more hopeful mindset.",
+      "headline": "Auchincloss says AI could lower health costs and support trade schools",
+      "summary": "Rep. Jake Auchincloss, a Democrat from Massachusetts, said Sunday that artificial intelligence could help lower medical costs and fund trade schools.",
+      "sources": 1
+    },
+    {
+      "category": "Business",
+      "headline": "After 58 years of marriage, one couple calls it “our” money",
+      "summary": "A MarketWatch commentary features someone who says they have been married for 58 years and considers the couple’s finances shared, not split into “his” and “hers.",
+      "sources": 1
+    },
+    {
+      "category": "Technology",
+      "headline": "Wired highlights recommended tech deals for Black Friday 2026",
+      "summary": "Wired is highlighting Black Friday 2026 deals on tech gadgets its editors recommend.",
+      "sources": 1
+    },
+    {
+      "category": "Technology",
+      "headline": "QuietOn 4 earbuds handle loud surroundings in India, but cost over $300",
+      "summary": "QuietOn 4 noise-canceling earbuds performed well in India’s loud surroundings, according to a review.",
       "sources": 1
     }
   ]

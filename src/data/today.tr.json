@@ -1,95 +1,95 @@
 {
-  "day": "2026-11-26",
+  "day": "2026-11-30",
   "edition": "tr",
   "items": [
     {
       "category": "Ekonomi",
-      "headline": "Türk Eximbank 740 milyon dolarlık sendikasyon kredisi sağladı",
-      "summary": "Türk Eximbank, 3 para biriminde toplam 740 milyon dolar tutarında sendikasyon kredisi sağladı.",
-      "sources": 3
+      "headline": "Vergi borçlarında tecil faizi yüzde 18’e düşürülüyor",
+      "summary": "Hazine ve Maliye Bakanlığı, vergi dairelerine olan borçların taksitlendirilmesinde tecil faiz oranını yıllık yüzde 29’dan yüzde 18’e indiriyor.",
+      "sources": 4
     },
     {
-      "category": "Gündem",
-      "headline": "Dışişleri Bakanlığı, Avrupa Parlamentosu kararını reddetti",
-      "summary": "Dışişleri Bakanlığı, Avrupa Parlamentosu Genel Kurulu’nda Türkiye ile Libya arasında imzalanan deniz yetki alanları mutabakatına ilişkin kabul edilen kararı reddetti.",
+      "category": "Ekonomi",
+      "headline": "Türkiye ekonomisinde 2027 için yüzde 3,5 büyüme beklentisi",
+      "summary": "UBP Başekonomisti Patrice Gautry, Türkiye ekonomisinin bu yıl yaklaşık yüzde 2,8 büyümesinin beklendiğini söyledi.",
       "sources": 3
     },
     {
       "category": "Ekonomi",
-      "headline": "Avrupa ve Borsa İstanbul günü düşüşle tamamladı",
-      "summary": "Avrupa borsaları haftanın 3. işlem gününü düşüşle kapattı.",
+      "headline": "Tapuda Güvenli Ödeme Sistemi 1 Aralık'ta zorunlu oluyor",
+      "summary": "Ticaret Bakanlığının taşınmaz satışlarında kullanılmak üzere geliştirdiği Güvenli Ödeme Sistemi, 1 Aralık'tan itibaren zorunlu hale gelecek.",
       "sources": 3
-    },
-    {
-      "category": "Gündem",
-      "headline": "Erdoğan, Halife Hafter’i kabul etti",
-      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Libya Ulusal Ordusu Genel Komutanı Halife Hafter’i Ankara’da kabul etti.",
-      "sources": 3
-    },
-    {
-      "category": "Ekonomi",
-      "headline": "Küresel piyasalar ABD verilerini bekliyor",
-      "summary": "Küresel piyasalarda bugün açıklanacak ABD verileri izleniyor.",
-      "sources": 3
-    },
-    {
-      "category": "Gündem",
-      "headline": "HSK kararnamesiyle 957 hâkim ve savcının görev yeri değişti",
-      "summary": "Hakimler ve Savcılar Kurulu, mazeret kararnamesiyle 957 hâkim ve Cumhuriyet savcısının görev yerini değiştirdi.",
-      "sources": 3
-    },
-    {
-      "category": "Teknoloji",
-      "headline": "Apple, macOS çalıştıran iPad'leri şirket içinde test ediyor",
-      "summary": "Apple, macOS işletim sistemiyle çalışan iPad'leri şirket içinde test ediyor.",
-      "sources": 2
     },
     {
       "category": "Bilim",
-      "headline": "Hubble, Roman teleskobu için Samanyolu’nu inceliyor",
-      "summary": "NASA’nın Hubble Uzay Teleskobu, Samanyolu’nun merkezine yakın yıldızlarla dolu bir bölgeyi görüntüledi.",
-      "sources": 2
-    },
-    {
-      "category": "Magazin",
-      "headline": "Ufuk Beydemir ve Sharon Kovacs’ın kızları dünyaya geldi",
-      "summary": "Şarkıcı Ufuk Beydemir ve Hollandalı sevgilisi Sharon Kovacs, kız bebeklerini kucaklarına aldı.",
-      "sources": 2
-    },
-    {
-      "category": "Sağlık",
-      "headline": "Kezban Ezgi Algın, böbrek naklinin ardından Öğretmenler Günü’nü kutluyor",
-      "summary": "Genetik böbrek yetmezliği yaşayan İngilizce öğretmeni Kezban Ezgi Algın, zorlu diyaliz sürecine rağmen öğrencilerinden kopmadı.",
+      "headline": "HAVELSAN’dan 2 uzman NATO’nun bilim havuzuna seçildi",
+      "summary": "HAVELSAN bünyesinde çalışan 2 uzman, NATO Bilim ve Teknoloji Organizasyonunun uzman havuzuna seçildi.",
       "sources": 2
     },
     {
       "category": "Teknoloji",
-      "headline": "Goldgenie, Galaxy S26 Ultra ve Z Fold 8 Ultra'yı lüks kaplamalarla satışa çıkardı",
-      "summary": "Lüks kişiselleştirme şirketi Goldgenie, Samsung'un Galaxy S26 Ultra ve katlanabilir Z Fold 8 Ultra modellerini özel kaplamalarla satışa çıkardı.",
+      "headline": "Telegram, eski iOS kullanan iPhone sahiplerini uyardı",
+      "summary": "Telegram, eski iOS sürümlerini kullanan iPhone sahiplerine güvenlik uyarısı göndermeye başladı.",
       "sources": 2
     },
     {
       "category": "Teknoloji",
-      "headline": "Amazon ve Meta, Muse’un alışveriş erişimini yeniden açmayı görüşüyor",
-      "summary": "Amazon ve Meta, yapay zekâ asistanı Muse’un Amazon’un çevrimiçi pazarında alışveriş yapmasına izin verecek olası bir anlaşmayı görüşüyor.",
+      "headline": "Apple, iç ekranı çatlayan iPhone Duo’ları tamir edecek",
+      "summary": "Apple, iç ekranı çatlayan iPhone Duo modellerinde cihazı tamamen değiştirmek yerine tamir yoluna gidiyor.",
       "sources": 2
     },
     {
       "category": "Spor",
-      "headline": "Beşiktaş, Hapoel Beer-Sheva'yı Gürcistan'da ağırlayacak",
-      "summary": "Beşiktaş, UEFA Avrupa Ligi'nin 5. haftasında bugün Hapoel Beer-Sheva ile karşılaşacak.",
-      "sources": 2
+      "headline": "Manchester City, Arsenal maçındaki kararlar için resmi şikâyette bulunacak",
+      "summary": "Manchester City, Arsenal ile berabere kaldığı maçta verilen bazı önemli kararlar için resmi şikâyette bulunacak.",
+      "sources": 1
+    },
+    {
+      "category": "Sağlık",
+      "headline": "Bel ve boyun fıtığında kesi gerektirmeyen yöntemlerle aynı gün taburcu imkânı",
+      "summary": "Türk Algoloji Ağrı Derneği Başkanı Prof. Dr.",
+      "sources": 1
     },
     {
       "category": "Kültür",
-      "headline": "Laura van der Heijden ve Jâms Coleman’dan teselli arayan Fransız çello müziği",
-      "summary": "Çellist Laura van der Heijden ile piyanist Jâms Coleman, Chandos etiketiyle yayımlanan Lumière albümünde Fransız bestecilerin eserlerini yorumluyor.",
+      "headline": "Tom Gauld’dan 2026 Booker Ödülü üzerine karikatür",
+      "summary": "Tom Gauld, 2026 Booker Ödülü’nü konu alan bir karikatür hazırladı.",
+      "sources": 1
+    },
+    {
+      "category": "Spor",
+      "headline": "İşitme engelli genç güreşçiler serbest stilde de Avrupa şampiyonu",
+      "summary": "Avrupa İşitme Engelliler Güreş Şampiyonası'nda Türkiye'nin 17 ve 20 yaş altı milli takımları serbest stilde de Avrupa şampiyonu oldu.",
+      "sources": 1
+    },
+    {
+      "category": "Kültür",
+      "headline": "“Nils ve Uçan Kaz Bulutların Ötesinde” filminin galası yapıldı",
+      "summary": "TRT ortak yapımı animasyon filmi “Nils ve Uçan Kaz Bulutların Ötesinde” için İstanbul’daki Biletinial Torun Center Sinemaları’nda gala düzenlendi.",
+      "sources": 1
+    },
+    {
+      "category": "Magazin",
+      "headline": "Lilya İrem Salman’ın evinde yangın çıktı",
+      "summary": "Oyuncu Lilya İrem Salman’ın evinde yangın çıktı. Habertürk Magazin’in aktardığı bilgiye göre yangına, evde patlayan bir mum neden oldu.",
+      "sources": 1
+    },
+    {
+      "category": "Sağlık",
+      "headline": "BioNTech’in kurucuları kanser araştırmaları için Arife’yi kurmaya hazırlanıyor",
+      "summary": "BioNTech’in kurucuları Uğur Şahin ve Özlem Türeci, kanser tedavileri ve araştırmalarına odaklanacak yeni bir şirket kurmaya hazırlanıyor.",
       "sources": 1
     },
     {
       "category": "Bilim",
-      "headline": "İskandinavya’daki kaya oymaları av alanlarını göstermiş olabilir",
-      "summary": "Yaklaşık MÖ 9000 ile MÖ 4000 arasında, eski İskandinavya’da yaşayan insanlar kayalıklara büyük hayvan figürleri oydu.",
+      "headline": "Cygnus XL, Uluslararası Uzay İstasyonu’na kargo taşıyor",
+      "summary": "NASA’nın Northrop Grumman CRS-25 ikmal görevi başarıyla fırlatıldı.",
+      "sources": 1
+    },
+    {
+      "category": "Dünya",
+      "headline": "Cuma gününden bu yana yaklaşık 2.000 göçmen Girit’e ulaştı",
+      "summary": "Yunan yetkililere göre, cuma gününden bu yana yaklaşık 2. 000 göçmen tekneyle Girit’e ulaştı.",
       "sources": 1
     }
   ]

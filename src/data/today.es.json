@@ -1,95 +1,95 @@
 {
-  "day": "2026-11-26",
+  "day": "2026-11-29",
   "edition": "es",
   "items": [
     {
-      "category": "Economía",
-      "headline": "El Corte Inglés aprueba un plan de inversión de 5.000 millones hasta 2032",
-      "summary": "El Corte Inglés ha aprobado un nuevo plan estratégico para el periodo 2027-2032, con una inversión de hasta 5.",
+      "category": "Deportes",
+      "headline": "España e Italia disputan la final de la Copa Davis en Bolonia",
+      "summary": "España e Italia disputan hoy, 29 de noviembre, la final de la Copa Davis en Bolonia.",
       "sources": 3
     },
     {
       "category": "Deportes",
-      "headline": "España inicia ante Austria los cuartos de final de la Copa Davis",
-      "summary": "España y Austria disputan en Bolonia los cuartos de final de la Copa Davis.",
-      "sources": 3
-    },
-    {
-      "category": "Gente",
-      "headline": "Un gran jurado imputa al padre de Meghan Markle por posesión de pornografía infantil",
-      "summary": "Un gran jurado de Estados Unidos ha imputado a Thomas Markle, padre de Meghan Markle, por 2 delitos de posesión de pornografía infantil.",
-      "sources": 3
-    },
-    {
-      "category": "Deportes",
-      "headline": "BMW entrega coches a la plantilla del Real Madrid",
-      "summary": "La primera plantilla del Real Madrid ha recibido sus nuevos coches oficiales de BMW en un acto celebrado en el Bernabéu.",
+      "headline": "Marc Márquez pone fin a su carrera y deja una huella imborrable",
+      "summary": "Marc Márquez se baja definitivamente de la moto, según Mundo Deportivo.",
       "sources": 2
     },
     {
       "category": "Deportes",
-      "headline": "Alonso se pregunta si se está perdiendo momentos importantes como padre",
-      "summary": "Fernando Alonso ha hablado sobre la paternidad en una conversación con Aston Martin.",
-      "sources": 2
-    },
-    {
-      "category": "Nacional",
-      "headline": "Sánchez defiende incentivos fiscales para propietarios frente al enfoque de sus socios de izquierda",
-      "summary": "Pedro Sánchez defiende ofrecer incentivos fiscales a los propietarios, frente al enfoque que califica de «punitivismo» de sus socios de izquierda.",
-      "sources": 2
-    },
-    {
-      "category": "Tecnología",
-      "headline": "WhatsApp ya permite programar mensajes hasta 14 días antes",
-      "summary": "WhatsApp ya permite programar mensajes para que se envíen más tarde, tanto en chats individuales como en grupos.",
-      "sources": 2
-    },
-    {
-      "category": "Salud",
-      "headline": "El Gobierno restringe los sabores y aromas de los cigarrillos electrónicos",
-      "summary": "El Gobierno ha aprobado un Real Decreto que restringe los sabores y aromas de los cigarrillos electrónicos.",
-      "sources": 2
-    },
-    {
-      "category": "Economía",
-      "headline": "Isidro Fainé deja la presidencia de la Fundación CEDE y Ramón Adell le relevará",
-      "summary": "Isidro Fainé deja la presidencia de la Fundación CEDE. Le sustituirá Ramón Adell, actual vicepresidente de la entidad.",
+      "headline": "Flick teme que De Jong se haya lesionado tras la goleada al Deportivo",
+      "summary": "El Barcelona goleó al Deportivo en Riazor y amplió a 6 puntos su ventaja sobre el Real Madrid.",
       "sources": 2
     },
     {
       "category": "Gente",
-      "headline": "Eva González y Nacho muestran su relación en Sevilla",
-      "summary": "Eva González y su novio Nacho se dejaron ver juntos en Sevilla, con besos apasionados.",
+      "headline": "Keanu Reeves y Alexandra Grant pasan el fin de semana en Valencia",
+      "summary": "Keanu Reeves y su pareja, la artista Alexandra Grant, han viajado a Valencia y han disfrutado allí de un fin de semana.",
       "sources": 2
     },
     {
-      "category": "Economía",
-      "headline": "El BOE convoca 14.373 plazas para la Administración General del Estado",
-      "summary": "El Boletín Oficial del Estado ha publicado la convocatoria de 14.",
-      "sources": 2
-    },
-    {
-      "category": "Nacional",
-      "headline": "El Frente Amplio suma 450 apoyos del mundo de la cultura",
-      "summary": "El Frente Amplio ha anunciado 450 nuevas adhesiones a un manifiesto de apoyo a su candidatura.",
+      "category": "Internacional",
+      "headline": "Un dron paraliza durante dos horas y media los vuelos en Colonia-Bonn",
+      "summary": "El aeropuerto alemán de Colonia-Bonn suspendió durante unas dos horas y media todos los despegues y aterrizajes tras detectar un dron en el espacio aéreo de sus instalaciones.",
       "sources": 2
     },
     {
       "category": "Cultura",
-      "headline": "Fincher y Tarantino dividen opiniones con Las nuevas desventuras de Cliff Booth",
-      "summary": "Las nuevas desventuras de Cliff Booth reúne a David Fincher, Quentin Tarantino y Brad Pitt, pero las valoraciones sobre la película son muy distintas.",
-      "sources": 2
+      "headline": "La fantasía de las secuelas que nunca llegan",
+      "summary": "Una reflexión de El Mundo Cultura defiende que, a veces, es mejor quedarse con la ilusión de una secuela que enfrentarse a su resultado.",
+      "sources": 1
     },
     {
-      "category": "Tecnología",
-      "headline": "Silvio Garattini explica cómo organiza su alimentación a los 98 años",
-      "summary": "Silvio Garattini, oncólogo y farmacólogo italiano de 98 años, sigue activo en la investigación y cuenta que come poco.",
+      "category": "Salud",
+      "headline": "El 51% de las personas con discapacidad teme sesgos de la IA en la selección",
+      "summary": "El 51% de las personas con discapacidad teme que la inteligencia artificial genere nuevas formas de exclusión o sesgo en los procesos de selección de personal.",
       "sources": 1
     },
     {
       "category": "Política",
-      "headline": "Larry Fink sitúa a España ante un gran ciclo de inversión",
-      "summary": "Larry Fink, presidente y consejero delegado de BlackRock, ha señalado a España como un mercado estratégico ante un posible gran ciclo de inversión.",
+      "headline": "VersedIA nace para preservar las historias familiares",
+      "summary": "Ignasi Tormo impulsó VersedIA después de ver cómo su abuela intentaba escribir su biografía.",
+      "sources": 1
+    },
+    {
+      "category": "Economía",
+      "headline": "Cos se sumaría a Ribera y Calviño en puestos clave de la economía europea",
+      "summary": "El próximo nombramiento de Cos al frente del Banco Central Europeo se sumaría a la presencia de Teresa Ribera en la Comisión Europea y de Nadia Calviño en el Banco Europeo de Inversiones.",
+      "sources": 1
+    },
+    {
+      "category": "Salud",
+      "headline": "El tabaco podría ayudar a abaratar tratamientos contra el cáncer",
+      "summary": "Investigadores de la Universidad de Copenhague han descifrado la fórmula biológica para producir paclitaxel, un medicamento utilizado contra el cáncer de mama, ovario y pulmón.",
+      "sources": 1
+    },
+    {
+      "category": "Ciencia",
+      "headline": "Un fósil de Alabama muestra que los escorpiones tenían una anatomía moderna hace 319 millones de años",
+      "summary": "Un pequeño fósil hallado en una mina de Alabama indica que los escorpiones ya tenían una anatomía sorprendentemente moderna hace unos 319 millones de años.",
+      "sources": 1
+    },
+    {
+      "category": "Nacional",
+      "headline": "La genealogía gana adeptos en España gracias a las herramientas digitales",
+      "summary": "La genealogía vive un momento de auge en España y atrae cada vez a más personas, también jóvenes.",
+      "sources": 1
+    },
+    {
+      "category": "Ciencia",
+      "headline": "Hallan monedas de Roma, Alejandría y Lyon en una necrópolis romana de Málaga",
+      "summary": "Las obras de la red de transporte bajo la calle Hilera, en Málaga, han permitido estudiar una gran necrópolis romana.",
+      "sources": 1
+    },
+    {
+      "category": "Gente",
+      "headline": "Un medio asegura que Putin mantiene una relación con Wendi Deng",
+      "summary": "Una publicación estadounidense asegura que Wendi Deng, exmujer del magnate Rupert Murdoch, mantiene una relación «seria» con el presidente ruso, Vladimir Putin.",
+      "sources": 1
+    },
+    {
+      "category": "Ciencia",
+      "headline": "Un diente fósil de Portugal revela cómo cortaban la carne algunos dinosaurios",
+      "summary": "Un experimento con una réplica de un diente fósil hallado en Portugal ha mostrado cómo algunos dinosaurios carnívoros podían cortar la carne con menos esfuerzo.",
       "sources": 1
     }
   ]

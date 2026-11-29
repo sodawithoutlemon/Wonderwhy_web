@@ -1,96 +1,96 @@
 {
-  "day": "2026-11-26",
+  "day": "2026-11-29",
   "edition": "de",
   "items": [
     {
       "category": "Topthemen",
-      "headline": "Pablo Hernández de Cos soll EZB-Präsident werden",
-      "summary": "Pablo Hernández de Cos soll neuer Präsident der Europäischen Zentralbank werden.",
-      "sources": 4
+      "headline": "Union Berlin trennt sich von Trainer Mauro Lustrinelli",
+      "summary": "Der 1. FC Union hat sich mit sofortiger Wirkung von Cheftrainer Mauro Lustrinelli getrennt.",
+      "sources": 3
+    },
+    {
+      "category": "Politik",
+      "headline": "Streit um Schweitzers Rentenpläne flammt wieder auf",
+      "summary": "Die Union verlangt Änderungen am Rentenentwurf von Arbeitsminister Alexander Schweitzer.",
+      "sources": 2
     },
     {
       "category": "Sport",
-      "headline": "Jannik Sinner sagt für Australian Open 2027 ab",
-      "summary": "Jannik Sinner wird bei den Australian Open 2027 nicht antreten.",
-      "sources": 3
+      "headline": "Viktoria Köln gewinnt Derby gegen Fortuna mit 4:1",
+      "summary": "Viktoria Köln hat das Kölner Derby gegen Fortuna Köln mit 4:1 gewonnen und damit die Tabellenführung behauptet.",
+      "sources": 2
     },
     {
-      "category": "Topthemen",
-      "headline": "Stuttgart verliert 0:2 bei Inter Mailand",
-      "summary": "Der VfB Stuttgart hat in der Champions League bei Inter Mailand mit 0:2 verloren.",
-      "sources": 3
-    },
-    {
-      "category": "Topthemen",
-      "headline": "SpaceX darf bis zu 1 Million Satelliten für KI-Rechenzentren starten",
-      "summary": "Die USA haben SpaceX erlaubt, bis zu 1 Million Satelliten für Rechenzentren mit künstlicher Intelligenz ins All zu bringen.",
-      "sources": 3
-    },
-    {
-      "category": "Wirtschaft",
-      "headline": "Deutsche Wirtschaft wächst im dritten Quartal nur um 0,1 Prozent",
-      "summary": "Die deutsche Wirtschaft ist im dritten Quartal nur um 0,1 Prozent gewachsen.",
-      "sources": 3
+      "category": "Sport",
+      "headline": "Jahn Regensburg gastiert zum Bayern-Duell in Ingolstadt",
+      "summary": "Jahn Regensburg tritt am Sonntagabend beim FC Ingolstadt an.",
+      "sources": 2
     },
     {
       "category": "Leute",
-      "headline": "Veruschka, Deutschlands erstes Supermodel, ist mit 87 Jahren gestorben",
-      "summary": "Veruschka ist im Alter von 87 Jahren gestorben. Die als Vera Lehndorff bekannte Deutsche galt als erstes deutsches Supermodel.",
-      "sources": 3
-    },
-    {
-      "category": "Sport",
-      "headline": "Andreas Wolff verlässt den THW Kiel",
-      "summary": "Handball-Nationaltorhüter Andreas Wolff und der THW Kiel gehen nach der laufenden Vertragsvereinbarung getrennte Wege.",
-      "sources": 2
-    },
-    {
-      "category": "Politik",
-      "headline": "CDU-Abgeordnete Saskia Ludwig will dem Haushalt nicht zustimmen",
-      "summary": "Die CDU-Abgeordnete Saskia Ludwig will dem Bundeshaushalt nicht zustimmen.",
+      "headline": "Pia Tillmann und Zico Banach erwarten erneut ein Kind",
+      "summary": "Pia Tillmann und Zico Banach werden wieder Eltern. Das Paar hatte im Frühjahr ein ungeborenes Kind verloren.",
       "sources": 2
     },
     {
       "category": "Sport",
-      "headline": "Deutschland scheitert im Davis Cup an Großbritannien",
-      "summary": "Deutschlands Traum vom ersten Davis-Cup-Sieg seit 33 Jahren ist geplatzt.",
+      "headline": "Sindarov gewinnt die 5. Partie gegen Gukesh",
+      "summary": "Nach 4 Remis hat Herausforderer Sindarov die 5. Partie der Schach-Weltmeisterschaft gegen Gukesh gewonnen.",
+      "sources": 2
+    },
+    {
+      "category": "Leute",
+      "headline": "Prinz Harry soll König Charles in Schottland getroffen haben",
+      "summary": "Prinz Harry soll seinen Vater, König Charles, heimlich in Schottland getroffen haben.",
+      "sources": 2
+    },
+    {
+      "category": "Wirtschaft",
+      "headline": "Umweltminister plädiert für einen Umbau des Rheins",
+      "summary": "Umweltminister Schneider spricht sich für einen Umbau des Rheins aus.",
+      "sources": 2
+    },
+    {
+      "category": "Leute",
+      "headline": "Spitzenkoch Juan Amador stirbt in Wien",
+      "summary": "Der Spitzenkoch Juan Amador ist in Wien gestorben. Er wurde 57 Jahre alt und starb wenige Tage vor seinem 58.",
+      "sources": 2
+    },
+    {
+      "category": "Topthemen",
+      "headline": "Freiburg und Leipzig spielen 2:2",
+      "summary": "Der SC Freiburg und RB Leipzig haben sich in der Bundesliga 2:2 getrennt.",
+      "sources": 2
+    },
+    {
+      "category": "Topthemen",
+      "headline": "Netanjahu und Eisenkot erzielen keine Einigung",
+      "summary": "Die Regierungsbildung in Israel stockt. Ministerpräsident Netanjahu und Oppositionsführer Eisenkot haben bei einem Treffen keine Einigung erzielt.",
       "sources": 2
     },
     {
       "category": "Politik",
-      "headline": "Unionspolitiker schlagen Kompromiss im Rentenstreit vor",
-      "summary": "Im Streit um die Rente schlagen Unionspolitiker einen Kompromiss vor.",
+      "headline": "Fabio de Masi wirbt für mehr Spielraum bei AfD-Zusammenarbeit",
+      "summary": "Das Bündnis Sahra Wagenknecht berät an diesem Wochenende in Dresden über seinen künftigen Kurs.",
+      "sources": 2
+    },
+    {
+      "category": "Politik",
+      "headline": "BSW lehnt schärfere Abgrenzung von der AfD ab",
+      "summary": "Beim Bundesparteitag hat das BSW einen Antrag auf eine schärfere Abgrenzung von der AfD abgelehnt.",
       "sources": 2
     },
     {
       "category": "Technik",
-      "headline": "Suzuki zeigt elektrischen Ignis, Marktstart in Europa für Sommer 2027 geplant",
-      "summary": "Suzuki hat den elektrischen Ignis vorgestellt. Er soll der erste vollelektrische Kleinstwagen der Marke werden.",
-      "sources": 2
+      "headline": "Gratis-App bringt Retro-Designs auf den Mac",
+      "summary": "Eine kostenlose App lässt den Mac im Stil älterer Betriebssysteme erscheinen.",
+      "sources": 1
     },
     {
       "category": "Wissen",
-      "headline": "Junge Erwachsene haben seltener Sex",
-      "summary": "Junge Erwachsene werden zunehmend seltener mit anderen intim.",
-      "sources": 2
-    },
-    {
-      "category": "Wirtschaft",
-      "headline": "Unicredit-Chef Orcel will Aufsichtsratschef der Commerzbank werden",
-      "summary": "Unicredit treibt die geplante Übernahme der Commerzbank voran.",
-      "sources": 2
-    },
-    {
-      "category": "Kultur",
-      "headline": "Jensen Huang und die Zukunftswette auf KI",
-      "summary": "Jensen Huang, der Chef von Nvidia, steht im Zentrum zweier sehr unterschiedlicher Deutungen.",
-      "sources": 2
-    },
-    {
-      "category": "Wirtschaft",
-      "headline": "Kartenzahlung überholt Bargeld erstmals in Geschäften",
-      "summary": "In der Eurozone zahlen Menschen in Geschäften inzwischen häufiger mit Karte als mit Scheinen und Münzen.",
-      "sources": 2
+      "headline": "Zunge reinigen ist ohne Mundgeruch nicht nötig",
+      "summary": "Zähneputzen gehört für viele Menschen zum Alltag. Die Zunge zu reinigen, ist weniger selbstverständlich.",
+      "sources": 1
     }
   ]
 }
