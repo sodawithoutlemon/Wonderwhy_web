@@ -10,15 +10,39 @@
     },
     {
       "category": "Ekonomi",
-      "headline": "Türkiye ekonomisinde 2027 için yüzde 3,5 büyüme beklentisi",
-      "summary": "UBP Başekonomisti Patrice Gautry, Türkiye ekonomisinin bu yıl yaklaşık yüzde 2,8 büyümesinin beklendiğini söyledi.",
+      "headline": "Türkiye’nin ekim ihracatı yüzde 8 arttı, dış ticaret açığı geriledi",
+      "summary": "Türkiye’nin ihracatı ekimde, geçen yılın aynı ayına göre yüzde 8 artarak 25 milyar 874 milyon dolara ulaştı.",
+      "sources": 4
+    },
+    {
+      "category": "Gündem",
+      "headline": "Göktaş, Özel’in diploma açıklamalarına yanıt verdi",
+      "summary": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Özgür Özel’in diplomasına ilişkin açıklamalarına yanıt verdi.",
       "sources": 3
     },
     {
       "category": "Ekonomi",
-      "headline": "Tapuda Güvenli Ödeme Sistemi 1 Aralık'ta zorunlu oluyor",
-      "summary": "Ticaret Bakanlığının taşınmaz satışlarında kullanılmak üzere geliştirdiği Güvenli Ödeme Sistemi, 1 Aralık'tan itibaren zorunlu hale gelecek.",
+      "headline": "Kaan Gür: Sıkı finansal koşullar bankacılığı zorlaştırdı",
+      "summary": "Akbank Genel Müdürü Kaan Gür, 2026 yılında küresel gelişmeler ve sıkı finansal koşulların bankacılık sektörünün faaliyet ortamını zorlaştırdığını söyledi.",
       "sources": 3
+    },
+    {
+      "category": "Teknoloji",
+      "headline": "Toyota, Highlander 9X’i 2027’nin ilk çeyreğinde tanıtacak",
+      "summary": "Toyota, ilk menzil uzatıcılı elektrikli modeli Highlander 9X’i 2027’nin ilk çeyreğinde tanıtacak.",
+      "sources": 2
+    },
+    {
+      "category": "Dünya",
+      "headline": "Musetti, İtalya’yı 4. üst üste Davis Cup şampiyonluğuna taşıdı",
+      "summary": "İtalya, Davis Cup’ta üst üste 4. şampiyonluğunu İspanya’yı yenerek kazandı.",
+      "sources": 2
+    },
+    {
+      "category": "Gündem",
+      "headline": "TBMM’de fon tasfiyesi ve sosyal güvenlik teklifi görüşülecek",
+      "summary": "Türkiye Büyük Millet Meclisi’nde yeni haftada yoğun bir gündem var.",
+      "sources": 2
     },
     {
       "category": "Bilim",
@@ -28,15 +52,33 @@
     },
     {
       "category": "Teknoloji",
-      "headline": "Telegram, eski iOS kullanan iPhone sahiplerini uyardı",
-      "summary": "Telegram, eski iOS sürümlerini kullanan iPhone sahiplerine güvenlik uyarısı göndermeye başladı.",
+      "headline": "Apple Music Replay 2026 kullanıma açıldı",
+      "summary": "Apple, 30 Kasım 2026’da Apple Music Replay 2026’yı kullanıma sundu.",
+      "sources": 2
+    },
+    {
+      "category": "Gündem",
+      "headline": "BUDO seferlerinde iptal sayısı 12 ile 14 arasında bildirildi",
+      "summary": "Bursa Deniz Otobüslerinin, olumsuz hava koşulları nedeniyle bazı seferleri iptal edildi.",
+      "sources": 2
+    },
+    {
+      "category": "Magazin",
+      "headline": "Yol Arkadaşım 3’ün ilk tanıtımı yayınlandı",
+      "summary": "İbrahim Büyükak ve Oğuzhan Koç’u yeniden buluşturan Yol Arkadaşım 3’ün ilk tanıtımı yayınlandı.",
       "sources": 2
     },
     {
       "category": "Teknoloji",
-      "headline": "Apple, iç ekranı çatlayan iPhone Duo’ları tamir edecek",
-      "summary": "Apple, iç ekranı çatlayan iPhone Duo modellerinde cihazı tamamen değiştirmek yerine tamir yoluna gidiyor.",
+      "headline": "WhatsApp, iOS 15.4 ve daha eski sürümlerde desteği kesti",
+      "summary": "WhatsApp, 30 Kasım itibarıyla iOS 15. 4 veya daha eski sürümleri kullanan iPhone’larda desteğini sonlandırdı.",
       "sources": 2
+    },
+    {
+      "category": "Spor",
+      "headline": "Arsenal, Premier Lig’de Manchester City ile karşılaşacak",
+      "summary": "Premier Lig’de pazar günü oynanacak önemli maçta Arsenal ile Manchester City karşı karşıya gelecek.",
+      "sources": 1
     },
     {
       "category": "Spor",
@@ -45,51 +87,9 @@
       "sources": 1
     },
     {
-      "category": "Sağlık",
-      "headline": "Bel ve boyun fıtığında kesi gerektirmeyen yöntemlerle aynı gün taburcu imkânı",
-      "summary": "Türk Algoloji Ağrı Derneği Başkanı Prof. Dr.",
-      "sources": 1
-    },
-    {
-      "category": "Kültür",
-      "headline": "Tom Gauld’dan 2026 Booker Ödülü üzerine karikatür",
-      "summary": "Tom Gauld, 2026 Booker Ödülü’nü konu alan bir karikatür hazırladı.",
-      "sources": 1
-    },
-    {
       "category": "Spor",
-      "headline": "İşitme engelli genç güreşçiler serbest stilde de Avrupa şampiyonu",
-      "summary": "Avrupa İşitme Engelliler Güreş Şampiyonası'nda Türkiye'nin 17 ve 20 yaş altı milli takımları serbest stilde de Avrupa şampiyonu oldu.",
-      "sources": 1
-    },
-    {
-      "category": "Kültür",
-      "headline": "“Nils ve Uçan Kaz Bulutların Ötesinde” filminin galası yapıldı",
-      "summary": "TRT ortak yapımı animasyon filmi “Nils ve Uçan Kaz Bulutların Ötesinde” için İstanbul’daki Biletinial Torun Center Sinemaları’nda gala düzenlendi.",
-      "sources": 1
-    },
-    {
-      "category": "Magazin",
-      "headline": "Lilya İrem Salman’ın evinde yangın çıktı",
-      "summary": "Oyuncu Lilya İrem Salman’ın evinde yangın çıktı. Habertürk Magazin’in aktardığı bilgiye göre yangına, evde patlayan bir mum neden oldu.",
-      "sources": 1
-    },
-    {
-      "category": "Sağlık",
-      "headline": "BioNTech’in kurucuları kanser araştırmaları için Arife’yi kurmaya hazırlanıyor",
-      "summary": "BioNTech’in kurucuları Uğur Şahin ve Özlem Türeci, kanser tedavileri ve araştırmalarına odaklanacak yeni bir şirket kurmaya hazırlanıyor.",
-      "sources": 1
-    },
-    {
-      "category": "Bilim",
-      "headline": "Cygnus XL, Uluslararası Uzay İstasyonu’na kargo taşıyor",
-      "summary": "NASA’nın Northrop Grumman CRS-25 ikmal görevi başarıyla fırlatıldı.",
-      "sources": 1
-    },
-    {
-      "category": "Dünya",
-      "headline": "Cuma gününden bu yana yaklaşık 2.000 göçmen Girit’e ulaştı",
-      "summary": "Yunan yetkililere göre, cuma gününden bu yana yaklaşık 2. 000 göçmen tekneyle Girit’e ulaştı.",
+      "headline": "Matt Weston’ın beklenmedik hayranı geleceğin kralı",
+      "summary": "Matt Weston, 2026’da Kış Olimpiyatları’nda 2 altın madalya kazandı ve çok sayıda yeni hayran edindi.",
       "sources": 1
     }
   ]

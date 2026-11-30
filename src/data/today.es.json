@@ -1,95 +1,95 @@
 {
-  "day": "2026-11-29",
+  "day": "2026-11-30",
   "edition": "es",
   "items": [
     {
-      "category": "Deportes",
-      "headline": "España e Italia disputan la final de la Copa Davis en Bolonia",
-      "summary": "España e Italia disputan hoy, 29 de noviembre, la final de la Copa Davis en Bolonia.",
-      "sources": 3
-    },
-    {
-      "category": "Deportes",
-      "headline": "Marc Márquez pone fin a su carrera y deja una huella imborrable",
-      "summary": "Marc Márquez se baja definitivamente de la moto, según Mundo Deportivo.",
+      "category": "Gente",
+      "headline": "Alejandra Rubio sorprende a Carlo Costanzia con una cena por su 34 cumpleaños",
+      "summary": "Alejandra Rubio sorprendió a Carlo Costanzia por su 34 cumpleaños con una cita a solas y una cena romántica.",
       "sources": 2
     },
     {
       "category": "Deportes",
-      "headline": "Flick teme que De Jong se haya lesionado tras la goleada al Deportivo",
-      "summary": "El Barcelona goleó al Deportivo en Riazor y amplió a 6 puntos su ventaja sobre el Real Madrid.",
+      "headline": "Fran Soto afirma que el CTA no tiene relación con el Real Madrid",
+      "summary": "Fran Soto, presidente del Comité Técnico de Árbitros, afirmó este lunes que el organismo no tiene actualmente relación con el Real Madrid.",
       "sources": 2
     },
     {
       "category": "Gente",
-      "headline": "Keanu Reeves y Alexandra Grant pasan el fin de semana en Valencia",
-      "summary": "Keanu Reeves y su pareja, la artista Alexandra Grant, han viajado a Valencia y han disfrutado allí de un fin de semana.",
+      "headline": "Amaia Montero agradece el apoyo de Leire Martínez ante las críticas",
+      "summary": "Amaia Montero ha agradecido públicamente el apoyo de Leire Martínez, su antecesora en La Oreja de Van Gogh.",
       "sources": 2
     },
     {
-      "category": "Internacional",
-      "headline": "Un dron paraliza durante dos horas y media los vuelos en Colonia-Bonn",
-      "summary": "El aeropuerto alemán de Colonia-Bonn suspendió durante unas dos horas y media todos los despegues y aterrizajes tras detectar un dron en el espacio aéreo de sus instalaciones.",
+      "category": "Deportes",
+      "headline": "Manu González se corona campeón de Moto2 tras resistir a Guevara",
+      "summary": "Manu González ya es campeón de Moto2. El piloto madrileño resistió la remontada de Izan Guevara y aseguró el título en el Gran Premio de Valencia, después de sufrir hasta la última curva.",
       "sources": 2
     },
     {
       "category": "Cultura",
-      "headline": "La fantasía de las secuelas que nunca llegan",
-      "summary": "Una reflexión de El Mundo Cultura defiende que, a veces, es mejor quedarse con la ilusión de una secuela que enfrentarse a su resultado.",
-      "sources": 1
+      "headline": "Entidades culturales piden un Ministerio de Cultura independiente y regular la IA",
+      "summary": "Entidades culturales han pedido al futuro Gobierno que mantenga un Ministerio de Cultura independiente y regule la inteligencia artificial.",
+      "sources": 2
+    },
+    {
+      "category": "Nacional",
+      "headline": "Feijóo pide respeto tras la dimisión de Sánchez y afirma que España pasa página",
+      "summary": "Alberto Núñez Feijóo, líder del Partido Popular, ha reaccionado a la dimisión de Pedro Sánchez pidiendo respeto.",
+      "sources": 2
+    },
+    {
+      "category": "Deportes",
+      "headline": "Marc Márquez, entre el adiós y una huella imborrable",
+      "summary": "Marc Márquez deja la moto, según Mundo Deportivo, que lo presenta como uno de los mejores deportistas del país.",
+      "sources": 2
+    },
+    {
+      "category": "Gente",
+      "headline": "Carlos III y el príncipe Harry se reunieron en privado en Balmoral",
+      "summary": "Carlos III y el príncipe Harry mantuvieron en Balmoral un encuentro privado el pasado octubre.",
+      "sources": 2
     },
     {
       "category": "Salud",
-      "headline": "El 51% de las personas con discapacidad teme sesgos de la IA en la selección",
-      "summary": "El 51% de las personas con discapacidad teme que la inteligencia artificial genere nuevas formas de exclusión o sesgo en los procesos de selección de personal.",
+      "headline": "El Infanta Elena aconseja consultar al alergólogo antes de retirar alimentos",
+      "summary": "El Hospital Universitario Infanta Elena recomienda consultar con un alergólogo si aparecen síntomas que podrían indicar una alergia alimentaria.",
       "sources": 1
     },
     {
       "category": "Política",
-      "headline": "VersedIA nace para preservar las historias familiares",
-      "summary": "Ignasi Tormo impulsó VersedIA después de ver cómo su abuela intentaba escribir su biografía.",
+      "headline": "Madrid probará drones para reforestar zonas de difícil acceso en Valdebebas",
+      "summary": "El Ayuntamiento de Madrid pondrá en marcha un proyecto piloto para sembrar con drones zonas degradadas y de difícil acceso del parque forestal de Valdebebas-Felipe VI.",
       "sources": 1
     },
     {
       "category": "Economía",
-      "headline": "Cos se sumaría a Ribera y Calviño en puestos clave de la economía europea",
-      "summary": "El próximo nombramiento de Cos al frente del Banco Central Europeo se sumaría a la presencia de Teresa Ribera en la Comisión Europea y de Nadia Calviño en el Banco Europeo de Inversiones.",
+      "headline": "El 54,8% de la población ya utiliza IA generativa",
+      "summary": "El 54,8% de la población ya utiliza inteligencia artificial generativa.",
       "sources": 1
     },
     {
-      "category": "Salud",
-      "headline": "El tabaco podría ayudar a abaratar tratamientos contra el cáncer",
-      "summary": "Investigadores de la Universidad de Copenhague han descifrado la fórmula biológica para producir paclitaxel, un medicamento utilizado contra el cáncer de mama, ovario y pulmón.",
+      "category": "Economía",
+      "headline": "SpaceX y Tesla negocian un intercambio de acciones para fusionarse",
+      "summary": "SpaceX y Tesla negocian un intercambio de acciones para integrar ambas compañías.",
       "sources": 1
     },
     {
-      "category": "Ciencia",
-      "headline": "Un fósil de Alabama muestra que los escorpiones tenían una anatomía moderna hace 319 millones de años",
-      "summary": "Un pequeño fósil hallado en una mina de Alabama indica que los escorpiones ya tenían una anatomía sorprendentemente moderna hace unos 319 millones de años.",
+      "category": "Economía",
+      "headline": "Lagarde pide a la UE una respuesta unida ante la competencia geoeconómica",
+      "summary": "Christine Lagarde se ha despedido de la Eurocámara con un llamamiento a la Unión Europea para que actúe unida ante la creciente competencia geoeconómica.",
       "sources": 1
     },
     {
-      "category": "Nacional",
-      "headline": "La genealogía gana adeptos en España gracias a las herramientas digitales",
-      "summary": "La genealogía vive un momento de auge en España y atrae cada vez a más personas, también jóvenes.",
-      "sources": 1
-    },
-    {
-      "category": "Ciencia",
-      "headline": "Hallan monedas de Roma, Alejandría y Lyon en una necrópolis romana de Málaga",
-      "summary": "Las obras de la red de transporte bajo la calle Hilera, en Málaga, han permitido estudiar una gran necrópolis romana.",
-      "sources": 1
-    },
-    {
-      "category": "Gente",
-      "headline": "Un medio asegura que Putin mantiene una relación con Wendi Deng",
-      "summary": "Una publicación estadounidense asegura que Wendi Deng, exmujer del magnate Rupert Murdoch, mantiene una relación «seria» con el presidente ruso, Vladimir Putin.",
+      "category": "Política",
+      "headline": "Feijóo pide pasar página tras el fin de Sánchez",
+      "summary": "La dirección del Partido Popular ha celebrado la marcha de Pedro Sánchez.",
       "sources": 1
     },
     {
       "category": "Ciencia",
-      "headline": "Un diente fósil de Portugal revela cómo cortaban la carne algunos dinosaurios",
-      "summary": "Un experimento con una réplica de un diente fósil hallado en Portugal ha mostrado cómo algunos dinosaurios carnívoros podían cortar la carne con menos esfuerzo.",
+      "headline": "Un análisis genético revela una anomalía extremadamente rara en una niña enterrada hace 1.600 años",
+      "summary": "En Perú, una niña enterrada hace 1. 600 años en una vasija padecía una anomalía genética extremadamente rara.",
       "sources": 1
     }
   ]
