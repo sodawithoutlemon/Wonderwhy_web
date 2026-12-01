@@ -1,95 +1,95 @@
 {
-  "day": "2026-11-30",
+  "day": "2026-12-01",
   "edition": "es",
   "items": [
     {
-      "category": "Gente",
-      "headline": "Alejandra Rubio sorprende a Carlo Costanzia con una cena por su 34 cumpleaños",
-      "summary": "Alejandra Rubio sorprendió a Carlo Costanzia por su 34 cumpleaños con una cita a solas y una cena romántica.",
-      "sources": 2
-    },
-    {
       "category": "Deportes",
-      "headline": "Fran Soto afirma que el CTA no tiene relación con el Real Madrid",
-      "summary": "Fran Soto, presidente del Comité Técnico de Árbitros, afirmó este lunes que el organismo no tiene actualmente relación con el Real Madrid.",
-      "sources": 2
-    },
-    {
-      "category": "Gente",
-      "headline": "Amaia Montero agradece el apoyo de Leire Martínez ante las críticas",
-      "summary": "Amaia Montero ha agradecido públicamente el apoyo de Leire Martínez, su antecesora en La Oreja de Van Gogh.",
-      "sources": 2
-    },
-    {
-      "category": "Deportes",
-      "headline": "Manu González se corona campeón de Moto2 tras resistir a Guevara",
-      "summary": "Manu González ya es campeón de Moto2. El piloto madrileño resistió la remontada de Izan Guevara y aseguró el título en el Gran Premio de Valencia, después de sufrir hasta la última curva.",
-      "sources": 2
-    },
-    {
-      "category": "Cultura",
-      "headline": "Entidades culturales piden un Ministerio de Cultura independiente y regular la IA",
-      "summary": "Entidades culturales han pedido al futuro Gobierno que mantenga un Ministerio de Cultura independiente y regule la inteligencia artificial.",
-      "sources": 2
-    },
-    {
-      "category": "Nacional",
-      "headline": "Feijóo pide respeto tras la dimisión de Sánchez y afirma que España pasa página",
-      "summary": "Alberto Núñez Feijóo, líder del Partido Popular, ha reaccionado a la dimisión de Pedro Sánchez pidiendo respeto.",
-      "sources": 2
-    },
-    {
-      "category": "Deportes",
-      "headline": "Marc Márquez, entre el adiós y una huella imborrable",
-      "summary": "Marc Márquez deja la moto, según Mundo Deportivo, que lo presenta como uno de los mejores deportistas del país.",
-      "sources": 2
-    },
-    {
-      "category": "Gente",
-      "headline": "Carlos III y el príncipe Harry se reunieron en privado en Balmoral",
-      "summary": "Carlos III y el príncipe Harry mantuvieron en Balmoral un encuentro privado el pasado octubre.",
+      "headline": "El Oviedo de Raúl González deja escapar un 2-0 ante el Celta Fortuna",
+      "summary": "El Real Oviedo de Raúl González sigue sin ganar. El equipo azul se adelantó por 2-0 ante el Celta Fortuna, pero el filial vigués igualó el marcador en la recta final.",
       "sources": 2
     },
     {
       "category": "Salud",
-      "headline": "El Infanta Elena aconseja consultar al alergólogo antes de retirar alimentos",
-      "summary": "El Hospital Universitario Infanta Elena recomienda consultar con un alergólogo si aparecen síntomas que podrían indicar una alergia alimentaria.",
-      "sources": 1
+      "headline": "España financiará Mounjaro para tratar la diabetes",
+      "summary": "España financiará Mounjaro para pacientes con diabetes mayores de 10 años.",
+      "sources": 2
     },
     {
-      "category": "Política",
-      "headline": "Madrid probará drones para reforestar zonas de difícil acceso en Valdebebas",
-      "summary": "El Ayuntamiento de Madrid pondrá en marcha un proyecto piloto para sembrar con drones zonas degradadas y de difícil acceso del parque forestal de Valdebebas-Felipe VI.",
+      "category": "Deportes",
+      "headline": "La Euroliga propone ampliar la competición a 24 equipos en 2027-28",
+      "summary": "La Euroliga ha anunciado un formato propuesto para la temporada 2027-28 que ampliaría la competición de 20 a 24 equipos, repartidos en 2 conferencias.",
+      "sources": 2
+    },
+    {
+      "category": "Deportes",
+      "headline": "Cesc Fàbregas aclara sus palabras sobre las elecciones en España",
+      "summary": "Cesc Fàbregas ha publicado un comunicado para aclarar sus palabras sobre las elecciones generales en España.",
+      "sources": 2
+    },
+    {
+      "category": "Salud",
+      "headline": "España acuerda financiar Vyjuvek para la piel de mariposa",
+      "summary": "España ha acordado financiar Vyjuvek, una terapia génica tópica para la epidermólisis bullosa distrófica, conocida como piel de mariposa.",
+      "sources": 2
+    },
+    {
+      "category": "Cultura",
+      "headline": "Entidades culturales reclaman un Ministerio de Cultura independiente y regular la inteligencia artificial",
+      "summary": "Entidades culturales han pedido al futuro Gobierno que mantenga un Ministerio de Cultura independiente y regule el uso de la inteligencia artificial.",
+      "sources": 2
+    },
+    {
+      "category": "Nacional",
+      "headline": "Feijóo pide respeto y pasar página tras la dimisión de Sánchez",
+      "summary": "Alberto Núñez Feijóo ha pedido “respeto” tras la dimisión de Pedro Sánchez como secretario general del PSOE.",
+      "sources": 2
+    },
+    {
+      "category": "Tecnología",
+      "headline": "GABA Labs presenta una cerveza que busca imitar parte del efecto social del alcohol",
+      "summary": "GABA Labs ha presentado Gabyr, una cerveza concebida para imitar parte de la sensación social asociada al alcohol.",
       "sources": 1
     },
     {
       "category": "Economía",
-      "headline": "El 54,8% de la población ya utiliza IA generativa",
-      "summary": "El 54,8% de la población ya utiliza inteligencia artificial generativa.",
-      "sources": 1
-    },
-    {
-      "category": "Economía",
-      "headline": "SpaceX y Tesla negocian un intercambio de acciones para fusionarse",
-      "summary": "SpaceX y Tesla negocian un intercambio de acciones para integrar ambas compañías.",
-      "sources": 1
-    },
-    {
-      "category": "Economía",
-      "headline": "Lagarde pide a la UE una respuesta unida ante la competencia geoeconómica",
-      "summary": "Christine Lagarde se ha despedido de la Eurocámara con un llamamiento a la Unión Europea para que actúe unida ante la creciente competencia geoeconómica.",
-      "sources": 1
-    },
-    {
-      "category": "Política",
-      "headline": "Feijóo pide pasar página tras el fin de Sánchez",
-      "summary": "La dirección del Partido Popular ha celebrado la marcha de Pedro Sánchez.",
+      "headline": "Momoven impulsa el alquiler de motos en un sector marcado por el poco uso",
+      "summary": "Momoven lleva el alquiler al mundo de la moto, un sector tradicionalmente asociado a los puristas.",
       "sources": 1
     },
     {
       "category": "Ciencia",
-      "headline": "Un análisis genético revela una anomalía extremadamente rara en una niña enterrada hace 1.600 años",
-      "summary": "En Perú, una niña enterrada hace 1. 600 años en una vasija padecía una anomalía genética extremadamente rara.",
+      "headline": "Francis Halzen ideó IceCube, el telescopio que detectó neutrinos cósmicos",
+      "summary": "Francis Halzen, científico belga y ganador del Nobel de Física, ideó IceCube, un telescopio de un kilómetro cuadrado instalado bajo el hielo de la Antártida.",
+      "sources": 1
+    },
+    {
+      "category": "Economía",
+      "headline": "Una obra en Londres revive el debate económico entre Keynes y Hayek",
+      "summary": "Una obra teatral en Londres lleva al escenario la pugna intelectual entre John Maynard Keynes y Friedrich Hayek.",
+      "sources": 1
+    },
+    {
+      "category": "Gente",
+      "headline": "Un medio estadounidense vincula a Wendi Deng con Vladimir Putin",
+      "summary": "La revista estadounidense Us Weekly asegura que Wendi Deng, exmujer del magnate Rupert Murdoch, mantiene una relación seria con el presidente ruso, Vladimir Putin.",
+      "sources": 1
+    },
+    {
+      "category": "Política",
+      "headline": "Premian una herramienta de saliva para adelantar la detección del autismo",
+      "summary": "La Universidad Católica de Valencia ha premiado una investigación de Mireia Gómez Arderiu que propone detectar antes el trastorno del espectro autista mediante saliva.",
+      "sources": 1
+    },
+    {
+      "category": "Economía",
+      "headline": "Fly2Galicia cancela sus primeros vuelos antes de su estreno",
+      "summary": "Fly2Galicia ha cancelado sus primeros vuelos a pocas horas de empezar a operar.",
+      "sources": 1
+    },
+    {
+      "category": "Política",
+      "headline": "La salida de Sánchez dejaría a cientos de personas sin puesto",
+      "summary": "La dimisión de Pedro Sánchez de todos sus cargos orgánicos, tras una derrota parlamentaria, dejaría a centenares de personas en el limbo profesional.",
       "sources": 1
     }
   ]

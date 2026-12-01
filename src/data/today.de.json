@@ -1,13 +1,7 @@
 {
-  "day": "2026-11-30",
+  "day": "2026-12-01",
   "edition": "de",
   "items": [
-    {
-      "category": "Topthemen",
-      "headline": "Jess Thorup übernimmt Union Berlin",
-      "summary": "Jess Thorup ist neuer Cheftrainer des 1. FC Union Berlin.",
-      "sources": 3
-    },
     {
       "category": "Topthemen",
       "headline": "Inflation sinkt im November auf 2,6 Prozent",
@@ -15,81 +9,87 @@
       "sources": 3
     },
     {
+      "category": "Technik",
+      "headline": "Instagram und Facebook sollen illegale Inhalte leichter melden lassen",
+      "summary": "Meta kündigt Änderungen bei Instagram und Facebook an. Nutzer sollen dort künftig illegale Inhalte leichter melden können.",
+      "sources": 2
+    },
+    {
       "category": "Wirtschaft",
-      "headline": "Olaf Lies kritisiert Volkswagen im Tarifstreit",
-      "summary": "Niedersachsens Ministerpräsident Olaf Lies hat Volkswagen im Tarifstreit scharf kritisiert.",
+      "headline": "Importpreise steigen im Oktober um 12,2 Prozent",
+      "summary": "Importe sind für die deutsche Wirtschaft im Oktober deutlich teurer geworden.",
+      "sources": 2
+    },
+    {
+      "category": "Sport",
+      "headline": "Jess Thorup soll Union Berlin vor dem Abstieg retten",
+      "summary": "Union Berlin hat einen neuen Trainer: Jess Thorup übernimmt die Mannschaft nach dem Aus von Mauro Lustrinelli.",
       "sources": 2
     },
     {
       "category": "Leute",
-      "headline": "Marisa Burger verlässt nach 25 Jahren die „Rosenheim-Cops“",
+      "headline": "Marisa Burger verlässt die „Rosenheim-Cops“ nach 25 Jahren",
       "summary": "Marisa Burger verlässt die ZDF-Krimiserie „Rosenheim-Cops“. 25 Jahre lang spielte sie dort Miriam Stockl.",
       "sources": 2
     },
     {
-      "category": "Politik",
-      "headline": "FDP ändert Abgrenzung bei Abstimmungen mit der AfD",
-      "summary": "Die FDP hat ihren Umgang mit Abstimmungen geändert. Der Parteivorstand änderte den Abgrenzungsbeschluss.",
-      "sources": 2
-    },
-    {
-      "category": "Sport",
-      "headline": "Deutschland empfängt Polen in der WM-Qualifikation",
-      "summary": "Die deutsche Basketball-Nationalmannschaft spielt in Frankfurt gegen Polen.",
-      "sources": 2
-    },
-    {
-      "category": "Sport",
-      "headline": "Martin Schindler gewinnt die Players Championship Finals 2026",
-      "summary": "Martin Schindler hat die Players Championship Finals 2026 gewonnen.",
-      "sources": 2
-    },
-    {
-      "category": "Technik",
-      "headline": "Ausfall bei handyticket.de stört zahlreiche Fahrkarten-Apps",
-      "summary": "Der Betreiber von handyticket. de bestätigt eine Störung seiner Plattform.",
-      "sources": 2
-    },
-    {
-      "category": "Sport",
-      "headline": "Frauen-Bundesliga bleibt bei 14 Klubs ohne Playoffs",
-      "summary": "Die Frauen-Bundesliga ermittelt ihren Meister auch künftig ohne Playoffs.",
-      "sources": 2
-    },
-    {
-      "category": "Leute",
-      "headline": "Joachim Llambis Tochter Helena beginnt TV-Job in Spanien",
-      "summary": "Helena Llambi, die Tochter von „Let’s Dance“-Juror Joachim Llambi, steht erstmals vor der Kamera.",
+      "category": "Topthemen",
+      "headline": "Koalitionsberichte nennen unterschiedliche Streitpunkte",
+      "summary": "Zurückhaltung ist angebracht: Die Berichte nennen unterschiedliche Themen für die laufenden Gespräche der Koalition.",
       "sources": 2
     },
     {
       "category": "Leute",
       "headline": "Ikke Hüftgold verteidigt Heino nach Kritik an „Erika“",
-      "summary": "Heino steht wegen seines neuen Liedes „Erika“ in der Kritik.",
+      "summary": "Heinos neuer Song „Erika“ sorgt für Kritik, weil er ein altes Marschlied aus der NS-Zeit zitiert.",
+      "sources": 2
+    },
+    {
+      "category": "Leute",
+      "headline": "Carl Philip und Sofia teilen neues Foto ihrer Tochter Ines",
+      "summary": "Prinz Carl Philip und Prinzessin Sofia haben zum ersten Advent ein neues Foto ihrer jüngsten Tochter Prinzessin Ines veröffentlicht.",
       "sources": 2
     },
     {
       "category": "Topthemen",
-      "headline": "Sindarov gewinnt nach Fehler von Weltmeister Gukesh",
-      "summary": "Nach 4 Remis bei der Schach-Weltmeisterschaft hat der Herausforderer Javokhir Sindarov das erste Duell gewonnen.",
-      "sources": 2
-    },
-    {
-      "category": "Politik",
-      "headline": "Streit über Schweitzers Rentenpläne flammt erneut auf",
-      "summary": "Die Rentenpläne von Arbeitsminister Alexander Schweitzer sorgen in der Koalition für neuen Streit.",
+      "headline": "Isar Aerospace plant 100 Meter hohe Schwerlastrakete",
+      "summary": "Das bayerische Start-up Isar Aerospace will eine 100 Meter hohe Rakete für schwere Lasten bauen.",
       "sources": 2
     },
     {
       "category": "International",
-      "headline": "Zehntausende demonstrieren in Georgien für Europa",
-      "summary": "In Georgien sind am Wochenende Zehntausende Menschen auf die Straße gegangen.",
+      "headline": "Kim Jong Un reist zu Staatsbesuch nach China",
+      "summary": "Nordkoreas Machthaber Kim Jong Un wird zu einem offiziellen Staatsbesuch in China erwartet.",
       "sources": 2
+    },
+    {
+      "category": "Kultur",
+      "headline": "Evonik und Kulturkreis versteigern ihre Kunstsammlungen",
+      "summary": "Kunstsammlungen großer Unternehmen galten lange als Prestigeprojekte.",
+      "sources": 1
     },
     {
       "category": "Gesundheit",
       "headline": "PSA-Test und MRT könnten Prostatakrebsfrüherkennung verbessern",
-      "summary": "Eine Kombination aus PSA-Test und Magnetresonanztomografie könnte Männern zwischen 50 und 70 Jahren bei der Früherkennung von Prostatakrebs Vorteile bieten.",
+      "summary": "Eine Kombination aus PSA-Test und Magnetresonanztomografie könnte bei Männern zwischen 50 und 70 Jahren Vorteile haben.",
+      "sources": 1
+    },
+    {
+      "category": "Wissen",
+      "headline": "Solarpark ergänzt 75 Jahre altes Wasserkraftwerk in Portugal",
+      "summary": "In Portugal ist ein Hybridkraftwerk aus Wasserkraft und Solarenergie vollständig in Betrieb.",
+      "sources": 1
+    },
+    {
+      "category": "Wirtschaft",
+      "headline": "Ivy Bears sollen mit KI zur globalen Kindermarke werden",
+      "summary": "Die Vitaminbärchenmarke Ivy Bears erreicht 8 Millionen YouTube-Abonnenten.",
+      "sources": 1
+    },
+    {
+      "category": "Wirtschaft",
+      "headline": "Anthropic-KI findet theoretischen Ansatz zum Knacken komplexer Verfahren",
+      "summary": "Eine KI des Unternehmens Anthropic soll einen neuen theoretischen Ansatz gefunden haben, um komplexe mathematische Verfahren zu knacken.",
       "sources": 1
     }
   ]

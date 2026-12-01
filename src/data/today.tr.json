@@ -1,53 +1,53 @@
 {
-  "day": "2026-11-30",
+  "day": "2026-12-01",
   "edition": "tr",
   "items": [
     {
       "category": "Ekonomi",
-      "headline": "Vergi borçlarında tecil faizi yüzde 18’e düşürülüyor",
-      "summary": "Hazine ve Maliye Bakanlığı, vergi dairelerine olan borçların taksitlendirilmesinde tecil faiz oranını yıllık yüzde 29’dan yüzde 18’e indiriyor.",
+      "headline": "Türkiye'nin ekim ihracatı yüzde 8 arttı, dış ticaret açığı geriledi",
+      "summary": "Türkiye'nin ekim ayı ihracatı, geçen yılın aynı ayına göre yüzde 8 artarak 25 milyar 874 milyon dolara çıktı.",
       "sources": 4
     },
     {
       "category": "Ekonomi",
-      "headline": "Türkiye’nin ekim ihracatı yüzde 8 arttı, dış ticaret açığı geriledi",
-      "summary": "Türkiye’nin ihracatı ekimde, geçen yılın aynı ayına göre yüzde 8 artarak 25 milyar 874 milyon dolara ulaştı.",
-      "sources": 4
-    },
-    {
-      "category": "Gündem",
-      "headline": "Göktaş, Özel’in diploma açıklamalarına yanıt verdi",
-      "summary": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Özgür Özel’in diplomasına ilişkin açıklamalarına yanıt verdi.",
+      "headline": "BIST 100 günü yüzde 0,29 düşüşle tamamladı",
+      "summary": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,29 düşüşle 10.",
       "sources": 3
     },
     {
       "category": "Ekonomi",
-      "headline": "Kaan Gür: Sıkı finansal koşullar bankacılığı zorlaştırdı",
-      "summary": "Akbank Genel Müdürü Kaan Gür, 2026 yılında küresel gelişmeler ve sıkı finansal koşulların bankacılık sektörünün faaliyet ortamını zorlaştırdığını söyledi.",
+      "headline": "Koç Holding’de CEO değişikliği",
+      "summary": "Koç Holding’de 12 yıldır CEO olarak görev yapan Levent Çakıroğlu emekliye ayrılıyor.",
       "sources": 3
     },
     {
       "category": "Teknoloji",
-      "headline": "Toyota, Highlander 9X’i 2027’nin ilk çeyreğinde tanıtacak",
-      "summary": "Toyota, ilk menzil uzatıcılı elektrikli modeli Highlander 9X’i 2027’nin ilk çeyreğinde tanıtacak.",
-      "sources": 2
-    },
-    {
-      "category": "Dünya",
-      "headline": "Musetti, İtalya’yı 4. üst üste Davis Cup şampiyonluğuna taşıdı",
-      "summary": "İtalya, Davis Cup’ta üst üste 4. şampiyonluğunu İspanya’yı yenerek kazandı.",
-      "sources": 2
+      "headline": "beIN Media Group, Süper Lig ve 1. Lig yayın ihalesini kazandı",
+      "summary": "Türkiye Futbol Federasyonu’nun düzenlediği Süper Lig ve 1. Lig yayın ihalesini beIN Media Group kazandı.",
+      "sources": 3
     },
     {
       "category": "Gündem",
-      "headline": "TBMM’de fon tasfiyesi ve sosyal güvenlik teklifi görüşülecek",
-      "summary": "Türkiye Büyük Millet Meclisi’nde yeni haftada yoğun bir gündem var.",
+      "headline": "Yaşar Güler ve Pete Hegseth Pentagon’da görüştü",
+      "summary": "Milli Savunma Bakanı Yaşar Güler, ABD Savunma Bakanı Pete Hegseth ile Pentagon’da bir araya geldi.",
+      "sources": 3
+    },
+    {
+      "category": "Kültür",
+      "headline": "14. Ufka Yolculuk Bilgi ve Kültür Yarışması'nın kayıtları başladı",
+      "summary": "14. Ufka Yolculuk Bilgi ve Kültür Yarışması için kayıt süreci başladı.",
       "sources": 2
     },
     {
-      "category": "Bilim",
-      "headline": "HAVELSAN’dan 2 uzman NATO’nun bilim havuzuna seçildi",
-      "summary": "HAVELSAN bünyesinde çalışan 2 uzman, NATO Bilim ve Teknoloji Organizasyonunun uzman havuzuna seçildi.",
+      "category": "Magazin",
+      "headline": "Selda Bağcan tüm mal varlığını vakfına bırakacağını açıkladı",
+      "summary": "Selda Bağcan, tüm mal varlığını vakfına bırakacağını açıkladı.",
+      "sources": 2
+    },
+    {
+      "category": "Teknoloji",
+      "headline": "Cyber Monday indirimleri Black Friday sonrasında sürüyor",
+      "summary": "Cyber Monday, tatil alışverişi indirimlerinin yeni turunu başlattı.",
       "sources": 2
     },
     {
@@ -58,38 +58,38 @@
     },
     {
       "category": "Gündem",
-      "headline": "BUDO seferlerinde iptal sayısı 12 ile 14 arasında bildirildi",
-      "summary": "Bursa Deniz Otobüslerinin, olumsuz hava koşulları nedeniyle bazı seferleri iptal edildi.",
+      "headline": "Olumsuz hava koşulları BUDO'nun 12 seferini iptal ettirdi",
+      "summary": "Bursa Deniz Otobüsleri'nin, kısaca BUDO'nun, 12 seferi olumsuz hava koşulları nedeniyle iptal edildi.",
       "sources": 2
     },
     {
-      "category": "Magazin",
-      "headline": "Yol Arkadaşım 3’ün ilk tanıtımı yayınlandı",
-      "summary": "İbrahim Büyükak ve Oğuzhan Koç’u yeniden buluşturan Yol Arkadaşım 3’ün ilk tanıtımı yayınlandı.",
+      "category": "Gündem",
+      "headline": "Milli Eğitim Akademisine 450 sözleşmeli eğitim personeli alınacak",
+      "summary": "Milli Eğitim Akademisinde görevlendirilmek üzere 450 sözleşmeli eğitim personeli alınacak.",
       "sources": 2
     },
     {
-      "category": "Teknoloji",
-      "headline": "WhatsApp, iOS 15.4 ve daha eski sürümlerde desteği kesti",
-      "summary": "WhatsApp, 30 Kasım itibarıyla iOS 15. 4 veya daha eski sürümleri kullanan iPhone’larda desteğini sonlandırdı.",
-      "sources": 2
+      "category": "Bilim",
+      "headline": "Arkeologlar, ton balığı ve kılıçbalığı avcılığının binlerce yıllık izini sürdü",
+      "summary": "Arkeologlar, yeni bir çalışmada ton balığı ve kılıçbalığı avcılığına binlerce yıllık küresel bir bakış sundu.",
+      "sources": 1
     },
     {
-      "category": "Spor",
-      "headline": "Arsenal, Premier Lig’de Manchester City ile karşılaşacak",
-      "summary": "Premier Lig’de pazar günü oynanacak önemli maçta Arsenal ile Manchester City karşı karşıya gelecek.",
+      "category": "Bilim",
+      "headline": "Kromozom değişimi Asya ağaç kurbağalarının ayrışmasında rol oynamış olabilir",
+      "summary": "Bir araştırma, birbirine yakın iki Asya ağaç kurbağası türünün ortaya çıkışına dair genetik ipuçları sundu.",
       "sources": 1
     },
     {
       "category": "Spor",
-      "headline": "Manchester City, Arsenal maçındaki kararlar için resmi şikâyette bulunacak",
-      "summary": "Manchester City, Arsenal ile berabere kaldığı maçta verilen bazı önemli kararlar için resmi şikâyette bulunacak.",
+      "headline": "Deshaun Watson diz sakatlığı nedeniyle sezonu kapattı",
+      "summary": "Cleveland Browns’ın oyun kurucusu Deshaun Watson, ciddi bir diz sakatlığı nedeniyle NFL sezonunun geri kalanında forma giyemeyecek.",
       "sources": 1
     },
     {
-      "category": "Spor",
-      "headline": "Matt Weston’ın beklenmedik hayranı geleceğin kralı",
-      "summary": "Matt Weston, 2026’da Kış Olimpiyatları’nda 2 altın madalya kazandı ve çok sayıda yeni hayran edindi.",
+      "category": "Bilim",
+      "headline": "Gıdanın karbon ayak izi tüm tedarik zincirini kapsıyor",
+      "summary": "Marketlerde gıdaların üzerinde geri dönüştürülebilir ambalaj, sorumlu kaynaklardan sağlanan içerikler ya da düşük karbon ayak izi gibi çevresel iddialar görülebiliyor.",
       "sources": 1
     }
   ]
