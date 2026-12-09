@@ -1,96 +1,96 @@
 {
-  "day": "2026-12-01",
+  "day": "2026-12-08",
   "edition": "tr",
   "items": [
     {
-      "category": "Ekonomi",
-      "headline": "Türkiye'nin ekim ihracatı yüzde 8 arttı, dış ticaret açığı geriledi",
-      "summary": "Türkiye'nin ekim ayı ihracatı, geçen yılın aynı ayına göre yüzde 8 artarak 25 milyar 874 milyon dolara çıktı.",
+      "category": "Gündem",
+      "headline": "Erdoğan, Şara ile telefonda görüştü",
+      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Suriye Cumhurbaşkanı Ahmed Şara ile telefonda görüştü.",
       "sources": 4
     },
     {
       "category": "Ekonomi",
-      "headline": "BIST 100 günü yüzde 0,29 düşüşle tamamladı",
-      "summary": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,29 düşüşle 10.",
+      "headline": "Sanayide çalışan başına üretim yüzde 1,5 arttı",
+      "summary": "Sanayide çalışan kişi başına üretim endeksi, yılın üçüncü çeyreğinde geçen yılın aynı dönemine göre yüzde 1,5 yükseldi.",
+      "sources": 4
+    },
+    {
+      "category": "Teknoloji",
+      "headline": "Apple, yapay zekâ ajanları için ayrı bir App Store modelini değerlendiriyor",
+      "summary": "Apple, yapay zekâ ajanlarının indirilebileceği ayrı bir App Store modeli üzerinde çalışıyor.",
+      "sources": 4
+    },
+    {
+      "category": "Ekonomi",
+      "headline": "THY, 11 ayda 88,7 milyon yolcu taşıdı",
+      "summary": "Türk Hava Yolları, ocak-kasım döneminde 88,7 milyon yolcu taşıdı.",
       "sources": 3
     },
     {
       "category": "Ekonomi",
-      "headline": "Koç Holding’de CEO değişikliği",
-      "summary": "Koç Holding’de 12 yıldır CEO olarak görev yapan Levent Çakıroğlu emekliye ayrılıyor.",
+      "headline": "Şimşek, 2027’de mali disiplini koruyacaklarını söyledi",
+      "summary": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2027’de harcama disiplinini sürdüreceklerini söyledi.",
       "sources": 3
     },
     {
       "category": "Teknoloji",
-      "headline": "beIN Media Group, Süper Lig ve 1. Lig yayın ihalesini kazandı",
-      "summary": "Türkiye Futbol Federasyonu’nun düzenlediği Süper Lig ve 1. Lig yayın ihalesini beIN Media Group kazandı.",
+      "headline": "Amazon Prime Türkiye aboneliği 99,90 TL’ye yükseldi",
+      "summary": "Amazon Prime’ın Türkiye’deki aylık abonelik ücreti 69,90 TL’den 99,90 TL’ye çıkarıldı.",
       "sources": 3
     },
     {
-      "category": "Gündem",
-      "headline": "Yaşar Güler ve Pete Hegseth Pentagon’da görüştü",
-      "summary": "Milli Savunma Bakanı Yaşar Güler, ABD Savunma Bakanı Pete Hegseth ile Pentagon’da bir araya geldi.",
-      "sources": 3
-    },
-    {
-      "category": "Kültür",
-      "headline": "14. Ufka Yolculuk Bilgi ve Kültür Yarışması'nın kayıtları başladı",
-      "summary": "14. Ufka Yolculuk Bilgi ve Kültür Yarışması için kayıt süreci başladı.",
+      "category": "Bilim",
+      "headline": "Roman, Samanyolu’nun merkezine ait geniş bir görüntü sundu",
+      "summary": "NASA’nın Nancy Grace Roman Uzay Teleskobu, Samanyolu’nun geniş bir bölümünü gösteren yeni bir görüntü sundu.",
       "sources": 2
     },
     {
       "category": "Magazin",
-      "headline": "Selda Bağcan tüm mal varlığını vakfına bırakacağını açıkladı",
-      "summary": "Selda Bağcan, tüm mal varlığını vakfına bırakacağını açıkladı.",
+      "headline": "Afra Saraçoğlu, Afrika tatilini farklı bir deneyim olarak anlattı",
+      "summary": "29'uncu yaşını Afrika'da kutlayan oyuncu Afra Saraçoğlu, sevgilisi Poyraz Yosmaoğlu’yla İstanbul Havalimanı'nda görüntülendi.",
       "sources": 2
     },
     {
-      "category": "Teknoloji",
-      "headline": "Cyber Monday indirimleri Black Friday sonrasında sürüyor",
-      "summary": "Cyber Monday, tatil alışverişi indirimlerinin yeni turunu başlattı.",
+      "category": "Dünya",
+      "headline": "Trump yönetimi 300 milyon dolarlık TikTok uzlaşma parasını Washington projelerine ayırdı",
+      "summary": "Trump yönetimi, TikTok uzlaşmasından sağlanan 300 milyon doları Washington’daki projelere yönlendiriyor.",
       "sources": 2
-    },
-    {
-      "category": "Teknoloji",
-      "headline": "Apple Music Replay 2026 kullanıma açıldı",
-      "summary": "Apple, 30 Kasım 2026’da Apple Music Replay 2026’yı kullanıma sundu.",
-      "sources": 2
-    },
-    {
-      "category": "Gündem",
-      "headline": "Olumsuz hava koşulları BUDO'nun 12 seferini iptal ettirdi",
-      "summary": "Bursa Deniz Otobüsleri'nin, kısaca BUDO'nun, 12 seferi olumsuz hava koşulları nedeniyle iptal edildi.",
-      "sources": 2
-    },
-    {
-      "category": "Gündem",
-      "headline": "Milli Eğitim Akademisine 450 sözleşmeli eğitim personeli alınacak",
-      "summary": "Milli Eğitim Akademisinde görevlendirilmek üzere 450 sözleşmeli eğitim personeli alınacak.",
-      "sources": 2
-    },
-    {
-      "category": "Bilim",
-      "headline": "Arkeologlar, ton balığı ve kılıçbalığı avcılığının binlerce yıllık izini sürdü",
-      "summary": "Arkeologlar, yeni bir çalışmada ton balığı ve kılıçbalığı avcılığına binlerce yıllık küresel bir bakış sundu.",
-      "sources": 1
-    },
-    {
-      "category": "Bilim",
-      "headline": "Kromozom değişimi Asya ağaç kurbağalarının ayrışmasında rol oynamış olabilir",
-      "summary": "Bir araştırma, birbirine yakın iki Asya ağaç kurbağası türünün ortaya çıkışına dair genetik ipuçları sundu.",
-      "sources": 1
     },
     {
       "category": "Spor",
-      "headline": "Deshaun Watson diz sakatlığı nedeniyle sezonu kapattı",
-      "summary": "Cleveland Browns’ın oyun kurucusu Deshaun Watson, ciddi bir diz sakatlığı nedeniyle NFL sezonunun geri kalanında forma giyemeyecek.",
-      "sources": 1
+      "headline": "Türkiye'nin EURO 2028 elemelerindeki fikstürü açıklandı",
+      "summary": "A Milli Futbol Takımı'nın EURO 2028 elemelerinde oynayacağı maçların fikstürü belli oldu.",
+      "sources": 2
     },
     {
-      "category": "Bilim",
-      "headline": "Gıdanın karbon ayak izi tüm tedarik zincirini kapsıyor",
-      "summary": "Marketlerde gıdaların üzerinde geri dönüştürülebilir ambalaj, sorumlu kaynaklardan sağlanan içerikler ya da düşük karbon ayak izi gibi çevresel iddialar görülebiliyor.",
-      "sources": 1
+      "category": "Magazin",
+      "headline": "Chloe Loughnan ilk kez anne oldu",
+      "summary": "İrlandalı model Chloe Loughnan, ilk kez anne oldu. Şarkıcı Serdar Ortaç’ın eski eşi olan Loughnan, bebeğini kucağına aldı.",
+      "sources": 2
+    },
+    {
+      "category": "Kültür",
+      "headline": "Türkiye’nin UNESCO Dünya Mirası alanı sayısı 22’ye yükseldi",
+      "summary": "Türkiye’nin UNESCO Dünya Mirası Listesi’ndeki alan sayısı, 2000’li yılların başındaki 9’dan 22’ye çıktı.",
+      "sources": 2
+    },
+    {
+      "category": "Gündem",
+      "headline": "DMM, doğal gazın kalitesinin düşürüldüğü iddiasını yalanladı",
+      "summary": "Cumhurbaşkanlığı İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi, Türkiye'de kullanıma sunulan doğal gazın kalitesi, içeriği ve miktarının düşürüldüğü ya da değiştirildiği yönündeki iddiaları yalanladı.",
+      "sources": 2
+    },
+    {
+      "category": "Teknoloji",
+      "headline": "Samsung’un canlı bildirim alanı Galaxy S27’de görülebilir",
+      "summary": "Samsung’un One UI 9. 5 beta sürümünde, Galaxy S27 serisiyle gelebilecek canlı bildirim sistemi ortaya çıktı.",
+      "sources": 2
+    },
+    {
+      "category": "Gündem",
+      "headline": "Kuğulu Park’taki havuzun yüzeyi buz tuttu",
+      "summary": "Başkentin simge noktalarından Kuğulu Park’taki havuzun yüzeyi dondu.",
+      "sources": 2
     }
   ]
 }

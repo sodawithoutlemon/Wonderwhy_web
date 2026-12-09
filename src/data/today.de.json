@@ -1,95 +1,95 @@
 {
-  "day": "2026-12-01",
+  "day": "2026-12-09",
   "edition": "de",
   "items": [
     {
-      "category": "Topthemen",
-      "headline": "Inflation sinkt im November auf 2,6 Prozent",
-      "summary": "Die Inflationsrate in Deutschland ist im November auf 2,6 Prozent gesunken.",
-      "sources": 3
-    },
-    {
       "category": "Technik",
-      "headline": "Instagram und Facebook sollen illegale Inhalte leichter melden lassen",
-      "summary": "Meta kündigt Änderungen bei Instagram und Facebook an. Nutzer sollen dort künftig illegale Inhalte leichter melden können.",
-      "sources": 2
-    },
-    {
-      "category": "Wirtschaft",
-      "headline": "Importpreise steigen im Oktober um 12,2 Prozent",
-      "summary": "Importe sind für die deutsche Wirtschaft im Oktober deutlich teurer geworden.",
-      "sources": 2
+      "headline": "New York Times verklagt SpaceX wegen Grok-Training",
+      "summary": "Die New York Times hat die KI-Tochter SpaceXSI verklagt. Sie wirft dem Unternehmen vor, Millionen ihrer Artikel ohne Erlaubnis für das Training des Chatbots Grok verwendet zu haben.",
+      "sources": 4
     },
     {
       "category": "Sport",
-      "headline": "Jess Thorup soll Union Berlin vor dem Abstieg retten",
-      "summary": "Union Berlin hat einen neuen Trainer: Jess Thorup übernimmt die Mannschaft nach dem Aus von Mauro Lustrinelli.",
-      "sources": 2
+      "headline": "Jontay Porter spricht über Sportwetten in Höhe von 500 Millionen Dollar",
+      "summary": "Der frühere NBA-Profi Jontay Porter hat in einem Interview über seinen Wettskandal gesprochen.",
+      "sources": 3
     },
     {
-      "category": "Leute",
-      "headline": "Marisa Burger verlässt die „Rosenheim-Cops“ nach 25 Jahren",
-      "summary": "Marisa Burger verlässt die ZDF-Krimiserie „Rosenheim-Cops“. 25 Jahre lang spielte sie dort Miriam Stockl.",
-      "sources": 2
-    },
-    {
-      "category": "Topthemen",
-      "headline": "Koalitionsberichte nennen unterschiedliche Streitpunkte",
-      "summary": "Zurückhaltung ist angebracht: Die Berichte nennen unterschiedliche Themen für die laufenden Gespräche der Koalition.",
-      "sources": 2
-    },
-    {
-      "category": "Leute",
-      "headline": "Ikke Hüftgold verteidigt Heino nach Kritik an „Erika“",
-      "summary": "Heinos neuer Song „Erika“ sorgt für Kritik, weil er ein altes Marschlied aus der NS-Zeit zitiert.",
-      "sources": 2
-    },
-    {
-      "category": "Leute",
-      "headline": "Carl Philip und Sofia teilen neues Foto ihrer Tochter Ines",
-      "summary": "Prinz Carl Philip und Prinzessin Sofia haben zum ersten Advent ein neues Foto ihrer jüngsten Tochter Prinzessin Ines veröffentlicht.",
+      "category": "Wirtschaft",
+      "headline": "VW-Betriebsratschefin signalisiert Zustimmung zu Audi-Werk in den USA",
+      "summary": "Audi plant ein neues Werk in den USA. Die Betriebsratschefin des Volkswagen-Konzerns deutet an, dass sie dem Vorhaben zustimmen könnte.",
       "sources": 2
     },
     {
       "category": "Topthemen",
-      "headline": "Isar Aerospace plant 100 Meter hohe Schwerlastrakete",
-      "summary": "Das bayerische Start-up Isar Aerospace will eine 100 Meter hohe Rakete für schwere Lasten bauen.",
-      "sources": 2
-    },
-    {
-      "category": "International",
-      "headline": "Kim Jong Un reist zu Staatsbesuch nach China",
-      "summary": "Nordkoreas Machthaber Kim Jong Un wird zu einem offiziellen Staatsbesuch in China erwartet.",
+      "headline": "Bayern verliert, Leipzig holt Remis in der Champions League",
+      "summary": "Der FC Bayern hat in der Champions League gegen Prag verloren.",
       "sources": 2
     },
     {
       "category": "Kultur",
-      "headline": "Evonik und Kulturkreis versteigern ihre Kunstsammlungen",
-      "summary": "Kunstsammlungen großer Unternehmen galten lange als Prestigeprojekte.",
-      "sources": 1
-    },
-    {
-      "category": "Gesundheit",
-      "headline": "PSA-Test und MRT könnten Prostatakrebsfrüherkennung verbessern",
-      "summary": "Eine Kombination aus PSA-Test und Magnetresonanztomografie könnte bei Männern zwischen 50 und 70 Jahren Vorteile haben.",
-      "sources": 1
+      "headline": "Cornelia Froboess ist im Alter von 83 Jahren gestorben",
+      "summary": "Cornelia Froboess ist im Alter von 83 Jahren gestorben. Anfang der Fünfzigerjahre wurde sie mit dem Lied „Pack die Badehose ein“ zum Kinderstar.",
+      "sources": 2
     },
     {
       "category": "Wissen",
-      "headline": "Solarpark ergänzt 75 Jahre altes Wasserkraftwerk in Portugal",
-      "summary": "In Portugal ist ein Hybridkraftwerk aus Wasserkraft und Solarenergie vollständig in Betrieb.",
-      "sources": 1
+      "headline": "Roman-Teleskop zeigt erste Aufnahmen aus dem All",
+      "summary": "Das Weltraumteleskop Nancy Grace Roman hat seine ersten Aufnahmen präsentiert.",
+      "sources": 2
     },
     {
-      "category": "Wirtschaft",
-      "headline": "Ivy Bears sollen mit KI zur globalen Kindermarke werden",
-      "summary": "Die Vitaminbärchenmarke Ivy Bears erreicht 8 Millionen YouTube-Abonnenten.",
-      "sources": 1
+      "category": "Leute",
+      "headline": "Pink äußert sich zur Trennung von Carey Hart",
+      "summary": "Pink hat sich erstmals öffentlich zur Trennung von Carey Hart geäußert.",
+      "sources": 2
     },
     {
-      "category": "Wirtschaft",
-      "headline": "Anthropic-KI findet theoretischen Ansatz zum Knacken komplexer Verfahren",
-      "summary": "Eine KI des Unternehmens Anthropic soll einen neuen theoretischen Ansatz gefunden haben, um komplexe mathematische Verfahren zu knacken.",
+      "category": "Leute",
+      "headline": "Comic-Legende Frank Miller ist mit 69 Jahren gestorben",
+      "summary": "Frank Miller ist im Alter von 69 Jahren gestorben. Der US-amerikanische Autor und Zeichner prägte Batman neu und schuf die Comic-Reihe „Sin City“.",
+      "sources": 2
+    },
+    {
+      "category": "Kultur",
+      "headline": "Banksy ehrt Michael Caine mit Graffiti in London",
+      "summary": "Banksy hat in London ein neues Werk geschaffen, das an Michael Caine erinnern soll.",
+      "sources": 2
+    },
+    {
+      "category": "Topthemen",
+      "headline": "Bayern verliert 3:5 gegen Slavia Prag und bangt ums Achtelfinale",
+      "summary": "Der FC Bayern hat in der Champions League mit 3:5 gegen Slavia Prag verloren.",
+      "sources": 2
+    },
+    {
+      "category": "Technik",
+      "headline": "Binance verschiebt Bitcoin im Wert von 15 Milliarden US-Dollar",
+      "summary": "Die Kryptobörse Binance hat Bitcoin im Wert von rund 15 Milliarden US-Dollar auf neue Adressen übertragen.",
+      "sources": 2
+    },
+    {
+      "category": "Politik",
+      "headline": "Länder prüfen Erfolgsaussichten eines AfD-Verbots",
+      "summary": "Mehrere Bundesländer wollen eine Bund-Länder-Arbeitsgruppe zum Umgang mit der AfD einsetzen.",
+      "sources": 2
+    },
+    {
+      "category": "Leute",
+      "headline": "Johannes und Jessica Haller standen kurz vor der Trennung",
+      "summary": "Jessica und Johannes Haller haben öffentlich über eine schwere Krise in ihrer Ehe gesprochen.",
+      "sources": 2
+    },
+    {
+      "category": "Technik",
+      "headline": "Satellitenpläne könnten den Nachthimmel verändern",
+      "summary": "Ein Satellitenunternehmen plant, nachts Sonnenlicht auf die Erde zu lenken.",
+      "sources": 2
+    },
+    {
+      "category": "Gesundheit",
+      "headline": "Paartherapeut Eric Hegmann über Krisen in Beziehungen",
+      "summary": "Krisen gehören zu Beziehungen. Ob Paare daran wachsen oder scheitern, hängt laut Paartherapeut Eric Hegmann zunächst von den Beteiligten selbst ab.",
       "sources": 1
     }
   ]
