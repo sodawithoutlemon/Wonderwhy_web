@@ -1,95 +1,95 @@
 {
-  "day": "2026-12-08",
+  "day": "2026-12-11",
   "edition": "tr",
   "items": [
     {
+      "category": "Ekonomi",
+      "headline": "Rekabet cezalarının alt sınırı 2027’de 386 bin 666 liraya yükseliyor",
+      "summary": "Rekabetin Korunması Hakkında Kanun kapsamındaki idari para cezalarının alt sınırı, 2027 yılı için 386 bin 666 lira 40 kuruşa yükseltildi.",
+      "sources": 4
+    },
+    {
       "category": "Gündem",
-      "headline": "Erdoğan, Şara ile telefonda görüştü",
-      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Suriye Cumhurbaşkanı Ahmed Şara ile telefonda görüştü.",
+      "headline": "Deniz Yavuzyılmaz, YENİ Parti’den istifa etti",
+      "summary": "YENİ Parti Genel Başkan Yardımcısı ve Zonguldak Milletvekili Deniz Yavuzyılmaz, partisinden istifa ettiğini açıkladı.",
       "sources": 4
     },
     {
       "category": "Ekonomi",
-      "headline": "Sanayide çalışan başına üretim yüzde 1,5 arttı",
-      "summary": "Sanayide çalışan kişi başına üretim endeksi, yılın üçüncü çeyreğinde geçen yılın aynı dönemine göre yüzde 1,5 yükseldi.",
+      "headline": "Şimşek: 2027'de reel sektöre daha güçlü destek verilecek",
+      "summary": "Hazine ve Maliye Bakanı Mehmet Şimşek, reel sektörün yaşadığı sıkıntıların farkında olduklarını söyledi.",
+      "sources": 4
+    },
+    {
+      "category": "Gündem",
+      "headline": "Resmi Gazete'de atama ve görevden alma kararları yayımlandı",
+      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın imzasını taşıyan atama ve görevden alma kararları Resmi Gazete'de yayımlandı.",
+      "sources": 4
+    },
+    {
+      "category": "Ekonomi",
+      "headline": "Sanayi üretimi ekimde aylık geriledi, yıllık arttı",
+      "summary": "Türkiye’de sanayi üretim endeksi ekim ayında bir önceki aya göre yüzde 0,5 geriledi.",
       "sources": 4
     },
     {
       "category": "Teknoloji",
-      "headline": "Apple, yapay zekâ ajanları için ayrı bir App Store modelini değerlendiriyor",
-      "summary": "Apple, yapay zekâ ajanlarının indirilebileceği ayrı bir App Store modeli üzerinde çalışıyor.",
-      "sources": 4
-    },
-    {
-      "category": "Ekonomi",
-      "headline": "THY, 11 ayda 88,7 milyon yolcu taşıdı",
-      "summary": "Türk Hava Yolları, ocak-kasım döneminde 88,7 milyon yolcu taşıdı.",
+      "headline": "Nvidia CEO’su Jensen Huang’ın yıllık maaşı 1 dolara indirildi",
+      "summary": "Nvidia CEO’su Jensen Huang’ın yıllık temel maaşı 1 dolara düşürüldü.",
       "sources": 3
     },
     {
-      "category": "Ekonomi",
-      "headline": "Şimşek, 2027’de mali disiplini koruyacaklarını söyledi",
-      "summary": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2027’de harcama disiplinini sürdüreceklerini söyledi.",
-      "sources": 3
-    },
-    {
-      "category": "Teknoloji",
-      "headline": "Amazon Prime Türkiye aboneliği 99,90 TL’ye yükseldi",
-      "summary": "Amazon Prime’ın Türkiye’deki aylık abonelik ücreti 69,90 TL’den 99,90 TL’ye çıkarıldı.",
+      "category": "Gündem",
+      "headline": "Ahmet Türk ve Sofya Alağaş görevlerine iade edildi",
+      "summary": "İçişleri Bakanlığı, Mardin Büyükşehir Belediye Başkanı Ahmet Türk ile Siirt Belediye Başkanı Sofya Alağaş'ın görevlerine iade edildiğini duyurdu.",
       "sources": 3
     },
     {
       "category": "Bilim",
-      "headline": "Roman, Samanyolu’nun merkezine ait geniş bir görüntü sundu",
-      "summary": "NASA’nın Nancy Grace Roman Uzay Teleskobu, Samanyolu’nun geniş bir bölümünü gösteren yeni bir görüntü sundu.",
-      "sources": 2
-    },
-    {
-      "category": "Magazin",
-      "headline": "Afra Saraçoğlu, Afrika tatilini farklı bir deneyim olarak anlattı",
-      "summary": "29'uncu yaşını Afrika'da kutlayan oyuncu Afra Saraçoğlu, sevgilisi Poyraz Yosmaoğlu’yla İstanbul Havalimanı'nda görüntülendi.",
-      "sources": 2
-    },
-    {
-      "category": "Dünya",
-      "headline": "Trump yönetimi 300 milyon dolarlık TikTok uzlaşma parasını Washington projelerine ayırdı",
-      "summary": "Trump yönetimi, TikTok uzlaşmasından sağlanan 300 milyon doları Washington’daki projelere yönlendiriyor.",
-      "sources": 2
-    },
-    {
-      "category": "Spor",
-      "headline": "Türkiye'nin EURO 2028 elemelerindeki fikstürü açıklandı",
-      "summary": "A Milli Futbol Takımı'nın EURO 2028 elemelerinde oynayacağı maçların fikstürü belli oldu.",
-      "sources": 2
-    },
-    {
-      "category": "Magazin",
-      "headline": "Chloe Loughnan ilk kez anne oldu",
-      "summary": "İrlandalı model Chloe Loughnan, ilk kez anne oldu. Şarkıcı Serdar Ortaç’ın eski eşi olan Loughnan, bebeğini kucağına aldı.",
+      "headline": "Uzay istasyonundaki araştırmalar Ay ve Mars’ta yaşamı destekleyecek",
+      "summary": "Ay’a ve Mars’a insan göndermek, orada kalıcı olmanın yalnızca ilk adımı.",
       "sources": 2
     },
     {
       "category": "Kültür",
-      "headline": "Türkiye’nin UNESCO Dünya Mirası alanı sayısı 22’ye yükseldi",
-      "summary": "Türkiye’nin UNESCO Dünya Mirası Listesi’ndeki alan sayısı, 2000’li yılların başındaki 9’dan 22’ye çıktı.",
+      "headline": "2026 Kültür ve Turizm Bakanlığı Özel Ödülleri'nin sahipleri açıklandı",
+      "summary": "2026 yılı Kültür ve Turizm Bakanlığı Özel Ödülleri'ne 4 kurum layık görüldü.",
       "sources": 2
     },
     {
-      "category": "Gündem",
-      "headline": "DMM, doğal gazın kalitesinin düşürüldüğü iddiasını yalanladı",
-      "summary": "Cumhurbaşkanlığı İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi, Türkiye'de kullanıma sunulan doğal gazın kalitesi, içeriği ve miktarının düşürüldüğü ya da değiştirildiği yönündeki iddiaları yalanladı.",
+      "category": "Magazin",
+      "headline": "Mark Zuckerberg ve Priscilla Chan dördüncü çocuklarını bekliyor",
+      "summary": "Meta CEO'su Mark Zuckerberg ve eşi Priscilla Chan, dördüncü çocuklarını beklediklerini duyurdu.",
+      "sources": 2
+    },
+    {
+      "category": "Bilim",
+      "headline": "NASA, haftalar ve aylar sonrası için hava tahmin modelini yeniledi",
+      "summary": "NASA, haftalar ve aylar sonrasına yönelik hava tahminlerini geliştirmek için modelleme sistemini yeniledi.",
       "sources": 2
     },
     {
       "category": "Teknoloji",
-      "headline": "Samsung’un canlı bildirim alanı Galaxy S27’de görülebilir",
-      "summary": "Samsung’un One UI 9. 5 beta sürümünde, Galaxy S27 serisiyle gelebilecek canlı bildirim sistemi ortaya çıktı.",
+      "headline": "TIME, 2026 yılının kişisi olarak Dario Amodei’yi seçti",
+      "summary": "TIME dergisi, Anthropic CEO’su Dario Amodei’yi 2026 yılının kişisi ilan etti.",
       "sources": 2
     },
     {
-      "category": "Gündem",
-      "headline": "Kuğulu Park’taki havuzun yüzeyi buz tuttu",
-      "summary": "Başkentin simge noktalarından Kuğulu Park’taki havuzun yüzeyi dondu.",
+      "category": "Magazin",
+      "headline": "Ahu Yağtu, Bora Cengiz’in 36’ncı yaşını kutladı",
+      "summary": "Ahu Yağtu, sevgilisi oyuncu Bora Cengiz’in 36’ncı yaşını romantik bir paylaşımla kutladı.",
+      "sources": 2
+    },
+    {
+      "category": "Teknoloji",
+      "headline": "Epic Games Store’da haftanın ücretsiz oyunu erişime açıldı",
+      "summary": "Epic Games Store, bu hafta ücretsiz bir oyun sunuyor. DonanımHaber’in aktardığı bilgiye göre oyun, 10 Aralık’tan 17 Aralık’a kadar kütüphaneye eklenebilecek ve 1.",
+      "sources": 2
+    },
+    {
+      "category": "Bilim",
+      "headline": "Levent Alpöge, yapay zekâ desteğiyle matematik problemlerini çözdüğünü öne sürdü",
+      "summary": "Türk matematikçi Levent Alpöge, modern matematiğin onlarca yıldır çözülemeyen bazı problemlerini yapay zekâ desteğiyle çözdüğünü öne sürdü.",
       "sources": 2
     }
   ]

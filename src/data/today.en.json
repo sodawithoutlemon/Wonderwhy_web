@@ -1,95 +1,95 @@
 {
-  "day": "2026-12-08",
+  "day": "2026-12-10",
   "edition": "en",
   "items": [
     {
       "category": "Entertainment",
-      "headline": "Matt Reeves signs multi-year first-look deal with Warner Bros.",
-      "summary": "Warner Bros. Pictures has signed a multi-year first-look deal with filmmaker Matt Reeves and his production company, 6th & Idaho.",
-      "sources": 3
-    },
-    {
-      "category": "National",
-      "headline": "NASA releases first images from Roman Space Telescope",
-      "summary": "NASA released the first images from the Nancy Grace Roman Space Telescope on Monday.",
+      "headline": "TelevisaUnivision names Juan Pablo Newman CEO, replacing Daniel Alegre",
+      "summary": "TelevisaUnivision has named its chief financial officer, Juan Pablo Newman, as its new chief executive.",
       "sources": 3
     },
     {
       "category": "Entertainment",
-      "headline": "Mariah Carey to sing national anthem at Super Bowl LXI",
-      "summary": "Mariah Carey will sing the national anthem at Super Bowl LXI on February 14, 2027, at SoFi Stadium.",
+      "headline": "Disney appoints Jennifer Prince to lead commercial partnerships",
+      "summary": "Disney has appointed Jennifer Prince to the newly created role of head of commercial partnerships.",
       "sources": 3
+    },
+    {
+      "category": "Entertainment",
+      "headline": "Fashion Police returns to E! with Tan France as host",
+      "summary": "Fashion Police is returning to E! after nearly a decade off the air, with Queer Eye fashion expert Tan France as host.",
+      "sources": 3
+    },
+    {
+      "category": "World",
+      "headline": "FBI Director Kash Patel made an unannounced trip to Russia",
+      "summary": "The United States confirmed that FBI Director Kash Patel made an unannounced trip to Russia.",
+      "sources": 3
+    },
+    {
+      "category": "Sports",
+      "headline": "Baylor quarterback D.J. Lagway to enter transfer portal and skip Texas Bowl",
+      "summary": "Baylor quarterback D. J.",
+      "sources": 2
+    },
+    {
+      "category": "Sports",
+      "headline": "Fury refuses Joshua’s handshake after weigh-in",
+      "summary": "Tyson Fury refused to shake Anthony Joshua’s hand after both fighters weighed in for their heavyweight showdown.",
+      "sources": 2
+    },
+    {
+      "category": "Sports",
+      "headline": "Chris Jones remembers Ian Robertson as a gifted, generous broadcaster",
+      "summary": "Former BBC rugby union correspondent Ian Robertson is being remembered by his successor, Chris Jones, as a broadcaster who could find the right words for the moment.",
+      "sources": 2
     },
     {
       "category": "Science",
-      "headline": "Roman telescope images 300 million stars near the Milky Way’s center",
-      "summary": "NASA’s Nancy Grace Roman Space Telescope has captured an image showing 300 million stars near the center of the Milky Way in under a day.",
-      "sources": 2
-    },
-    {
-      "category": "Sports",
-      "headline": "Seahawks beat Cowboys 36-10 on Monday Night Football",
-      "summary": "The Seattle Seahawks beat the Dallas Cowboys 36-10 on Monday Night Football.",
-      "sources": 2
-    },
-    {
-      "category": "Sports",
-      "headline": "Fury expects an early night against Joshua despite flu concerns",
-      "summary": "Tyson Fury says he expects an early night when he fights Anthony Joshua.",
-      "sources": 2
-    },
-    {
-      "category": "Entertainment",
-      "headline": "Miley Cyrus earns first Emmy nomination for “Younger You”",
-      "summary": "Miley Cyrus has received her first Emmy nomination, about 20 years into her career.",
-      "sources": 2
-    },
-    {
-      "category": "Sports",
-      "headline": "Manchester United interested in Tottenham’s Destiny Udogie",
-      "summary": "Wednesday’s soccer gossip includes 3 developments. Manchester United are interested in Tottenham defender Destiny Udogie.",
-      "sources": 2
-    },
-    {
-      "category": "Technology",
-      "headline": "Google launches Nano Banana 3 with layer support",
-      "summary": "Google has introduced Nano Banana 3, a new image model rolling out across its Gemini ecosystem today.",
-      "sources": 2
-    },
-    {
-      "category": "National",
-      "headline": "Trump administration uses TikTok settlement funds for Washington projects",
-      "summary": "The Trump administration is using at least $300 million in settlement money tied to TikTok and other defendants for projects in Washington.",
-      "sources": 2
-    },
-    {
-      "category": "Technology",
-      "headline": "Kindle adds author commentary with Author Notes",
-      "summary": "Amazon is adding Author Notes to Kindle books, giving authors a way to share comments alongside the text.",
+      "headline": "NASA research tests tools for future Moon and Mars missions",
+      "summary": "Getting people to the Moon and Mars is only part of the challenge.",
       "sources": 2
     },
     {
       "category": "World",
-      "headline": "Syria marks 2 years since Assad’s fall amid mixed feelings",
-      "summary": "Syrians marked 2 years since the fall of Bashar al-Assad with celebrations and reflection.",
+      "headline": "Trump says US will extend trade truce with China",
+      "summary": "President Donald Trump says the United States will extend its trade truce with China.",
       "sources": 2
     },
     {
       "category": "World",
-      "headline": "Vietnam unveils plans for Trump Tower in Hanoi",
-      "summary": "Vietnam has unveiled plans for a Trump Tower in Hanoi, weeks after the United States announced plans for 35% tariffs on Vietnamese imports.",
+      "headline": "Princess Diana’s ‘revenge dress’ sells for millions at New York auction",
+      "summary": "Princess Diana’s famous “revenge dress” sold at auction in New York, setting a record.",
       "sources": 2
     },
     {
       "category": "Politics",
-      "headline": "Steven Cheung is leaving his White House post",
-      "summary": "White House communications director Steven Cheung is stepping down and plans to work in the private sector and focus on other projects.",
+      "headline": "House passes bill to restrict stock trading by public officials",
+      "summary": "The House has passed a bill to restrict stock trading by lawmakers, presidents, vice presidents, and Supreme Court justices.",
       "sources": 2
     },
     {
-      "category": "Business",
-      "headline": "Tesla and SpaceX call off merger discussions",
-      "summary": "Tesla and SpaceX have called off discussions about merging, at least for now, according to NPR Business.",
+      "category": "Science",
+      "headline": "NASA upgrades models to improve forecasts weeks and months ahead",
+      "summary": "NASA has upgraded a modeling system designed to improve outlooks for weeks and months ahead.",
+      "sources": 2
+    },
+    {
+      "category": "National",
+      "headline": "Fed raises rates despite Trump’s calls for cuts",
+      "summary": "The Federal Reserve raised interest rates by a quarter point, marking its second increase this year.",
+      "sources": 2
+    },
+    {
+      "category": "Politics",
+      "headline": "Trump expected to receive honorary FBI title at academy graduation",
+      "summary": "President Trump is expected to be named an honorary FBI special agent Thursday at the FBI Academy graduation in Quantico, Virginia.",
+      "sources": 2
+    },
+    {
+      "category": "Politics",
+      "headline": "McConnell makes first Senate floor remarks since summer hospitalization",
+      "summary": "Sen. Mitch McConnell of Kentucky spoke on the Senate floor Wednesday for the first time since his hospitalization over the summer.",
       "sources": 2
     }
   ]

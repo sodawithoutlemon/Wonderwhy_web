@@ -1,96 +1,96 @@
 {
-  "day": "2026-12-09",
+  "day": "2026-12-11",
   "edition": "de",
   "items": [
     {
-      "category": "Technik",
-      "headline": "New York Times verklagt SpaceX wegen Grok-Training",
-      "summary": "Die New York Times hat die KI-Tochter SpaceXSI verklagt. Sie wirft dem Unternehmen vor, Millionen ihrer Artikel ohne Erlaubnis für das Training des Chatbots Grok verwendet zu haben.",
-      "sources": 4
-    },
-    {
-      "category": "Sport",
-      "headline": "Jontay Porter spricht über Sportwetten in Höhe von 500 Millionen Dollar",
-      "summary": "Der frühere NBA-Profi Jontay Porter hat in einem Interview über seinen Wettskandal gesprochen.",
+      "category": "Politik",
+      "headline": "Sachsen-Anhalts Finanzminister verhängt Haushaltssperre",
+      "summary": "In Sachsen-Anhalt hat der neue Finanzminister Peter Kurth eine Haushaltssperre verhängt.",
       "sources": 3
     },
     {
+      "category": "Topthemen",
+      "headline": "Von der Leyen will 2029 keine dritte Amtszeit",
+      "summary": "Ursula von der Leyen will nach dem Ende ihrer Amtszeit 2029 nicht erneut als Präsidentin der EU-Kommission kandidieren.",
+      "sources": 3
+    },
+    {
+      "category": "International",
+      "headline": "Von der Leyen will 2029 als EU-Kommissionspräsidentin aufhören",
+      "summary": "Ursula von der Leyen will nach 2029 nicht weiter an der Spitze der EU-Kommission stehen.",
+      "sources": 2
+    },
+    {
+      "category": "Technik",
+      "headline": "Tencent investiert weitere 448 Millionen Euro in Ubisoft-Tochter",
+      "summary": "Tencent investiert weitere 448 Millionen Euro in Ubisoft. Der chinesische Konzern baut damit seinen Anteil an Vantage Studios aus.",
+      "sources": 2
+    },
+    {
+      "category": "Leute",
+      "headline": "Mark Zuckerberg erwartet sein viertes Kind",
+      "summary": "Mark Zuckerberg und seine Frau Priscilla Chan Zuckerberg erwarten ihr viertes Kind.",
+      "sources": 2
+    },
+    {
+      "category": "Sport",
+      "headline": "Javokhir Sindarov wird erstmals Schach-Weltmeister",
+      "summary": "Der Usbeke Javokhir Sindarov ist erstmals Schach-Weltmeister.",
+      "sources": 2
+    },
+    {
       "category": "Wirtschaft",
-      "headline": "VW-Betriebsratschefin signalisiert Zustimmung zu Audi-Werk in den USA",
-      "summary": "Audi plant ein neues Werk in den USA. Die Betriebsratschefin des Volkswagen-Konzerns deutet an, dass sie dem Vorhaben zustimmen könnte.",
-      "sources": 2
-    },
-    {
-      "category": "Topthemen",
-      "headline": "Bayern verliert, Leipzig holt Remis in der Champions League",
-      "summary": "Der FC Bayern hat in der Champions League gegen Prag verloren.",
-      "sources": 2
-    },
-    {
-      "category": "Kultur",
-      "headline": "Cornelia Froboess ist im Alter von 83 Jahren gestorben",
-      "summary": "Cornelia Froboess ist im Alter von 83 Jahren gestorben. Anfang der Fünfzigerjahre wurde sie mit dem Lied „Pack die Badehose ein“ zum Kinderstar.",
-      "sources": 2
-    },
-    {
-      "category": "Wissen",
-      "headline": "Roman-Teleskop zeigt erste Aufnahmen aus dem All",
-      "summary": "Das Weltraumteleskop Nancy Grace Roman hat seine ersten Aufnahmen präsentiert.",
+      "headline": "Sorgen um KI-Finanzierung und Zinsen belasten Wall Street",
+      "summary": "Die US-Börsen sind am Donnerstag deutlich gefallen. Nach dem Zinsentscheid der US-Notenbank Fed belasteten Sorgen über die Finanzierung von KI-Projekten die Stimmung.",
       "sources": 2
     },
     {
       "category": "Leute",
-      "headline": "Pink äußert sich zur Trennung von Carey Hart",
-      "summary": "Pink hat sich erstmals öffentlich zur Trennung von Carey Hart geäußert.",
+      "headline": "Königin Camilla serviert schwer kranken Kindern das Weihnachtsessen",
+      "summary": "Königin Camilla hat schwer kranke Kinder zum Weihnachtsessen im Clarence House in London empfangen.",
+      "sources": 2
+    },
+    {
+      "category": "Sport",
+      "headline": "Formel 1 kehrt ab 2030 zu V8-Motoren zurück",
+      "summary": "Die Formel 1 soll ab der Saison 2030 wieder mit V8-Motoren fahren.",
+      "sources": 2
+    },
+    {
+      "category": "Wirtschaft",
+      "headline": "Jensen Huang soll bei Nvidia nur noch 1 US-Dollar Jahresgehalt erhalten",
+      "summary": "Nvidia-Chef Jensen Huang soll künftig nur noch ein Grundgehalt von 1 US-Dollar im Jahr erhalten.",
       "sources": 2
     },
     {
       "category": "Leute",
-      "headline": "Comic-Legende Frank Miller ist mit 69 Jahren gestorben",
-      "summary": "Frank Miller ist im Alter von 69 Jahren gestorben. Der US-amerikanische Autor und Zeichner prägte Batman neu und schuf die Comic-Reihe „Sin City“.",
+      "headline": "Jessica Biel spricht über den Beginn ihrer Beziehung mit Justin Timberlake",
+      "summary": "Jessica Biel hat in einer neuen Dokumentation über die Anfänge ihrer Beziehung zu Justin Timberlake gesprochen.",
       "sources": 2
     },
     {
-      "category": "Kultur",
-      "headline": "Banksy ehrt Michael Caine mit Graffiti in London",
-      "summary": "Banksy hat in London ein neues Werk geschaffen, das an Michael Caine erinnern soll.",
-      "sources": 2
-    },
-    {
-      "category": "Topthemen",
-      "headline": "Bayern verliert 3:5 gegen Slavia Prag und bangt ums Achtelfinale",
-      "summary": "Der FC Bayern hat in der Champions League mit 3:5 gegen Slavia Prag verloren.",
+      "category": "Wirtschaft",
+      "headline": "Trump stellt Verlängerung der Zollpause mit China in Aussicht",
+      "summary": "Im Handelsstreit zwischen den USA und China gilt derzeit eine Pause.",
       "sources": 2
     },
     {
       "category": "Technik",
-      "headline": "Binance verschiebt Bitcoin im Wert von 15 Milliarden US-Dollar",
-      "summary": "Die Kryptobörse Binance hat Bitcoin im Wert von rund 15 Milliarden US-Dollar auf neue Adressen übertragen.",
+      "headline": "Kodak will ab 2027 wieder Mikrofilm produzieren",
+      "summary": "Kodak will ab 2027 wieder Mikrofilm herstellen. Der US-Konzern setzt damit erneut auf ein analoges Speichermedium.",
       "sources": 2
     },
     {
-      "category": "Politik",
-      "headline": "Länder prüfen Erfolgsaussichten eines AfD-Verbots",
-      "summary": "Mehrere Bundesländer wollen eine Bund-Länder-Arbeitsgruppe zum Umgang mit der AfD einsetzen.",
+      "category": "Topthemen",
+      "headline": "Hoffenheim und Leverkusen gewinnen in der Europa League",
+      "summary": "Hoffenheim und Leverkusen haben ihre Spiele in der Europa League gewonnen.",
       "sources": 2
     },
     {
-      "category": "Leute",
-      "headline": "Johannes und Jessica Haller standen kurz vor der Trennung",
-      "summary": "Jessica und Johannes Haller haben öffentlich über eine schwere Krise in ihrer Ehe gesprochen.",
+      "category": "Sport",
+      "headline": "Malik Beasley gesteht, seine NBA-Statistiken beeinflusst zu haben",
+      "summary": "Malik Beasley hat vor Gericht eingeräumt, seine Statistiken als NBA-Spieler beeinflusst zu haben.",
       "sources": 2
-    },
-    {
-      "category": "Technik",
-      "headline": "Satellitenpläne könnten den Nachthimmel verändern",
-      "summary": "Ein Satellitenunternehmen plant, nachts Sonnenlicht auf die Erde zu lenken.",
-      "sources": 2
-    },
-    {
-      "category": "Gesundheit",
-      "headline": "Paartherapeut Eric Hegmann über Krisen in Beziehungen",
-      "summary": "Krisen gehören zu Beziehungen. Ob Paare daran wachsen oder scheitern, hängt laut Paartherapeut Eric Hegmann zunächst von den Beteiligten selbst ab.",
-      "sources": 1
     }
   ]
 }

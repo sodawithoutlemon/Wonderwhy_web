@@ -1,95 +1,95 @@
 {
-  "day": "2026-12-09",
+  "day": "2026-12-11",
   "edition": "es",
   "items": [
     {
       "category": "Cultura",
-      "headline": "Muere a los 69 años Frank Miller, figura clave del cómic",
-      "summary": "Frank Miller ha muerto a los 69 años. Guionista, dibujante y cineasta, fue una figura clave del cómic y creó obras como Sin City y 300.",
-      "sources": 4
-    },
-    {
-      "category": "Cultura",
-      "headline": "La bola negra logra 7 nominaciones a los Globos de Oro de 2027",
-      "summary": "La bola negra, dirigida por Javier Calvo y Javier Ambrossi, suma 7 nominaciones a los Globos de Oro de 2027.",
+      "headline": "Muere Don McLean, cantante y compositor de “American Pie”",
+      "summary": "Don McLean, cantante y compositor estadounidense, ha muerto a los 81 años en California.",
       "sources": 3
     },
     {
-      "category": "Deportes",
-      "headline": "El Villarreal vence 4-2 al Sabah y sigue en la pelea por el playoff",
-      "summary": "El Villarreal derrotó 4-2 al Sabah en La Cerámica, en un partido que se complicó más de lo esperado.",
-      "sources": 2
-    },
-    {
-      "category": "Economía",
-      "headline": "Francia confirma la construcción de 8 reactores nucleares",
-      "summary": "Emmanuel Macron ha confirmado la construcción de 8 reactores nucleares en Francia.",
-      "sources": 2
-    },
-    {
-      "category": "Internacional",
-      "headline": "Trump prevé un cambio político en Cuba en los próximos 2 años",
-      "summary": "Donald Trump prevé que se produzca un cambio político en Cuba «en los próximos 2 años».",
+      "category": "Salud",
+      "headline": "Alemania aprueba la donación de órganos salvo rechazo expreso",
+      "summary": "Alemania ha aprobado un sistema de donación de órganos general, salvo para quienes expresen que no quieren ser donantes.",
       "sources": 2
     },
     {
       "category": "Deportes",
-      "headline": "La familia Escotet acuerda comprar el 99% del Deportivo a Abanca",
-      "summary": "La familia Escotet ha acordado comprar a Abanca el 99% del capital social del Deportivo de A Coruña.",
+      "headline": "Sindárov, de 21 años, es el nuevo campeón del mundo de ajedrez",
+      "summary": "El uzbeko Javokhir Sindárov se ha proclamado campeón del mundo de ajedrez a los 21 años.",
+      "sources": 2
+    },
+    {
+      "category": "Nacional",
+      "headline": "Costa aplaza a enero el Consejo Europeo sobre el presupuesto de la UE",
+      "summary": "António Costa ha aplazado a enero el Consejo Europeo que debe decidir el presupuesto de la Unión Europea.",
       "sources": 2
     },
     {
       "category": "Cultura",
-      "headline": "Bad Bunny, icono del año 2026 para la revista Time",
-      "summary": "La revista Time ha elegido a Bad Bunny como icono del año 2026.",
+      "headline": "Supersubmarina volverá a los escenarios el 2 de marzo de 2027",
+      "summary": "Supersubmarina volverá a los escenarios 10 años después del accidente que apartó al grupo de la música.",
+      "sources": 2
+    },
+    {
+      "category": "Deportes",
+      "headline": "Gerard Farrés se pierde el Dakar 2027 por una lesión en el hombro",
+      "summary": "Gerard Farrés no participará en el Dakar 2027 por una lesión en el brazo izquierdo.",
       "sources": 2
     },
     {
       "category": "Salud",
-      "headline": "Ocho comunidades, en aviso amarillo por frío, niebla y fenómenos costeros",
-      "summary": "Ocho comunidades autónomas estarán este miércoles en aviso amarillo por distintos fenómenos meteorológicos.",
+      "headline": "Sanidad alerta del aumento de intoxicaciones por «polvo de mono»",
+      "summary": "Sanidad ha lanzado una alerta por el aumento de las intoxicaciones relacionadas con el «polvo de mono», un conjunto de estimulantes sintéticos.",
+      "sources": 2
+    },
+    {
+      "category": "Cultura",
+      "headline": "Obama incluye a Santana, Becky G y Maluma entre sus favoritos de 2026",
+      "summary": "Barack Obama ha compartido su tradicional lista de canciones favoritas de 2026.",
+      "sources": 2
+    },
+    {
+      "category": "Ciencia",
+      "headline": "Lancia celebra 120 años con el nuevo Gamma",
+      "summary": "Lancia cumple 120 años y presenta el nuevo Gamma, un modelo que recupera un nombre utilizado por la marca desde 1976.",
+      "sources": 1
+    },
+    {
+      "category": "Internacional",
+      "headline": "La reforma del Código de Familia marroquí sigue estancada 2 años después de recibir el aval de Mohamed VI",
+      "summary": "La reforma del Código de Familia de Marruecos sigue estancada 2 años después de que Mohamed VI la avalara.",
       "sources": 1
     },
     {
       "category": "Tecnología",
-      "headline": "La Audiencia de León descarta imponer un paso por una finca vecina",
-      "summary": "La Audiencia Provincial de León revisó el caso de un matrimonio que reclamó 314 euros por permitir el paso de sus vecinos por un antiguo portón de piedra.",
-      "sources": 1
-    },
-    {
-      "category": "Ciencia",
-      "headline": "Los caballos pueden aprovechar sulfuros cuando escasea el oxígeno",
-      "summary": "Los caballos tienen una adaptación genética que les permite recurrir al azufre cuando se les acaba el oxígeno.",
-      "sources": 1
-    },
-    {
-      "category": "Gente",
-      "headline": "Wendi Deng y Vladímir Putin, vinculados por un rumor de relación",
-      "summary": "La exmujer de Rupert Murdoch, Wendi Deng, habría iniciado una relación con el presidente ruso, Vladímir Putin, según una información publicada en Estados Unidos.",
-      "sources": 1
-    },
-    {
-      "category": "Política",
-      "headline": "Un vuelo de Gran Canaria a Córdoba regresa por una urgencia médica a bordo",
-      "summary": "Un vuelo de Binter con destino a Córdoba regresó este martes por la tarde al aeropuerto de Gran Canaria, pocos minutos después de despegar.",
+      "headline": "La Pobla de Segur, el pueblo pirenaico donde creció Carles Puyol",
+      "summary": "Carles Puyol pasó su infancia en La Pobla de Segur, en el Prepirineo de Lleida.",
       "sources": 1
     },
     {
       "category": "Economía",
-      "headline": "Kanal-Centre Pompidou abre al público en Bruselas",
-      "summary": "En Bruselas, el proyecto Kanal-Centre Pompidou abrió sus puertas al público el 28 de noviembre.",
+      "headline": "Cinco Días ofrece seguimiento de la Bolsa y el Ibex 35",
+      "summary": "Cinco Días mantiene una cobertura en directo de los mercados y de la actualidad bursátil.",
       "sources": 1
     },
     {
-      "category": "Tecnología",
-      "headline": "Digi crece en clientes, pero su ARPU cae frente al de Movistar",
-      "summary": "Digi superó los 3 millones de clientes de fibra y cerró su mejor trimestre de crecimiento neto en banda ancha.",
+      "category": "Economía",
+      "headline": "Doce cócteles reinterpretan los clásicos con aire setentero",
+      "summary": "Doce cócteles proponen una nueva lectura de grandes clásicos en un recorrido por la música y los iconos del pasado.",
       "sources": 1
     },
     {
-      "category": "Ciencia",
-      "headline": "Las sondas ESCAPADE ponen rumbo a Marte con un sobrevuelo terrestre propulsado",
-      "summary": "Las 2 sondas de la misión ESCAPADE sobrevolaron la Tierra el 7 y el 9 de noviembre de 2026, a unos 1.",
+      "category": "Gente",
+      "headline": "Un medio atribuye a Wendi Deng una relación «seria» con Putin",
+      "summary": "La revista Us Weekly asegura, citando a una fuente cercana a Vladimir Putin, que el presidente ruso mantiene una relación «seria» con Wendi Deng, exmujer del magnate Rupert Murdoch.",
+      "sources": 1
+    },
+    {
+      "category": "Política",
+      "headline": "Un guiso andaluz de origen humilde, hecho con espinas de pescado",
+      "summary": "En Andalucía hay un plato tradicional cuyo nombre puede sonar a amenaza.",
       "sources": 1
     }
   ]
