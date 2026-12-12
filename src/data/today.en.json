@@ -1,96 +1,96 @@
 {
-  "day": "2026-12-10",
+  "day": "2026-12-12",
   "edition": "en",
   "items": [
     {
       "category": "Entertainment",
-      "headline": "TelevisaUnivision names Juan Pablo Newman CEO, replacing Daniel Alegre",
-      "summary": "TelevisaUnivision has named its chief financial officer, Juan Pablo Newman, as its new chief executive.",
-      "sources": 3
+      "headline": "James Cameron denies bad blood with Disney after Skydance deal",
+      "summary": "James Cameron rejected claims that he has a strained relationship with Disney after signing an overall deal with Skydance.",
+      "sources": 2
+    },
+    {
+      "category": "Sports",
+      "headline": "Army-Navy matchup set for CBS and Paramount+ in 2026",
+      "summary": "The 2026 Army-Navy game is scheduled for MetLife Stadium in East Rutherford, New Jersey.",
+      "sources": 2
+    },
+    {
+      "category": "Sports",
+      "headline": "England draw Denmark, Colombia and Morocco at 2027 Women’s World Cup",
+      "summary": "England will face Denmark, Colombia and Morocco in Group B at the 2027 Women’s World Cup.",
+      "sources": 2
     },
     {
       "category": "Entertainment",
-      "headline": "Disney appoints Jennifer Prince to lead commercial partnerships",
-      "summary": "Disney has appointed Jennifer Prince to the newly created role of head of commercial partnerships.",
-      "sources": 3
+      "headline": "Hulu drops comedy pilot inspired by The Cable Guy",
+      "summary": "Hulu is not moving forward with a comedy pilot inspired by the 1996 film The Cable Guy.",
+      "sources": 2
+    },
+    {
+      "category": "Sports",
+      "headline": "FIA rejects McLaren bid to overturn Norris penalty",
+      "summary": "Formula 1’s governing body, the FIA, has rejected McLaren’s attempt to overturn a penalty given to Lando Norris at the Abu Dhabi Grand Prix.",
+      "sources": 2
     },
     {
       "category": "Entertainment",
-      "headline": "Fashion Police returns to E! with Tan France as host",
-      "summary": "Fashion Police is returning to E! after nearly a decade off the air, with Queer Eye fashion expert Tan France as host.",
-      "sources": 3
-    },
-    {
-      "category": "World",
-      "headline": "FBI Director Kash Patel made an unannounced trip to Russia",
-      "summary": "The United States confirmed that FBI Director Kash Patel made an unannounced trip to Russia.",
-      "sources": 3
-    },
-    {
-      "category": "Sports",
-      "headline": "Baylor quarterback D.J. Lagway to enter transfer portal and skip Texas Bowl",
-      "summary": "Baylor quarterback D. J.",
+      "headline": "Actor and martial artist Al Leong dies at 74",
+      "summary": "Al Leong, the actor and martial artist known for playing villains, has died at 74.",
       "sources": 2
     },
     {
-      "category": "Sports",
-      "headline": "Fury refuses Joshua’s handshake after weigh-in",
-      "summary": "Tyson Fury refused to shake Anthony Joshua’s hand after both fighters weighed in for their heavyweight showdown.",
-      "sources": 2
+      "category": "Business",
+      "headline": "30-year-old considers quitting and using 401(k) savings",
+      "summary": "A 30-year-old worker is considering leaving their job and living off money in a 401(k).",
+      "sources": 1
     },
     {
-      "category": "Sports",
-      "headline": "Chris Jones remembers Ian Robertson as a gifted, generous broadcaster",
-      "summary": "Former BBC rugby union correspondent Ian Robertson is being remembered by his successor, Chris Jones, as a broadcaster who could find the right words for the moment.",
-      "sources": 2
+      "category": "Health",
+      "headline": "Short-course immunotherapy clears detectable myeloma in 92% of trial patients",
+      "summary": "A phase 2 clinical trial found that a short course of immunotherapy eliminated detectable residual cancer in 92% of patients with multiple myeloma.",
+      "sources": 1
+    },
+    {
+      "category": "Technology",
+      "headline": "10 popular gadgets and services lost support in 2026",
+      "summary": "In 2026, 10 popular gadgets and services lost support as companies phased out devices and services.",
+      "sources": 1
     },
     {
       "category": "Science",
-      "headline": "NASA research tests tools for future Moon and Mars missions",
-      "summary": "Getting people to the Moon and Mars is only part of the challenge.",
-      "sources": 2
+      "headline": "Autonomous hovering robot could explore lunar lava tubes",
+      "summary": "An autonomous hovering robot could help explore lava tubes on the moon.",
+      "sources": 1
     },
     {
-      "category": "World",
-      "headline": "Trump says US will extend trade truce with China",
-      "summary": "President Donald Trump says the United States will extend its trade truce with China.",
-      "sources": 2
+      "category": "Business",
+      "headline": "19 stocks rose at least 5% as the S&P 500 fell this week",
+      "summary": "The S&P 500 fell this week, but 19 stocks moved higher by at least 5%.",
+      "sources": 1
     },
     {
-      "category": "World",
-      "headline": "Princess Diana’s ‘revenge dress’ sells for millions at New York auction",
-      "summary": "Princess Diana’s famous “revenge dress” sold at auction in New York, setting a record.",
-      "sources": 2
-    },
-    {
-      "category": "Politics",
-      "headline": "House passes bill to restrict stock trading by public officials",
-      "summary": "The House has passed a bill to restrict stock trading by lawmakers, presidents, vice presidents, and Supreme Court justices.",
-      "sources": 2
+      "category": "Technology",
+      "headline": "Google plans 4 Googlebook features for December 2026",
+      "summary": "Google plans to add 4 features to its new Googlebooks in a software update scheduled for December 2026.",
+      "sources": 1
     },
     {
       "category": "Science",
-      "headline": "NASA upgrades models to improve forecasts weeks and months ahead",
-      "summary": "NASA has upgraded a modeling system designed to improve outlooks for weeks and months ahead.",
-      "sources": 2
+      "headline": "Tulane lab builds an indoor river to study waterways",
+      "summary": "At Tulane University, scientists have built an indoor river in Blessey Hall to study how waterways evolve.",
+      "sources": 1
     },
     {
-      "category": "National",
-      "headline": "Fed raises rates despite Trump’s calls for cuts",
-      "summary": "The Federal Reserve raised interest rates by a quarter point, marking its second increase this year.",
-      "sources": 2
-    },
-    {
-      "category": "Politics",
-      "headline": "Trump expected to receive honorary FBI title at academy graduation",
-      "summary": "President Trump is expected to be named an honorary FBI special agent Thursday at the FBI Academy graduation in Quantico, Virginia.",
-      "sources": 2
+      "category": "Technology",
+      "headline": "Uber Eats offers $15 promo codes for December 2026",
+      "summary": "Uber Eats is promoting $15-off codes for December 2026, along with offers for new users and discounts for Uber One members.",
+      "sources": 1
     },
     {
       "category": "Politics",
-      "headline": "McConnell makes first Senate floor remarks since summer hospitalization",
-      "summary": "Sen. Mitch McConnell of Kentucky spoke on the Senate floor Wednesday for the first time since his hospitalization over the summer.",
-      "sources": 2
+      "headline": "Opinion piece urges American men to consider prenuptial agreements",
+      "summary": "An opinion piece argues that American men should consider prenuptial agreements to protect their assets in case of divorce.",
+      "sources": 1
     }
   ]
 }

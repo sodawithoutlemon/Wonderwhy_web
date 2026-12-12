@@ -1,95 +1,95 @@
 {
-  "day": "2026-12-11",
+  "day": "2026-12-12",
   "edition": "es",
   "items": [
     {
       "category": "Cultura",
-      "headline": "Muere Don McLean, cantante y compositor de “American Pie”",
-      "summary": "Don McLean, cantante y compositor estadounidense, ha muerto a los 81 años en California.",
+      "headline": "Muere Don McLean, cantante y compositor de “American Pie”, a los 81 años",
+      "summary": "Don McLean ha muerto a los 81 años en California por una enfermedad cardíaca.",
+      "sources": 4
+    },
+    {
+      "category": "Cultura",
+      "headline": "Carmen Iglesias deja la dirección de la Real Academia de la Historia tras 12 años",
+      "summary": "Carmen Iglesias ha anunciado que deja la dirección de la Real Academia de la Historia, cargo que ha ocupado durante 12 años.",
       "sources": 3
     },
     {
-      "category": "Salud",
-      "headline": "Alemania aprueba la donación de órganos salvo rechazo expreso",
-      "summary": "Alemania ha aprobado un sistema de donación de órganos general, salvo para quienes expresen que no quieren ser donantes.",
+      "category": "Cultura",
+      "headline": "Inés Fernández-Ordóñez, primera mujer al frente de la RAE",
+      "summary": "Inés Fernández-Ordóñez se ha convertido en la primera mujer al frente de la Real Academia Española en sus más de 3 siglos de historia.",
+      "sources": 3
+    },
+    {
+      "category": "Deportes",
+      "headline": "Levante y Alavés se enfrentan en la jornada 16 de LaLiga EA Sports",
+      "summary": "El Levante y el Deportivo Alavés se enfrentan en la jornada 16 de LaLiga EA Sports.",
       "sources": 2
     },
     {
       "category": "Deportes",
-      "headline": "Sindárov, de 21 años, es el nuevo campeón del mundo de ajedrez",
-      "summary": "El uzbeko Javokhir Sindárov se ha proclamado campeón del mundo de ajedrez a los 21 años.",
-      "sources": 2
-    },
-    {
-      "category": "Nacional",
-      "headline": "Costa aplaza a enero el Consejo Europeo sobre el presupuesto de la UE",
-      "summary": "António Costa ha aplazado a enero el Consejo Europeo que debe decidir el presupuesto de la Unión Europea.",
-      "sources": 2
-    },
-    {
-      "category": "Cultura",
-      "headline": "Supersubmarina volverá a los escenarios el 2 de marzo de 2027",
-      "summary": "Supersubmarina volverá a los escenarios 10 años después del accidente que apartó al grupo de la música.",
-      "sources": 2
-    },
-    {
-      "category": "Deportes",
-      "headline": "Gerard Farrés se pierde el Dakar 2027 por una lesión en el hombro",
-      "summary": "Gerard Farrés no participará en el Dakar 2027 por una lesión en el brazo izquierdo.",
+      "headline": "Julián Alvarez, seria duda ante el Valencia",
+      "summary": "Julián Alvarez es seria duda para el partido del Atlético de Madrid contra el Valencia, previsto para este domingo.",
       "sources": 2
     },
     {
       "category": "Salud",
-      "headline": "Sanidad alerta del aumento de intoxicaciones por «polvo de mono»",
-      "summary": "Sanidad ha lanzado una alerta por el aumento de las intoxicaciones relacionadas con el «polvo de mono», un conjunto de estimulantes sintéticos.",
+      "headline": "Un hombre produce espermatozoides tras recibir un trasplante de su testículo congelado",
+      "summary": "Un hombre que quedó estéril durante la infancia ha empezado a producir espermatozoides tras recibir un trasplante de su propio testículo, que había sido congelado.",
       "sources": 2
     },
     {
-      "category": "Cultura",
-      "headline": "Obama incluye a Santana, Becky G y Maluma entre sus favoritos de 2026",
-      "summary": "Barack Obama ha compartido su tradicional lista de canciones favoritas de 2026.",
+      "category": "Deportes",
+      "headline": "Boston Celtics y San Antonio Spurs disputan la final de la Copa NBA 2026",
+      "summary": "Boston Celtics y San Antonio Spurs se enfrentan en la final de la Copa NBA 2026.",
+      "sources": 2
+    },
+    {
+      "category": "Economía",
+      "headline": "La UE acuerda elevar los impuestos al tabaco y gravar los vapeadores",
+      "summary": "Los ministros de Economía y Finanzas de la Unión Europea han acordado reformar la fiscalidad del tabaco.",
+      "sources": 2
+    },
+    {
+      "category": "Economía",
+      "headline": "Transportes estudia conectar Teruel con la alta velocidad entre Madrid y Barcelona",
+      "summary": "El Ministerio de Transportes ha licitado la redacción de un estudio de viabilidad para conectar Teruel con la línea de alta velocidad Madrid-Barcelona.",
+      "sources": 2
+    },
+    {
+      "category": "Internacional",
+      "headline": "Malestar en la UE por la petición de España de aplazar el debate sobre las sanciones a Venezuela",
+      "summary": "Varios países de la Unión Europea han expresado desconcierto y malestar por la petición de España de aplazar el debate sobre las sanciones a Venezuela.",
+      "sources": 2
+    },
+    {
+      "category": "Política",
+      "headline": "Enrique Santiago denuncia que Argentina le impidió entrar y le devolvió a España",
+      "summary": "Enrique Santiago, diputado y secretario general del PCE, denunció que las autoridades argentinas le impidieron entrar en el país y le obligaron a regresar a España.",
       "sources": 2
     },
     {
       "category": "Ciencia",
-      "headline": "Lancia celebra 120 años con el nuevo Gamma",
-      "summary": "Lancia cumple 120 años y presenta el nuevo Gamma, un modelo que recupera un nombre utilizado por la marca desde 1976.",
+      "headline": "Por qué casi no hay insectos en el mar",
+      "summary": "Los insectos abundan en tierra y en el agua dulce, pero casi desaparecen en mar abierto.",
       "sources": 1
     },
     {
-      "category": "Internacional",
-      "headline": "La reforma del Código de Familia marroquí sigue estancada 2 años después de recibir el aval de Mohamed VI",
-      "summary": "La reforma del Código de Familia de Marruecos sigue estancada 2 años después de que Mohamed VI la avalara.",
+      "category": "Salud",
+      "headline": "HelpAge alerta de las barreras a la vida independiente de las personas mayores",
+      "summary": "HelpAge International España advierte de las dificultades que afrontan las personas mayores para mantener una vida independiente en su comunidad.",
       "sources": 1
     },
     {
       "category": "Tecnología",
-      "headline": "La Pobla de Segur, el pueblo pirenaico donde creció Carles Puyol",
-      "summary": "Carles Puyol pasó su infancia en La Pobla de Segur, en el Prepirineo de Lleida.",
+      "headline": "Palmira emigró a Argentina y la casa donde nació en Asturias está abandonada",
+      "summary": "Los hijos de Palmira buscaron en Asturias la casa donde nació su madre y pidieron ayuda a Álvaro, del canal Hilux Aventura.",
       "sources": 1
     },
     {
       "category": "Economía",
-      "headline": "Cinco Días ofrece seguimiento de la Bolsa y el Ibex 35",
-      "summary": "Cinco Días mantiene una cobertura en directo de los mercados y de la actualidad bursátil.",
-      "sources": 1
-    },
-    {
-      "category": "Economía",
-      "headline": "Doce cócteles reinterpretan los clásicos con aire setentero",
-      "summary": "Doce cócteles proponen una nueva lectura de grandes clásicos en un recorrido por la música y los iconos del pasado.",
-      "sources": 1
-    },
-    {
-      "category": "Gente",
-      "headline": "Un medio atribuye a Wendi Deng una relación «seria» con Putin",
-      "summary": "La revista Us Weekly asegura, citando a una fuente cercana a Vladimir Putin, que el presidente ruso mantiene una relación «seria» con Wendi Deng, exmujer del magnate Rupert Murdoch.",
-      "sources": 1
-    },
-    {
-      "category": "Política",
-      "headline": "Un guiso andaluz de origen humilde, hecho con espinas de pescado",
-      "summary": "En Andalucía hay un plato tradicional cuyo nombre puede sonar a amenaza.",
+      "headline": "La Google Fitbit Air puede configurarse con un iPhone y sincronizarse con Apple Health",
+      "summary": "La Google Fitbit Air se puede configurar con un iPhone y sincronizar con Apple Health.",
       "sources": 1
     }
   ]

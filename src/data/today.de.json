@@ -1,95 +1,95 @@
 {
-  "day": "2026-12-11",
+  "day": "2026-12-12",
   "edition": "de",
   "items": [
     {
+      "category": "Leute",
+      "headline": "Dokuserie blickt auf das Ende von *NSYNC zurück",
+      "summary": "Die Dokuserie „Timberlake“ nimmt das Ende von *NSYNC erneut in den Blick.",
+      "sources": 2
+    },
+    {
+      "category": "Technik",
+      "headline": "Bundestag plant QR-Code als Standard für Kassenbons",
+      "summary": "Beim Einkaufen soll künftig der QR-Code den Papierbon als Standard ablösen.",
+      "sources": 2
+    },
+    {
+      "category": "Topthemen",
+      "headline": "Schnee, Regen und Glätte zum 3. Advent",
+      "summary": "Am Sonntag bleibt es in Deutschland größtenteils regnerisch.",
+      "sources": 2
+    },
+    {
+      "category": "Wirtschaft",
+      "headline": "Volkswagen will ab den 2030er Jahren in Dresden Chips entwickeln",
+      "summary": "Volkswagen plant, in der Gläsernen Manufaktur in Dresden ab den 2030er Jahren eigene Chips zu entwickeln.",
+      "sources": 2
+    },
+    {
+      "category": "Topthemen",
+      "headline": "Hase und Volodin gewinnen das Grand-Prix-Finale",
+      "summary": "Minerva Hase und Nikita Volodin haben das Grand-Prix-Finale im Eiskunstlauf gewonnen.",
+      "sources": 2
+    },
+    {
       "category": "Politik",
-      "headline": "Sachsen-Anhalts Finanzminister verhängt Haushaltssperre",
-      "summary": "In Sachsen-Anhalt hat der neue Finanzminister Peter Kurth eine Haushaltssperre verhängt.",
-      "sources": 3
-    },
-    {
-      "category": "Topthemen",
-      "headline": "Von der Leyen will 2029 keine dritte Amtszeit",
-      "summary": "Ursula von der Leyen will nach dem Ende ihrer Amtszeit 2029 nicht erneut als Präsidentin der EU-Kommission kandidieren.",
-      "sources": 3
-    },
-    {
-      "category": "International",
-      "headline": "Von der Leyen will 2029 als EU-Kommissionspräsidentin aufhören",
-      "summary": "Ursula von der Leyen will nach 2029 nicht weiter an der Spitze der EU-Kommission stehen.",
+      "headline": "Flora Höner zu Altenschildesche tritt Amt als Staatssekretärin nicht an",
+      "summary": "Flora Höner zu Altenschildesche wird nicht Staatssekretärin in Sachsen-Anhalt.",
       "sources": 2
     },
     {
       "category": "Technik",
-      "headline": "Tencent investiert weitere 448 Millionen Euro in Ubisoft-Tochter",
-      "summary": "Tencent investiert weitere 448 Millionen Euro in Ubisoft. Der chinesische Konzern baut damit seinen Anteil an Vantage Studios aus.",
-      "sources": 2
-    },
-    {
-      "category": "Leute",
-      "headline": "Mark Zuckerberg erwartet sein viertes Kind",
-      "summary": "Mark Zuckerberg und seine Frau Priscilla Chan Zuckerberg erwarten ihr viertes Kind.",
+      "headline": "Voyager 1 sendet wieder Daten zur Erde",
+      "summary": "Voyager 1 sendet wieder Daten zur Erde. Seit Mitte November hatte die Raumsonde weitgehend geschwiegen.",
       "sources": 2
     },
     {
       "category": "Sport",
-      "headline": "Javokhir Sindarov wird erstmals Schach-Weltmeister",
-      "summary": "Der Usbeke Javokhir Sindarov ist erstmals Schach-Weltmeister.",
-      "sources": 2
-    },
-    {
-      "category": "Wirtschaft",
-      "headline": "Sorgen um KI-Finanzierung und Zinsen belasten Wall Street",
-      "summary": "Die US-Börsen sind am Donnerstag deutlich gefallen. Nach dem Zinsentscheid der US-Notenbank Fed belasteten Sorgen über die Finanzierung von KI-Projekten die Stimmung.",
-      "sources": 2
-    },
-    {
-      "category": "Leute",
-      "headline": "Königin Camilla serviert schwer kranken Kindern das Weihnachtsessen",
-      "summary": "Königin Camilla hat schwer kranke Kinder zum Weihnachtsessen im Clarence House in London empfangen.",
-      "sources": 2
-    },
-    {
-      "category": "Sport",
-      "headline": "Formel 1 kehrt ab 2030 zu V8-Motoren zurück",
-      "summary": "Die Formel 1 soll ab der Saison 2030 wieder mit V8-Motoren fahren.",
-      "sources": 2
-    },
-    {
-      "category": "Wirtschaft",
-      "headline": "Jensen Huang soll bei Nvidia nur noch 1 US-Dollar Jahresgehalt erhalten",
-      "summary": "Nvidia-Chef Jensen Huang soll künftig nur noch ein Grundgehalt von 1 US-Dollar im Jahr erhalten.",
-      "sources": 2
-    },
-    {
-      "category": "Leute",
-      "headline": "Jessica Biel spricht über den Beginn ihrer Beziehung mit Justin Timberlake",
-      "summary": "Jessica Biel hat in einer neuen Dokumentation über die Anfänge ihrer Beziehung zu Justin Timberlake gesprochen.",
-      "sources": 2
-    },
-    {
-      "category": "Wirtschaft",
-      "headline": "Trump stellt Verlängerung der Zollpause mit China in Aussicht",
-      "summary": "Im Handelsstreit zwischen den USA und China gilt derzeit eine Pause.",
-      "sources": 2
-    },
-    {
-      "category": "Technik",
-      "headline": "Kodak will ab 2027 wieder Mikrofilm produzieren",
-      "summary": "Kodak will ab 2027 wieder Mikrofilm herstellen. Der US-Konzern setzt damit erneut auf ein analoges Speichermedium.",
+      "headline": "Deutschlands Handballerinnen schlagen Polen und rücken dem EM-Halbfinale näher",
+      "summary": "Deutschlands Handballerinnen haben bei der Europameisterschaft auch gegen Polen gewonnen.",
       "sources": 2
     },
     {
       "category": "Topthemen",
-      "headline": "Hoffenheim und Leverkusen gewinnen in der Europa League",
-      "summary": "Hoffenheim und Leverkusen haben ihre Spiele in der Europa League gewonnen.",
+      "headline": "Hopp und Littler erreichen bei der Darts-WM Runde 2",
+      "summary": "Max Hopp und Luke Littler sind bei der Darts-Weltmeisterschaft in London in die 2.",
+      "sources": 2
+    },
+    {
+      "category": "Leute",
+      "headline": "Justin Timberlake erzählt von der Trennung von Britney Spears",
+      "summary": "Justin Timberlake hat erstmals seine Sicht auf das Ende seiner Beziehung mit Britney Spears geschildert.",
+      "sources": 2
+    },
+    {
+      "category": "Technik",
+      "headline": "Warum Windows Spiele wie Solitär mitbrachte",
+      "summary": "Der frühere Microsoft-Mitarbeiter Dave Plummer hat erklärt, warum Spiele wie Solitär und Minesweeper in Windows integriert wurden.",
       "sources": 2
     },
     {
       "category": "Sport",
-      "headline": "Malik Beasley gesteht, seine NBA-Statistiken beeinflusst zu haben",
-      "summary": "Malik Beasley hat vor Gericht eingeräumt, seine Statistiken als NBA-Spieler beeinflusst zu haben.",
+      "headline": "Netflix sichert sich US-Rechte für die nächsten beiden Fußball-Weltmeisterschaften",
+      "summary": "Netflix hat sich nach übereinstimmenden Medienberichten die Übertragungsrechte in den USA für die nächsten beiden Fußball-Weltmeisterschaften der Männer gesichert.",
+      "sources": 2
+    },
+    {
+      "category": "Leute",
+      "headline": "Prinzessin Kate lädt zum Weihnachtsgottesdienst in der Westminster Abbey",
+      "summary": "Prinzessin Kate hat zum traditionellen Weihnachtsgottesdienst in der Westminster Abbey eingeladen.",
+      "sources": 2
+    },
+    {
+      "category": "Sport",
+      "headline": "Deutschland trifft bei Frauen-WM auf Norwegen und Südkorea",
+      "summary": "Bei der Fußball-Weltmeisterschaft der Frauen im kommenden Jahr in Brasilien trifft Deutschland in der Gruppenphase auf Norwegen und Südkorea.",
+      "sources": 2
+    },
+    {
+      "category": "Wirtschaft",
+      "headline": "Freiburger Café verlangt Aufpreis für Kuhmilch",
+      "summary": "In einem Café in Freiburg ist Hafermilch die Standardoption für Kaffee.",
       "sources": 2
     }
   ]

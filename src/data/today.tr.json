@@ -1,95 +1,95 @@
 {
-  "day": "2026-12-11",
+  "day": "2026-12-12",
   "edition": "tr",
   "items": [
     {
       "category": "Ekonomi",
-      "headline": "Rekabet cezalarının alt sınırı 2027’de 386 bin 666 liraya yükseliyor",
-      "summary": "Rekabetin Korunması Hakkında Kanun kapsamındaki idari para cezalarının alt sınırı, 2027 yılı için 386 bin 666 lira 40 kuruşa yükseltildi.",
+      "headline": "Gabar'da 78 milyon varil petrol üretildi, ekonomiye 6,3 milyar dolar katkı sağlandı",
+      "summary": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar’da bugüne kadar üretilen petrolün Türkiye ekonomisine 6,3 milyar dolarlık katkı sağladığını açıkladı.",
+      "sources": 5
+    },
+    {
+      "category": "Gündem",
+      "headline": "Erdoğan, Muhammed bin Selman ile telefonda görüştü",
+      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Suudi Arabistan Veliaht Prensi Muhammed bin Selman ile telefon görüşmesi yaptı.",
       "sources": 4
     },
     {
       "category": "Gündem",
-      "headline": "Deniz Yavuzyılmaz, YENİ Parti’den istifa etti",
-      "summary": "YENİ Parti Genel Başkan Yardımcısı ve Zonguldak Milletvekili Deniz Yavuzyılmaz, partisinden istifa ettiğini açıkladı.",
+      "headline": "Erdoğan çifti Meryem Aladağ ve Elif Doğu'ya tablet hediye etti",
+      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan ve eşi Emine Erdoğan, Dünya Engelliler Günü programındaki performanslarıyla dikkat çeken Meryem Aladağ ve Elif Doğu'ya tablet hediye etti.",
       "sources": 4
     },
     {
       "category": "Ekonomi",
-      "headline": "Şimşek: 2027'de reel sektöre daha güçlü destek verilecek",
-      "summary": "Hazine ve Maliye Bakanı Mehmet Şimşek, reel sektörün yaşadığı sıkıntıların farkında olduklarını söyledi.",
-      "sources": 4
+      "headline": "TİGEM 1120 ton mahsul buğday satacak",
+      "summary": "Tarım İşletmeleri Genel Müdürlüğü TİGEM’e bağlı Gökhöyük Tarım İşletmesi Müdürlüğü, 1120 ton mahsul buğday satacak.",
+      "sources": 3
     },
     {
       "category": "Gündem",
-      "headline": "Resmi Gazete'de atama ve görevden alma kararları yayımlandı",
-      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın imzasını taşıyan atama ve görevden alma kararları Resmi Gazete'de yayımlandı.",
-      "sources": 4
+      "headline": "Eğitim süreçlerinin güvenliği genelgesi Resmi Gazete’de yayımlandı",
+      "summary": "Eğitim Süreçlerinin Güvenliği konulu Cumhurbaşkanlığı Genelgesi Resmi Gazete’de yayımlandı.",
+      "sources": 3
     },
     {
       "category": "Ekonomi",
-      "headline": "Sanayi üretimi ekimde aylık geriledi, yıllık arttı",
-      "summary": "Türkiye’de sanayi üretim endeksi ekim ayında bir önceki aya göre yüzde 0,5 geriledi.",
-      "sources": 4
+      "headline": "Ekimde cari işlemler hesabı 1 milyar 43 milyon dolar fazla verdi",
+      "summary": "Türkiye’nin cari işlemler hesabı, ekim ayında 1 milyar 43 milyon dolar fazla verdi.",
+      "sources": 3
     },
     {
       "category": "Teknoloji",
-      "headline": "Nvidia CEO’su Jensen Huang’ın yıllık maaşı 1 dolara indirildi",
-      "summary": "Nvidia CEO’su Jensen Huang’ın yıllık temel maaşı 1 dolara düşürüldü.",
-      "sources": 3
-    },
-    {
-      "category": "Gündem",
-      "headline": "Ahmet Türk ve Sofya Alağaş görevlerine iade edildi",
-      "summary": "İçişleri Bakanlığı, Mardin Büyükşehir Belediye Başkanı Ahmet Türk ile Siirt Belediye Başkanı Sofya Alağaş'ın görevlerine iade edildiğini duyurdu.",
-      "sources": 3
+      "headline": "Unreal Engine 5.9 yayınlandı",
+      "summary": "Epic Games, Unreal Engine 5. 9'u yayınladı.",
+      "sources": 2
     },
     {
       "category": "Bilim",
-      "headline": "Uzay istasyonundaki araştırmalar Ay ve Mars’ta yaşamı destekleyecek",
-      "summary": "Ay’a ve Mars’a insan göndermek, orada kalıcı olmanın yalnızca ilk adımı.",
+      "headline": "T3 FPV Dron Akademisi staj programına başvurular başladı",
+      "summary": "Üniversite öğrencilerine yönelik T3 FPV Dron Akademisi Staj Programı için başvurular başladı.",
+      "sources": 2
+    },
+    {
+      "category": "Kültür",
+      "headline": "Selimiye Yazma Eser Kütüphanesi’nden 30 yazma eser ziyarete açıldı",
+      "summary": "Selimiye Yazma Eser Kütüphanesi’nin koleksiyonunda yer alan 450 yıllık 30 yazma eser, ziyaretçilerin ilgisine sunuldu.",
       "sources": 2
     },
     {
       "category": "Kültür",
       "headline": "2026 Kültür ve Turizm Bakanlığı Özel Ödülleri'nin sahipleri açıklandı",
-      "summary": "2026 yılı Kültür ve Turizm Bakanlığı Özel Ödülleri'ne 4 kurum layık görüldü.",
+      "summary": "2026 Kültür ve Turizm Bakanlığı Özel Ödülleri'ne 4 kurum layık görüldü.",
+      "sources": 2
+    },
+    {
+      "category": "Kültür",
+      "headline": "Bu hafta sinemalarda 7 film vizyona giriyor",
+      "summary": "Bu hafta sinema salonlarında 7 film vizyona girecek. Seçkide dram, aksiyon, gerilim ve animasyon türlerinden yapımlar bulunuyor.",
       "sources": 2
     },
     {
       "category": "Magazin",
-      "headline": "Mark Zuckerberg ve Priscilla Chan dördüncü çocuklarını bekliyor",
-      "summary": "Meta CEO'su Mark Zuckerberg ve eşi Priscilla Chan, dördüncü çocuklarını beklediklerini duyurdu.",
-      "sources": 2
-    },
-    {
-      "category": "Bilim",
-      "headline": "NASA, haftalar ve aylar sonrası için hava tahmin modelini yeniledi",
-      "summary": "NASA, haftalar ve aylar sonrasına yönelik hava tahminlerini geliştirmek için modelleme sistemini yeniledi.",
+      "headline": "Özcan Deniz, 3 milyon dolarlık villa iddiasını yalanladı",
+      "summary": "Özcan Deniz, eski eşi Feyza Aktan’a 3 milyon dolarlık villa aldığı iddiasını yalanladı.",
       "sources": 2
     },
     {
       "category": "Teknoloji",
-      "headline": "TIME, 2026 yılının kişisi olarak Dario Amodei’yi seçti",
-      "summary": "TIME dergisi, Anthropic CEO’su Dario Amodei’yi 2026 yılının kişisi ilan etti.",
+      "headline": "Apple, 2027’de 4 Pro iPhone modeli tanıtabilir",
+      "summary": "Apple’ın, iPhone’un 20. yılı olan 2027’de 4 farklı Pro modeli tanıtabileceği öne sürüldü.",
+      "sources": 2
+    },
+    {
+      "category": "Teknoloji",
+      "headline": "WhatsApp, sesli çıkartmaları Android ve iOS’a sunuyor",
+      "summary": "WhatsApp, Android ve iOS kullanıcılarına sesli çıkartma özelliğini sunuyor.",
       "sources": 2
     },
     {
       "category": "Magazin",
-      "headline": "Ahu Yağtu, Bora Cengiz’in 36’ncı yaşını kutladı",
-      "summary": "Ahu Yağtu, sevgilisi oyuncu Bora Cengiz’in 36’ncı yaşını romantik bir paylaşımla kutladı.",
-      "sources": 2
-    },
-    {
-      "category": "Teknoloji",
-      "headline": "Epic Games Store’da haftanın ücretsiz oyunu erişime açıldı",
-      "summary": "Epic Games Store, bu hafta ücretsiz bir oyun sunuyor. DonanımHaber’in aktardığı bilgiye göre oyun, 10 Aralık’tan 17 Aralık’a kadar kütüphaneye eklenebilecek ve 1.",
-      "sources": 2
-    },
-    {
-      "category": "Bilim",
-      "headline": "Levent Alpöge, yapay zekâ desteğiyle matematik problemlerini çözdüğünü öne sürdü",
-      "summary": "Türk matematikçi Levent Alpöge, modern matematiğin onlarca yıldır çözülemeyen bazı problemlerini yapay zekâ desteğiyle çözdüğünü öne sürdü.",
+      "headline": "Nur Fettahoğlu, Nebahat Çehre’yi ilk gördüğü günü anlattı",
+      "summary": "Oyuncu Nur Fettahoğlu, Nebahat Çehre’yi ilk gördüğü anı anlattı.",
       "sources": 2
     }
   ]
