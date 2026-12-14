@@ -1,95 +1,95 @@
 {
-  "day": "2026-12-12",
+  "day": "2026-12-14",
   "edition": "es",
   "items": [
     {
-      "category": "Cultura",
-      "headline": "Muere Don McLean, cantante y compositor de “American Pie”, a los 81 años",
-      "summary": "Don McLean ha muerto a los 81 años en California por una enfermedad cardíaca.",
-      "sources": 4
-    },
-    {
-      "category": "Cultura",
-      "headline": "Carmen Iglesias deja la dirección de la Real Academia de la Historia tras 12 años",
-      "summary": "Carmen Iglesias ha anunciado que deja la dirección de la Real Academia de la Historia, cargo que ha ocupado durante 12 años.",
-      "sources": 3
-    },
-    {
-      "category": "Cultura",
-      "headline": "Inés Fernández-Ordóñez, primera mujer al frente de la RAE",
-      "summary": "Inés Fernández-Ordóñez se ha convertido en la primera mujer al frente de la Real Academia Española en sus más de 3 siglos de historia.",
-      "sources": 3
-    },
-    {
-      "category": "Deportes",
-      "headline": "Levante y Alavés se enfrentan en la jornada 16 de LaLiga EA Sports",
-      "summary": "El Levante y el Deportivo Alavés se enfrentan en la jornada 16 de LaLiga EA Sports.",
-      "sources": 2
-    },
-    {
-      "category": "Deportes",
-      "headline": "Julián Alvarez, seria duda ante el Valencia",
-      "summary": "Julián Alvarez es seria duda para el partido del Atlético de Madrid contra el Valencia, previsto para este domingo.",
-      "sources": 2
-    },
-    {
-      "category": "Salud",
-      "headline": "Un hombre produce espermatozoides tras recibir un trasplante de su testículo congelado",
-      "summary": "Un hombre que quedó estéril durante la infancia ha empezado a producir espermatozoides tras recibir un trasplante de su propio testículo, que había sido congelado.",
-      "sources": 2
-    },
-    {
-      "category": "Deportes",
-      "headline": "Boston Celtics y San Antonio Spurs disputan la final de la Copa NBA 2026",
-      "summary": "Boston Celtics y San Antonio Spurs se enfrentan en la final de la Copa NBA 2026.",
-      "sources": 2
-    },
-    {
-      "category": "Economía",
-      "headline": "La UE acuerda elevar los impuestos al tabaco y gravar los vapeadores",
-      "summary": "Los ministros de Economía y Finanzas de la Unión Europea han acordado reformar la fiscalidad del tabaco.",
-      "sources": 2
-    },
-    {
-      "category": "Economía",
-      "headline": "Transportes estudia conectar Teruel con la alta velocidad entre Madrid y Barcelona",
-      "summary": "El Ministerio de Transportes ha licitado la redacción de un estudio de viabilidad para conectar Teruel con la línea de alta velocidad Madrid-Barcelona.",
-      "sources": 2
-    },
-    {
       "category": "Internacional",
-      "headline": "Malestar en la UE por la petición de España de aplazar el debate sobre las sanciones a Venezuela",
-      "summary": "Varios países de la Unión Europea han expresado desconcierto y malestar por la petición de España de aplazar el debate sobre las sanciones a Venezuela.",
+      "headline": "Israel anuncia el regreso de su embajadora a España y reabrirá su embajada en Irlanda",
+      "summary": "Israel devolverá a su embajadora a España y reabrirá su embajada en Irlanda.",
+      "sources": 3
+    },
+    {
+      "category": "Nacional",
+      "headline": "Ocho presidentes autonómicos prevén subirse el sueldo en 2027",
+      "summary": "Los presidentes de Aragón, Cantabria, Castilla-La Mancha, Navarra, Extremadura, Galicia, La Rioja y Asturias prevén aumentar su sueldo en 2027.",
+      "sources": 3
+    },
+    {
+      "category": "Deportes",
+      "headline": "Mourinho pide dejar en paz a Vinicius y descarta la salida de Thiago",
+      "summary": "José Mourinho defendió a Vinicius y pidió que le dejen en paz.",
       "sources": 2
     },
     {
-      "category": "Política",
-      "headline": "Enrique Santiago denuncia que Argentina le impidió entrar y le devolvió a España",
-      "summary": "Enrique Santiago, diputado y secretario general del PCE, denunció que las autoridades argentinas le impidieron entrar en el país y le obligaron a regresar a España.",
+      "category": "Deportes",
+      "headline": "Martín Landaluce gana invicto las NextGen ATP Finals",
+      "summary": "Martín Landaluce se proclamó campeón de las NextGen ATP Finals tras vencer al estadounidense Darwin Blanch en la final.",
       "sources": 2
     },
     {
-      "category": "Ciencia",
-      "headline": "Por qué casi no hay insectos en el mar",
-      "summary": "Los insectos abundan en tierra y en el agua dulce, pero casi desaparecen en mar abierto.",
+      "category": "Nacional",
+      "headline": "El PP no obstaculizará que PNV y Coalición Canaria formen grupo en el Congreso",
+      "summary": "El Partido Popular no pondrá obstáculos a que el PNV y Coalición Canaria formen un grupo parlamentario propio en el Congreso.",
+      "sources": 2
+    },
+    {
+      "category": "Deportes",
+      "headline": "Mastantuono falla un penalti y también el rechace ante el Parma",
+      "summary": "Mastantuono falló un penalti y tampoco logró aprovechar el rechace, con la portería vacía.",
+      "sources": 2
+    },
+    {
+      "category": "Economía",
+      "headline": "La alta velocidad entre Madrid y Andalucía sigue suspendida a 10 días de Nochebuena",
+      "summary": "La alta velocidad entre Madrid y Andalucía continúa suspendida cuando faltan 10 días para Nochebuena.",
       "sources": 1
     },
     {
       "category": "Salud",
-      "headline": "HelpAge alerta de las barreras a la vida independiente de las personas mayores",
-      "summary": "HelpAge International España advierte de las dificultades que afrontan las personas mayores para mantener una vida independiente en su comunidad.",
+      "headline": "Estabilidad en la Península y Baleares, con nieblas y lluvias en La Palma",
+      "summary": "La Agencia Estatal de Meteorología prevé para este lunes tiempo estable en la Península y Baleares.",
+      "sources": 1
+    },
+    {
+      "category": "Ciencia",
+      "headline": "La psicología cuestiona que desaparecer en una relación sea propio de narcisistas",
+      "summary": "Una revisión de estudios sobre relaciones sentimentales cuestiona que cortar el contacto sin dar explicaciones sea una conducta propia de las personas narcisistas.",
+      "sources": 1
+    },
+    {
+      "category": "Gente",
+      "headline": "Un medio estadounidense vincula a Wendi Deng con Vladímir Putin",
+      "summary": "La revista estadounidense US Magazine asegura que Wendi Deng, exmujer del magnate Rupert Murdoch, mantiene una relación con el presidente ruso, Vladímir Putin.",
       "sources": 1
     },
     {
       "category": "Tecnología",
-      "headline": "Palmira emigró a Argentina y la casa donde nació en Asturias está abandonada",
-      "summary": "Los hijos de Palmira buscaron en Asturias la casa donde nació su madre y pidieron ayuda a Álvaro, del canal Hilux Aventura.",
+      "headline": "Varios tractores derriban un aerogenerador de 37 toneladas en Alemania",
+      "summary": "Varios tractores derribaron el 9 de agosto un aerogenerador de 37 toneladas en Krummhörn, en Frisia Oriental.",
+      "sources": 1
+    },
+    {
+      "category": "Cultura",
+      "headline": "La comedia como matemática de la risa y el Holocausto",
+      "summary": "La comedia se presenta como una cuestión de matemáticas: depende de factores, ritmo y geometría.",
+      "sources": 1
+    },
+    {
+      "category": "Ciencia",
+      "headline": "Paloma San Basilio explica el desayuno que mantiene en su rutina diaria",
+      "summary": "Paloma San Basilio, de 76 años, ha contado que desayuna un huevo pasado por agua, nueces, zumo de naranja, lino dorado y tostada.",
+      "sources": 1
+    },
+    {
+      "category": "Tecnología",
+      "headline": "Una Smart TV puede ir lenta aunque su pantalla siga en buen estado",
+      "summary": "Una televisión inteligente puede empezar a ir lenta al cabo de unos años, aunque la pantalla siga viéndose como el primer día.",
       "sources": 1
     },
     {
       "category": "Economía",
-      "headline": "La Google Fitbit Air puede configurarse con un iPhone y sincronizarse con Apple Health",
-      "summary": "La Google Fitbit Air se puede configurar con un iPhone y sincronizar con Apple Health.",
+      "headline": "Waze permite activar la voz de Papá Noel y su trineo",
+      "summary": "Waze ofrece una opción para dar un toque navideño a los viajes: activar la voz de Papá Noel y la presencia de su trineo en la aplicación.",
       "sources": 1
     }
   ]

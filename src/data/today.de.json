@@ -1,96 +1,96 @@
 {
-  "day": "2026-12-12",
+  "day": "2026-12-14",
   "edition": "de",
   "items": [
     {
+      "category": "Topthemen",
+      "headline": "Deutsche Handballerinnen besiegen Frankreich mit 23:22",
+      "summary": "Deutschlands Handballerinnen haben Frankreich bei der Europameisterschaft mit 23:22 besiegt.",
+      "sources": 3
+    },
+    {
+      "category": "Sport",
+      "headline": "Lindsey Vonn wegen Hautkrebs operiert",
+      "summary": "Skirennfahrerin Lindsey Vonn ist wegen Hautkrebs operiert worden.",
+      "sources": 3
+    },
+    {
       "category": "Leute",
-      "headline": "Dokuserie blickt auf das Ende von *NSYNC zurück",
-      "summary": "Die Dokuserie „Timberlake“ nimmt das Ende von *NSYNC erneut in den Blick.",
+      "headline": "Natascha Ochsenknecht verbringt Weihnachten mit ihrer Mutter in Berlin",
+      "summary": "Natascha Ochsenknecht feiert Weihnachten in diesem Jahr ohne ihre Kinder.",
       "sources": 2
+    },
+    {
+      "category": "Sport",
+      "headline": "Darts-WM 2027 läuft von Dezember bis Januar",
+      "summary": "Die Darts-WM 2027 läuft von Mitte Dezember bis Anfang Januar in London.",
+      "sources": 2
+    },
+    {
+      "category": "Sport",
+      "headline": "FC Bayern trifft im DFB-Pokalviertelfinale auf Augsburg",
+      "summary": "Der FC Bayern muss im Viertelfinale des DFB-Pokals beim FC Augsburg antreten.",
+      "sources": 2
+    },
+    {
+      "category": "Kultur",
+      "headline": "Miosga: Kramp-Karrenbauer und Steinbrück kritisieren den Zustand von CDU und SPD",
+      "summary": "Bei Caren Miosga haben Annegret Kramp-Karrenbauer und Peer Steinbrück die Lage von CDU und SPD kritisch analysiert.",
+      "sources": 1
     },
     {
       "category": "Technik",
-      "headline": "Bundestag plant QR-Code als Standard für Kassenbons",
-      "summary": "Beim Einkaufen soll künftig der QR-Code den Papierbon als Standard ablösen.",
-      "sources": 2
+      "headline": "Albanese fordert menschliche Kontrolle über KI",
+      "summary": "Australiens Premierminister Anthony Albanese fordert strengere Kontrollen für künstliche Intelligenz.",
+      "sources": 1
     },
     {
-      "category": "Topthemen",
-      "headline": "Schnee, Regen und Glätte zum 3. Advent",
-      "summary": "Am Sonntag bleibt es in Deutschland größtenteils regnerisch.",
-      "sources": 2
+      "category": "Wissen",
+      "headline": "Wie Verdauungsorgane miteinander kommunizieren",
+      "summary": "Leber, Magen, Darm, Bauchspeicheldrüse und Galle arbeiten nicht unabhängig voneinander.",
+      "sources": 1
+    },
+    {
+      "category": "Gesundheit",
+      "headline": "11 Krankenkassen wollen ihre Beitragssätze 2027 senken",
+      "summary": "11 gesetzliche Krankenkassen wollen 2027 ihre Beitragssätze senken.",
+      "sources": 1
+    },
+    {
+      "category": "International",
+      "headline": "G20-Treffen in Miami: Wachstum im Fokus, Misstrauen als Risiko",
+      "summary": "Die G20-Staaten treffen sich heute in Miami. Sie wollen die schwache Weltkonjunktur ankurbeln.",
+      "sources": 1
     },
     {
       "category": "Wirtschaft",
-      "headline": "Volkswagen will ab den 2030er Jahren in Dresden Chips entwickeln",
-      "summary": "Volkswagen plant, in der Gläsernen Manufaktur in Dresden ab den 2030er Jahren eigene Chips zu entwickeln.",
-      "sources": 2
+      "headline": "Rettungsversuch für Theo-Müller-Saucenwerk scheitert",
+      "summary": "Ulrich Siegmund wollte sich kurz nach seinem Amtsantritt als Retter eines bedrohten Saucenwerks von Theo Müller präsentieren.",
+      "sources": 1
     },
     {
-      "category": "Topthemen",
-      "headline": "Hase und Volodin gewinnen das Grand-Prix-Finale",
-      "summary": "Minerva Hase und Nikita Volodin haben das Grand-Prix-Finale im Eiskunstlauf gewonnen.",
-      "sources": 2
+      "category": "International",
+      "headline": "Putin schaltet sich per Video zum G20-Gipfel in Florida hinzu",
+      "summary": "Donald Trump lädt zum G20-Gipfel in seinen Golfclub in Florida ein.",
+      "sources": 1
     },
     {
-      "category": "Politik",
-      "headline": "Flora Höner zu Altenschildesche tritt Amt als Staatssekretärin nicht an",
-      "summary": "Flora Höner zu Altenschildesche wird nicht Staatssekretärin in Sachsen-Anhalt.",
-      "sources": 2
+      "category": "Wissen",
+      "headline": "Esa plant eigenen bemannten Zugang zum All bis 2036",
+      "summary": "Europäische Astronauten sind bisher darauf angewiesen, dass die Nasa sie ins All bringt.",
+      "sources": 1
     },
     {
-      "category": "Technik",
-      "headline": "Voyager 1 sendet wieder Daten zur Erde",
-      "summary": "Voyager 1 sendet wieder Daten zur Erde. Seit Mitte November hatte die Raumsonde weitgehend geschwiegen.",
-      "sources": 2
-    },
-    {
-      "category": "Sport",
-      "headline": "Deutschlands Handballerinnen schlagen Polen und rücken dem EM-Halbfinale näher",
-      "summary": "Deutschlands Handballerinnen haben bei der Europameisterschaft auch gegen Polen gewonnen.",
-      "sources": 2
-    },
-    {
-      "category": "Topthemen",
-      "headline": "Hopp und Littler erreichen bei der Darts-WM Runde 2",
-      "summary": "Max Hopp und Luke Littler sind bei der Darts-Weltmeisterschaft in London in die 2.",
-      "sources": 2
-    },
-    {
-      "category": "Leute",
-      "headline": "Justin Timberlake erzählt von der Trennung von Britney Spears",
-      "summary": "Justin Timberlake hat erstmals seine Sicht auf das Ende seiner Beziehung mit Britney Spears geschildert.",
-      "sources": 2
-    },
-    {
-      "category": "Technik",
-      "headline": "Warum Windows Spiele wie Solitär mitbrachte",
-      "summary": "Der frühere Microsoft-Mitarbeiter Dave Plummer hat erklärt, warum Spiele wie Solitär und Minesweeper in Windows integriert wurden.",
-      "sources": 2
-    },
-    {
-      "category": "Sport",
-      "headline": "Netflix sichert sich US-Rechte für die nächsten beiden Fußball-Weltmeisterschaften",
-      "summary": "Netflix hat sich nach übereinstimmenden Medienberichten die Übertragungsrechte in den USA für die nächsten beiden Fußball-Weltmeisterschaften der Männer gesichert.",
-      "sources": 2
-    },
-    {
-      "category": "Leute",
-      "headline": "Prinzessin Kate lädt zum Weihnachtsgottesdienst in der Westminster Abbey",
-      "summary": "Prinzessin Kate hat zum traditionellen Weihnachtsgottesdienst in der Westminster Abbey eingeladen.",
-      "sources": 2
-    },
-    {
-      "category": "Sport",
-      "headline": "Deutschland trifft bei Frauen-WM auf Norwegen und Südkorea",
-      "summary": "Bei der Fußball-Weltmeisterschaft der Frauen im kommenden Jahr in Brasilien trifft Deutschland in der Gruppenphase auf Norwegen und Südkorea.",
-      "sources": 2
+      "category": "Kultur",
+      "headline": "Guggenheim Abu Dhabi ist fertig",
+      "summary": "Nach 20 Jahren Planung ist das Guggenheim Abu Dhabi fertig. Das Museum ist zehnmal so groß wie sein Vorbild in New York und gilt als Vermächtnis des Architekten Frank Gehry.",
+      "sources": 1
     },
     {
       "category": "Wirtschaft",
-      "headline": "Freiburger Café verlangt Aufpreis für Kuhmilch",
-      "summary": "In einem Café in Freiburg ist Hafermilch die Standardoption für Kaffee.",
-      "sources": 2
+      "headline": "Einlagensicherungsfonds stützt Merkur Bank mit 175 Millionen Euro",
+      "summary": "Der Einlagensicherungsfonds der Privatbanken muss die Merkur Bank in München mit 175 Millionen Euro stützen.",
+      "sources": 1
     }
   ]
 }
