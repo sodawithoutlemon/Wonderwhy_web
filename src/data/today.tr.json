@@ -1,95 +1,95 @@
 {
-  "day": "2026-12-14",
+  "day": "2026-12-16",
   "edition": "tr",
   "items": [
     {
-      "category": "Gündem",
-      "headline": "DMM, Türkiye’nin başka bir ülkeye uçak hibe ettiği iddiasını yalanladı",
-      "summary": "Cumhurbaşkanlığı İletişim Başkanlığı Dezenformasyonla Mücadele Merkezi, Türkiye’nin başka bir ülkeye uçak hibe ettiği yönündeki iddiaları yalanladı.",
-      "sources": 4
-    },
-    {
-      "category": "Magazin",
-      "headline": "Ferdi Tayfur’un ailesinden yıllar sonra paylaşılan fotoğraf",
-      "summary": "Ferdi Tayfur’un yeğeni Şirin Gözalıcı, sanatçının oğlu Taha Ferdi Tayfur’un annesi Habibe Ümyani Demir’in de yer aldığı eski bir aile fotoğrafını paylaştı.",
+      "category": "Ekonomi",
+      "headline": "TCMB, kredi büyümesine dayalı zorunlu karşılık uygulamasını 2028'e uzattı",
+      "summary": "Türkiye Cumhuriyet Merkez Bankası, kredi büyümesine ve kredili mevduat hesabı limitlerindeki artışa dayalı zorunlu karşılık uygulamalarının süresini uzattı.",
       "sources": 3
     },
     {
       "category": "Ekonomi",
-      "headline": "Ekimde elektrik üretimi arttı, doğal gaz ithalatı azaldı",
-      "summary": "Türkiye'nin lisanslı elektrik üretimi ekimde, geçen yılın aynı ayına göre yüzde 4,7 arttı ve 26 milyon 632 bin 448 megavatsaate ulaştı.",
+      "headline": "Asgari ücret komisyonunun 3. toplantısı gelecek hafta yapılacak",
+      "summary": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, asgari ücret tespit komisyonunun 3.",
       "sources": 3
     },
     {
-      "category": "Gündem",
-      "headline": "Siber Güvenlik Başkanlığı 255 sözleşmeli personel alacak",
-      "summary": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı, 255 sözleşmeli personel alımı yapacak.",
-      "sources": 3
-    },
-    {
-      "category": "Ekonomi",
-      "headline": "4 yeni yat limanı kapasiteyi 27 bine yaklaştıracak",
-      "summary": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, 4 yeni yat limanı projesiyle Türkiye’nin yat bağlama kapasitesinin artacağını açıkladı.",
+      "category": "Teknoloji",
+      "headline": "Google, Gemini’nin Mac’te bilgisayar kullanma özelliğini ücretsiz açtı",
+      "summary": "Google, Gemini’nin Mac uygulamasındaki bilgisayar kullanma özelliğini ücretsiz hesaplara da açtı.",
       "sources": 3
     },
     {
       "category": "Ekonomi",
-      "headline": "Motorlu bisikletlerde zorunlu trafik sigortası 1 Ocak 2027'de başlıyor",
-      "summary": "1 Ocak 2027'den itibaren 50 cc ve altındaki benzinli motorlu bisikletler için zorunlu trafik sigortası uygulaması başlayacak.",
+      "headline": "79 bin 211 mükellefin 2 trilyon 275 milyar lira vergi borcu var",
+      "summary": "Gelir İdaresi Başkanlığı, 20 Kasım itibarıyla devlete 5 milyon liranın üzerinde vergi borcu bulunan mükelleflerin toplam borcunu açıkladı.",
       "sources": 3
     },
     {
       "category": "Gündem",
-      "headline": "TBMM'de 2027 bütçesi ve 2025 kesin hesabı görüşülüyor",
-      "summary": "TBMM Genel Kurulunda bütçe görüşmeleri bu hafta da devam edecek.",
+      "headline": "TBMM’de 2027 yılı bakanlık bütçeleri kabul edildi",
+      "summary": "TBMM Genel Kurulu, Adalet Bakanlığı ile Gençlik ve Spor Bakanlığının 2027 yılı bütçelerini kabul etti.",
+      "sources": 3
+    },
+    {
+      "category": "Gündem",
+      "headline": "Erdoğan ve Bahçeli’den Dünya Türk Dili Ailesi Günü mesajları",
+      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, 15 Aralık Dünya Türk Dili Ailesi Günü dolayısıyla mesaj yayımladı.",
       "sources": 3
     },
     {
       "category": "Bilim",
-      "headline": "T3 FPV Dron Akademisi staj programına başvurular başladı",
-      "summary": "T3 FPV Dron Akademisi Staj Programı için başvurular başladı.",
+      "headline": "TÜBİTAK’ın uluslararası araştırmacı programlarında 2026 çağrıları açıldı",
+      "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, TÜBİTAK’ın 2 uluslararası araştırmacı programı için 2026 yılı çağrılarının başvuruya açıldığını duyurdu.",
       "sources": 2
     },
     {
       "category": "Teknoloji",
-      "headline": "Samsung, SF2P sürecinde 4 nm’ye göre 2,6 kat verimlilik bildiriyor",
-      "summary": "Samsung, ikinci kuşak 2 nm üretim süreci SF2P’nin ayrıntılarını paylaştı.",
+      "headline": "Apple'ın iPhone 18 serisinde seri üretim Mart sonunda başlayabilir",
+      "summary": "Apple'ın iPhone 18, iPhone 18e ve iPhone Air 2 modellerinin seri üretiminin Mart sonunda başlaması planlanıyor.",
       "sources": 2
     },
     {
-      "category": "Magazin",
-      "headline": "Başak Parlak, setlerdeki ego savaşlarından uzak durduğunu söyledi",
-      "summary": "Oyuncu Başak Parlak, setlerde yaşanabilen ego savaşları hakkında konuştu.",
+      "category": "Gündem",
+      "headline": "Mustafa Çiftçi, AFAD’ın 17. kuruluş yıl dönümünü kutladı",
+      "summary": "İçişleri Bakanı Mustafa Çiftçi, Afet ve Acil Durum Yönetimi Başkanlığının, yani AFAD’ın, 17.",
       "sources": 2
     },
     {
-      "category": "Kültür",
-      "headline": "Selimiye Yazma Eser Kütüphanesi'nden 30 yazma eser ziyaretçilere sunuldu",
-      "summary": "Selimiye Yazma Eser Kütüphanesi'nin koleksiyonundaki 30 yazma eser ziyaretçilerin ilgisine sunuldu.",
-      "sources": 2
-    },
-    {
-      "category": "Kültür",
-      "headline": "Mevlana’nın sözleri ve Mesnevi hikâyeleri toz pastel tablolarla sergilendi",
-      "summary": "İstanbul’daki bir resim atölyesinin kursiyerleri, Mevlana’nın sözlerini ve Mesnevi hikâyelerini toz pastel tekniğiyle tablolara aktardı.",
+      "category": "Dünya",
+      "headline": "Miami’de Trump ile Şi Cinping görüştü",
+      "summary": "ABD Başkanı Donald Trump, G20 Liderler Zirvesi için Miami’de bulunan Çin Devlet Başkanı Şi Cinping ile görüştü.",
       "sources": 2
     },
     {
       "category": "Spor",
-      "headline": "Real Madrid, Arda Güler'in gol attığı maçta Osasuna'yı 5-0 yendi",
-      "summary": "Real Madrid, İspanya Birinci Futbol Ligi LaLiga'nın 17. haftasında Osasuna'yı sahasında 5-0 mağlup etti.",
+      "headline": "Trabzonspor, Kızılyıldız deplasmanına çıkacak",
+      "summary": "Trabzonspor, UEFA Konferans Ligi’nin 6. ve son haftasında Kızılyıldız ile karşılaşacak.",
+      "sources": 2
+    },
+    {
+      "category": "Magazin",
+      "headline": "Megan Fox, 2 yıldır cinsel ilişkiye girmediğini açıkladı",
+      "summary": "Megan Fox, 2 yıldır kimseyle cinsel ilişkiye girmediğini söyledi.",
+      "sources": 2
+    },
+    {
+      "category": "Teknoloji",
+      "headline": "Adobe, Photoshop ve Lightroom’da üretken yapay zekâyı kapatma seçeneği sunacak",
+      "summary": "Adobe, Photoshop ve Lightroom kullanıcılarına üretken yapay zekâ özelliklerini kapatma seçeneği sunuyor.",
+      "sources": 2
+    },
+    {
+      "category": "Kültür",
+      "headline": "Kapadokya yer altı şehirlerinin yakın geçmişi sözlü tarihle kaydedilecek",
+      "summary": "Kapadokya'daki yer altı şehirlerinin yöre halkının yakın geçmişindeki yeri sözlü tarih çalışmasıyla kayıt altına alınacak.",
       "sources": 1
     },
     {
-      "category": "Sağlık",
-      "headline": "Türk girişimciler Alzheimer’ı erken saptamaya yönelik yapay zeka projesi geliştirdi",
-      "summary": "Dünya Sağlık Örgütü’ne göre her yıl 10 milyon kişiye Alzheimer teşhisi konuluyor.",
-      "sources": 1
-    },
-    {
-      "category": "Bilim",
-      "headline": "Bazı davranışlar, köpeklerde daha uzun yaşamla ilişkilendirildi",
-      "summary": "Texas A&M Veterinerlik ve Biyomedikal Bilimler Fakültesi’nde yapılan yeni bir araştırma, bazı köpek davranışlarıyla yaşam süresi arasında bağlantı buldu.",
+      "category": "Siyaset",
+      "headline": "6 ülke Trump Yolu koridorunu destekleyen bildirgeyi imzaladı",
+      "summary": "ABD, Türkiye, Azerbaycan, Ermenistan, Kazakistan ve Özbekistan, “Trump Yolu” olarak adlandırılan transit koridorunu destekleyen bir bildirge imzaladı.",
       "sources": 1
     }
   ]

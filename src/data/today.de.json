@@ -1,95 +1,95 @@
 {
-  "day": "2026-12-14",
+  "day": "2026-12-16",
   "edition": "de",
   "items": [
     {
       "category": "Topthemen",
-      "headline": "Deutsche Handballerinnen besiegen Frankreich mit 23:22",
-      "summary": "Deutschlands Handballerinnen haben Frankreich bei der Europameisterschaft mit 23:22 besiegt.",
+      "headline": "VW-Aufsichtsrat genehmigt Audi-Werk in Georgia",
+      "summary": "Der Aufsichtsrat von Volkswagen hat den Bau eines Audi-Werks im US-Bundesstaat Georgia genehmigt.",
       "sources": 3
     },
     {
-      "category": "Sport",
-      "headline": "Lindsey Vonn wegen Hautkrebs operiert",
-      "summary": "Skirennfahrerin Lindsey Vonn ist wegen Hautkrebs operiert worden.",
+      "category": "Wissen",
+      "headline": "Weniger Tiere für Versuche in Deutschland",
+      "summary": "In Deutschland ist die Zahl der Tiere in Versuchen 2025 gesunken.",
       "sources": 3
+    },
+    {
+      "category": "Topthemen",
+      "headline": "Siegmund hält erste Regierungserklärung in Sachsen-Anhalt",
+      "summary": "Der neue AfD-Ministerpräsident Siegmund hat im Landtag von Sachsen-Anhalt seine erste Regierungserklärung abgegeben.",
+      "sources": 3
+    },
+    {
+      "category": "Wirtschaft",
+      "headline": "EU-Parlament stimmt für Lockerung des Verbrenner-Aus",
+      "summary": "Das Europaparlament hat sich dafür ausgesprochen, die europäischen Klimaregeln für neue Autos aufzuweichen.",
+      "sources": 2
     },
     {
       "category": "Leute",
-      "headline": "Natascha Ochsenknecht verbringt Weihnachten mit ihrer Mutter in Berlin",
-      "summary": "Natascha Ochsenknecht feiert Weihnachten in diesem Jahr ohne ihre Kinder.",
+      "headline": "Stefan Raab spricht in RTL-Show über seine voraussichtliche Rente",
+      "summary": "Stefan Raab hat in seiner RTL-Show über seine voraussichtliche gesetzliche Rente gesprochen.",
       "sources": 2
-    },
-    {
-      "category": "Sport",
-      "headline": "Darts-WM 2027 läuft von Dezember bis Januar",
-      "summary": "Die Darts-WM 2027 läuft von Mitte Dezember bis Anfang Januar in London.",
-      "sources": 2
-    },
-    {
-      "category": "Sport",
-      "headline": "FC Bayern trifft im DFB-Pokalviertelfinale auf Augsburg",
-      "summary": "Der FC Bayern muss im Viertelfinale des DFB-Pokals beim FC Augsburg antreten.",
-      "sources": 2
-    },
-    {
-      "category": "Kultur",
-      "headline": "Miosga: Kramp-Karrenbauer und Steinbrück kritisieren den Zustand von CDU und SPD",
-      "summary": "Bei Caren Miosga haben Annegret Kramp-Karrenbauer und Peer Steinbrück die Lage von CDU und SPD kritisch analysiert.",
-      "sources": 1
     },
     {
       "category": "Technik",
-      "headline": "Albanese fordert menschliche Kontrolle über KI",
-      "summary": "Australiens Premierminister Anthony Albanese fordert strengere Kontrollen für künstliche Intelligenz.",
-      "sources": 1
+      "headline": "AI-Hulud verbreitet sich über GitHub-Repositories",
+      "summary": "IT-Sicherheitsexperten haben eine neuartige Malware entdeckt.",
+      "sources": 2
     },
     {
-      "category": "Wissen",
-      "headline": "Wie Verdauungsorgane miteinander kommunizieren",
-      "summary": "Leber, Magen, Darm, Bauchspeicheldrüse und Galle arbeiten nicht unabhängig voneinander.",
-      "sources": 1
+      "category": "Leute",
+      "headline": "„Bauer sucht Frau“: Daniel und Hannah sprechen über Liebe und Kochen",
+      "summary": "Bei „Bauer sucht Frau“ enden mehrere Hofwochen mit positiven Aussichten.",
+      "sources": 2
     },
     {
-      "category": "Gesundheit",
-      "headline": "11 Krankenkassen wollen ihre Beitragssätze 2027 senken",
-      "summary": "11 gesetzliche Krankenkassen wollen 2027 ihre Beitragssätze senken.",
-      "sources": 1
+      "category": "Topthemen",
+      "headline": "DHB-Frauen erreichen erstmals seit 2008 das EM-Halbfinale",
+      "summary": "Die deutschen Handballerinnen haben bei der Europameisterschaft das Halbfinale erreicht.",
+      "sources": 2
     },
     {
-      "category": "International",
-      "headline": "G20-Treffen in Miami: Wachstum im Fokus, Misstrauen als Risiko",
-      "summary": "Die G20-Staaten treffen sich heute in Miami. Sie wollen die schwache Weltkonjunktur ankurbeln.",
-      "sources": 1
+      "category": "Technik",
+      "headline": "Berichte über weitere Affären von Nvidia-Chef Jensen Huang",
+      "summary": "Jensen Huang, Chef des Chipkonzerns Nvidia, soll bei einer geheimen Befragung im US-Kongress weitere Affären eingeräumt haben.",
+      "sources": 2
     },
     {
-      "category": "Wirtschaft",
-      "headline": "Rettungsversuch für Theo-Müller-Saucenwerk scheitert",
-      "summary": "Ulrich Siegmund wollte sich kurz nach seinem Amtsantritt als Retter eines bedrohten Saucenwerks von Theo Müller präsentieren.",
-      "sources": 1
-    },
-    {
-      "category": "International",
-      "headline": "Putin schaltet sich per Video zum G20-Gipfel in Florida hinzu",
-      "summary": "Donald Trump lädt zum G20-Gipfel in seinen Golfclub in Florida ein.",
-      "sources": 1
-    },
-    {
-      "category": "Wissen",
-      "headline": "Esa plant eigenen bemannten Zugang zum All bis 2036",
-      "summary": "Europäische Astronauten sind bisher darauf angewiesen, dass die Nasa sie ins All bringt.",
-      "sources": 1
-    },
-    {
-      "category": "Kultur",
-      "headline": "Guggenheim Abu Dhabi ist fertig",
-      "summary": "Nach 20 Jahren Planung ist das Guggenheim Abu Dhabi fertig. Das Museum ist zehnmal so groß wie sein Vorbild in New York und gilt als Vermächtnis des Architekten Frank Gehry.",
-      "sources": 1
+      "category": "Leute",
+      "headline": "Deutscher in Brasilien mit fast 1000 Ameisennestern gefasst",
+      "summary": "In Brasilien ist ein Deutscher mit fast 1000 Ameisennestern im Gepäck gefasst worden.",
+      "sources": 2
     },
     {
       "category": "Wirtschaft",
-      "headline": "Einlagensicherungsfonds stützt Merkur Bank mit 175 Millionen Euro",
-      "summary": "Der Einlagensicherungsfonds der Privatbanken muss die Merkur Bank in München mit 175 Millionen Euro stützen.",
+      "headline": "Berichte: Jensen Huang soll weitere Beziehungen eingeräumt haben",
+      "summary": "Nvidia-Chef Jensen Huang soll vor einem US-Geheimdienstausschuss weitere Affären eingeräumt haben.",
+      "sources": 2
+    },
+    {
+      "category": "Technik",
+      "headline": "HBO sucht offenbar Autoren für neue Star-Trek-Serie",
+      "summary": "HBO arbeitet offenbar an einer neuen Serie aus dem Star-Trek-Universum.",
+      "sources": 2
+    },
+    {
+      "category": "Sport",
+      "headline": "Sieben zentralamerikanische Verbände unterstützen Infantino",
+      "summary": "Sieben Fußballverbände aus Zentralamerika haben sich für Gianni Infantino ausgesprochen.",
+      "sources": 2
+    },
+    {
+      "category": "Sport",
+      "headline": "Darts-WM 2027: 128 Spieler treten in London an",
+      "summary": "Die Darts-WM 2027 läuft von Mitte Dezember bis Anfang Januar.",
+      "sources": 2
+    },
+    {
+      "category": "Politik",
+      "headline": "Wagenknecht und Wittig verteidigen Kündigung der Rundfunkstaatsverträge",
+      "summary": "Sahra Wagenknecht und Wittig verteidigen die Zustimmung zur Kündigung der Rundfunkstaatsverträge.",
       "sources": 1
     }
   ]
