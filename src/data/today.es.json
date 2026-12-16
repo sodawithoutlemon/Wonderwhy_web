@@ -45,15 +45,15 @@
       "sources": 2
     },
     {
-      "category": "Internacional",
-      "headline": "Reino Unido plantea una tasa universal para financiar la BBC",
-      "summary": "El Gobierno británico propone sustituir el pago de una licencia de televisión por una tasa universal para financiar la BBC.",
+      "category": "Deportes",
+      "headline": "El Sant Andreu y el Valencia se enfrentan hoy en la Copa del Rey",
+      "summary": "El Sant Andreu y el Valencia se enfrentan hoy en un partido de la Copa del Rey.",
       "sources": 2
     },
     {
-      "category": "Economía",
-      "headline": "Los transportistas aplazan la huelga de Navidad y convocan un paro indefinido desde el 15 de enero",
-      "summary": "Los transportistas han aplazado la huelga prevista para Navidad y convocan un paro indefinido a partir del 15 de enero.",
+      "category": "Cultura",
+      "headline": "15 autores optan al II Premio Aena de Narrativa Hispanoamericana",
+      "summary": "Arturo Pérez-Reverte, Alana S. Portero, Jorge Volpi y Valeria Luiselli figuran entre los 15 autores de la lista larga del II Premio Aena de Narrativa Hispanoamericana.",
       "sources": 2
     },
     {
@@ -63,21 +63,9 @@
       "sources": 2
     },
     {
-      "category": "Cultura",
-      "headline": "La bola negra entra en cinco listas previas a las nominaciones de los Oscar",
-      "summary": "La bola negra, dirigida por Javier Calvo y Javier Ambrossi, ha sido preseleccionada en cinco categorías de los Oscar.",
-      "sources": 2
-    },
-    {
       "category": "Gente",
       "headline": "La Fiscalía pide 56 años y medio de prisión para José Luis Moreno",
       "summary": "La Fiscalía solicita 56 años y medio de prisión y una multa de más de 15 millones de euros para el productor televisivo José Luis Moreno.",
-      "sources": 2
-    },
-    {
-      "category": "Deportes",
-      "headline": "Movistar Plus destaca en los Goya 2027 con una película que suma 5 nominaciones",
-      "summary": "Una película disponible en Movistar Plus ha logrado 5 nominaciones a los Premios Goya 2027.",
       "sources": 2
     },
     {
@@ -87,9 +75,21 @@
       "sources": 2
     },
     {
+      "category": "Economía",
+      "headline": "OHLA obtiene luz verde para modernizar el muelle norte del puerto de Miami",
+      "summary": "La Junta de Comisionados del condado de Miami-Dade ha aprobado el contrato de OHLA USA para diseñar y construir la modernización del muelle norte del puerto de Miami.",
+      "sources": 2
+    },
+    {
       "category": "Internacional",
       "headline": "Sajonia-Anhalt anuncia una oficina para la remigración",
       "summary": "El Gobierno de Sajonia-Anhalt ha anunciado la creación de una oficina para la remigración.",
+      "sources": 2
+    },
+    {
+      "category": "Cultura",
+      "headline": "La bola negra entra en cinco listas previas a las nominaciones de los Oscar",
+      "summary": "La bola negra, dirigida por Javier Calvo y Javier Ambrossi, ha sido preseleccionada en cinco categorías de los Oscar.",
       "sources": 2
     }
   ]

@@ -3,12 +3,6 @@
   "edition": "de",
   "items": [
     {
-      "category": "Topthemen",
-      "headline": "VW-Aufsichtsrat genehmigt Audi-Werk in Georgia",
-      "summary": "Der Aufsichtsrat von Volkswagen hat den Bau eines Audi-Werks im US-Bundesstaat Georgia genehmigt.",
-      "sources": 3
-    },
-    {
       "category": "Wissen",
       "headline": "Weniger Tiere für Versuche in Deutschland",
       "summary": "In Deutschland ist die Zahl der Tiere in Versuchen 2025 gesunken.",
@@ -21,9 +15,27 @@
       "sources": 3
     },
     {
+      "category": "Sport",
+      "headline": "FIFA will Friedenspreis nach Kritik an Trump-Ehrung reformieren",
+      "summary": "FIFA-Präsident Gianni Infantino verlieh den neu geschaffenen Friedenspreis im vergangenen Jahr an US-Präsident Donald Trump.",
+      "sources": 3
+    },
+    {
+      "category": "Topthemen",
+      "headline": "VW-Aufsichtsrat genehmigt Audi-Werk in Georgia",
+      "summary": "Der Aufsichtsrat von Volkswagen hat den Bau eines Audi-Werks im US-Bundesstaat Georgia genehmigt.",
+      "sources": 3
+    },
+    {
       "category": "Wirtschaft",
       "headline": "EU-Parlament stimmt für Lockerung des Verbrenner-Aus",
       "summary": "Das Europaparlament hat sich dafür ausgesprochen, die europäischen Klimaregeln für neue Autos aufzuweichen.",
+      "sources": 2
+    },
+    {
+      "category": "Technik",
+      "headline": "PIF bündelt EA und Savvy Games unter Savvy Entertainment",
+      "summary": "Der saudische Staatsfonds PIF plant eine gemeinsame Struktur für seine Spielefirmen.",
       "sources": 2
     },
     {
@@ -33,33 +45,21 @@
       "sources": 2
     },
     {
-      "category": "Technik",
-      "headline": "AI-Hulud verbreitet sich über GitHub-Repositories",
-      "summary": "IT-Sicherheitsexperten haben eine neuartige Malware entdeckt.",
+      "category": "Topthemen",
+      "headline": "EU und Indien unterzeichnen Abkommen für große Freihandelszone",
+      "summary": "Die Europäische Union und Indien haben ein Freihandelsabkommen unterzeichnet.",
+      "sources": 2
+    },
+    {
+      "category": "Leute",
+      "headline": "Carsten Maschmeyer verbringt Weihnachten nach der Trennung in den USA",
+      "summary": "Carsten Maschmeyer verbringt Weihnachten in diesem Jahr bei seiner Familie in den USA.",
       "sources": 2
     },
     {
       "category": "Leute",
       "headline": "„Bauer sucht Frau“: Daniel und Hannah sprechen über Liebe und Kochen",
       "summary": "Bei „Bauer sucht Frau“ enden mehrere Hofwochen mit positiven Aussichten.",
-      "sources": 2
-    },
-    {
-      "category": "Topthemen",
-      "headline": "DHB-Frauen erreichen erstmals seit 2008 das EM-Halbfinale",
-      "summary": "Die deutschen Handballerinnen haben bei der Europameisterschaft das Halbfinale erreicht.",
-      "sources": 2
-    },
-    {
-      "category": "Technik",
-      "headline": "Berichte über weitere Affären von Nvidia-Chef Jensen Huang",
-      "summary": "Jensen Huang, Chef des Chipkonzerns Nvidia, soll bei einer geheimen Befragung im US-Kongress weitere Affären eingeräumt haben.",
-      "sources": 2
-    },
-    {
-      "category": "Leute",
-      "headline": "Deutscher in Brasilien mit fast 1000 Ameisennestern gefasst",
-      "summary": "In Brasilien ist ein Deutscher mit fast 1000 Ameisennestern im Gepäck gefasst worden.",
       "sources": 2
     },
     {
@@ -87,10 +87,10 @@
       "sources": 2
     },
     {
-      "category": "Politik",
-      "headline": "Wagenknecht und Wittig verteidigen Kündigung der Rundfunkstaatsverträge",
-      "summary": "Sahra Wagenknecht und Wittig verteidigen die Zustimmung zur Kündigung der Rundfunkstaatsverträge.",
-      "sources": 1
+      "category": "Technik",
+      "headline": "Berichte über weitere Affären von Nvidia-Chef Jensen Huang",
+      "summary": "Jensen Huang, Chef des Chipkonzerns Nvidia, soll bei einer geheimen Befragung im US-Kongress weitere Affären eingeräumt haben.",
+      "sources": 2
     }
   ]
 }

@@ -9,6 +9,18 @@
       "sources": 3
     },
     {
+      "category": "Technology",
+      "headline": "Meta begins rolling out Muse on its smart glasses in the US",
+      "summary": "Meta is beginning to bring its Muse assistant to its AI smart glasses in the US as a beta feature.",
+      "sources": 3
+    },
+    {
+      "category": "Entertainment",
+      "headline": "Toby Gorman to leave Universal Television Alternative Studio in 2027",
+      "summary": "Toby Gorman is leaving NBCUniversal in the first quarter of 2027, after leading Universal Television Alternative Studio for about 7 years.",
+      "sources": 3
+    },
+    {
       "category": "Entertainment",
       "headline": "Apple TV renews ‘Stick’ for Season 3",
       "summary": "Apple TV has renewed the comedy series ‘Stick’ for a third season, with Owen Wilson returning.",
@@ -27,27 +39,15 @@
       "sources": 2
     },
     {
-      "category": "Entertainment",
-      "headline": "Sphere Entertainment and Universal plan 18,000-seat venue near Epic Universe",
-      "summary": "Sphere Entertainment and NBCUniversal’s Universal Orlando have proposed an 18,000-seat immersive video venue next to Epic Universe, the theme park.",
+      "category": "Science",
+      "headline": "Hubble image builds on research into the universe’s expansion",
+      "summary": "NASA’s Hubble Space Telescope has captured an image of an exploding star.",
       "sources": 2
     },
     {
       "category": "Sports",
       "headline": "Josh Rock exits World Darts Championship as Kevin Doets advances",
       "summary": "Josh Rock suffered a shock first-round exit at the World Darts Championship.",
-      "sources": 2
-    },
-    {
-      "category": "World",
-      "headline": "Last Supper tickets in Milan will cost more as daily admissions rise",
-      "summary": "Visitors to see Leonardo da Vinci’s “The Last Supper” in Milan will soon pay more for admission.",
-      "sources": 2
-    },
-    {
-      "category": "Politics",
-      "headline": "House passes revised Protect College Sports Act",
-      "summary": "The House has passed a revised Protect College Sports Act, advancing a plan to regulate college sports after lawmakers rejected an earlier version.",
       "sources": 2
     },
     {
@@ -63,6 +63,24 @@
       "sources": 2
     },
     {
+      "category": "World",
+      "headline": "Last Supper tickets in Milan will cost more as daily admissions rise",
+      "summary": "Visitors to see Leonardo da Vinci’s “The Last Supper” in Milan will soon pay more for admission.",
+      "sources": 2
+    },
+    {
+      "category": "Politics",
+      "headline": "House passes revised Protect College Sports Act",
+      "summary": "The House has passed a revised Protect College Sports Act, advancing a plan to regulate college sports after lawmakers rejected an earlier version.",
+      "sources": 2
+    },
+    {
+      "category": "Science",
+      "headline": "Bacteria coordinate swimming by bundling their flagella",
+      "summary": "Bacteria can swim in a coordinated way despite having no nervous system.",
+      "sources": 1
+    },
+    {
       "category": "Technology",
       "headline": "Orange Collective raises $56 million for AI-focused venture fund",
       "summary": "Orange Collective has raised a new $56 million fund as it adopts a playbook for AI-native venture capital.",
@@ -72,24 +90,6 @@
       "category": "Health",
       "headline": "Largest trial evaluates therapy for congenital diaphragmatic hernia",
       "summary": "The largest trial of its kind is evaluating therapy for congenital diaphragmatic hernia, or CDH.",
-      "sources": 1
-    },
-    {
-      "category": "Science",
-      "headline": "RNA nanorobots gain chemical armor for longer stability",
-      "summary": "RNA nanorobots can carry out complex tasks, but they are usually fragile inside the body.",
-      "sources": 1
-    },
-    {
-      "category": "Culture",
-      "headline": "Mark Gatiss’s crime drama returns with a Christmas special",
-      "summary": "Mark Gatiss’s postwar crime drama returns with a Christmas two-parter tonight at 8 p.",
-      "sources": 1
-    },
-    {
-      "category": "Technology",
-      "headline": "Wired reviews the Lectric XP Lite3 as a beginner-first e-bike",
-      "summary": "Wired reviewed the Lectric XP Lite3, describing it as beginner-first.",
       "sources": 1
     }
   ]
