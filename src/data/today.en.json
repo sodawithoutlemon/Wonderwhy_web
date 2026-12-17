@@ -1,95 +1,95 @@
 {
-  "day": "2026-12-16",
+  "day": "2026-12-17",
   "edition": "en",
   "items": [
     {
       "category": "Entertainment",
-      "headline": "Gus Van Sant to receive Berlinale’s Honorary Golden Bear in 2027",
-      "summary": "The Berlin Film Festival will present director Gus Van Sant with its Honorary Golden Bear during the festival’s opening ceremony on February 10, 2027.",
+      "headline": "The Odyssey leads London Critics’ Circle Film Awards nominations with 7",
+      "summary": "Christopher Nolan’s The Odyssey leads nominations for the 47th London Critics’ Circle Film Awards, with 7 nods.",
       "sources": 3
     },
     {
       "category": "Technology",
-      "headline": "Meta begins rolling out Muse on its smart glasses in the US",
-      "summary": "Meta is beginning to bring its Muse assistant to its AI smart glasses in the US as a beta feature.",
+      "headline": "Muse begins rolling out on Meta’s smart glasses in the US",
+      "summary": "Meta is beginning to roll out its Muse assistant on AI smart glasses in the US as a beta feature.",
       "sources": 3
+    },
+    {
+      "category": "Sports",
+      "headline": "BBC to show England’s final 2 World Cup group matches",
+      "summary": "The BBC will show England’s final 2 group-stage matches at next summer’s Women’s World Cup in Brazil.",
+      "sources": 2
+    },
+    {
+      "category": "Sports",
+      "headline": "Asa Tribe earns England Test cap",
+      "summary": "Asa Tribe has earned an England Test cap, becoming the first Glamorgan player to do so since Simon Jones in 2005.",
+      "sources": 2
     },
     {
       "category": "Entertainment",
-      "headline": "Toby Gorman to leave Universal Television Alternative Studio in 2027",
-      "summary": "Toby Gorman is leaving NBCUniversal in the first quarter of 2027, after leading Universal Television Alternative Studio for about 7 years.",
-      "sources": 3
-    },
-    {
-      "category": "Entertainment",
-      "headline": "Apple TV renews ‘Stick’ for Season 3",
-      "summary": "Apple TV has renewed the comedy series ‘Stick’ for a third season, with Owen Wilson returning.",
-      "sources": 3
-    },
-    {
-      "category": "Sports",
-      "headline": "RFU issues Poppy Cleall written warning over verbal abuse",
-      "summary": "The Rugby Football Union has issued Poppy Cleall a written warning for verbally abusing Lark Atkin-Davies after a match in October.",
+      "headline": "Jimmy Kimmel renews his ABC deal for 1 year and thanks Trump",
+      "summary": "Jimmy Kimmel has signed a 1-year extension to keep Jimmy Kimmel Live!",
       "sources": 2
     },
     {
       "category": "Sports",
-      "headline": "Liverpool and Bournemouth meet for a Carabao Cup semifinal spot",
-      "summary": "Liverpool host Bournemouth at Anfield on Wednesday in a Carabao Cup quarterfinal.",
-      "sources": 2
-    },
-    {
-      "category": "Science",
-      "headline": "Hubble image builds on research into the universe’s expansion",
-      "summary": "NASA’s Hubble Space Telescope has captured an image of an exploding star.",
-      "sources": 2
-    },
-    {
-      "category": "Sports",
-      "headline": "Josh Rock exits World Darts Championship as Kevin Doets advances",
-      "summary": "Josh Rock suffered a shock first-round exit at the World Darts Championship.",
-      "sources": 2
-    },
-    {
-      "category": "National",
-      "headline": "Xi says Trump offered to expand U.S. chip exports to China",
-      "summary": "Chinese President Xi Jinping said President Donald Trump told him the United States could export more computing chips to China.",
-      "sources": 2
-    },
-    {
-      "category": "National",
-      "headline": "Trump hosts G20 summit at his Florida resort",
-      "summary": "World leaders gathered for a two-day G20 summit at Trump National Doral in Florida.",
-      "sources": 2
-    },
-    {
-      "category": "World",
-      "headline": "Last Supper tickets in Milan will cost more as daily admissions rise",
-      "summary": "Visitors to see Leonardo da Vinci’s “The Last Supper” in Milan will soon pay more for admission.",
+      "headline": "Mary Earps saves 5 penalties in London City shootout win",
+      "summary": "Former England goalkeeper Mary Earps saved 5 penalties in a shootout, helping the London City Lionesses beat Bristol City in the Women's Players Cup.",
       "sources": 2
     },
     {
       "category": "Politics",
-      "headline": "House passes revised Protect College Sports Act",
-      "summary": "The House has passed a revised Protect College Sports Act, advancing a plan to regulate college sports after lawmakers rejected an earlier version.",
+      "headline": "Senate unveils official portrait of Mitch McConnell",
+      "summary": "The Senate unveiled an official portrait of Mitch McConnell, the longtime Republican lawmaker, in a farewell as he prepares to leave the chamber.",
       "sources": 2
     },
     {
+      "category": "Entertainment",
+      "headline": "Denis Villeneuve says Robert Pattinson will bring a rock-star style to James Bond",
+      "summary": "Director Denis Villeneuve says Robert Pattinson will bring a rock-star style and “inner darkness and ambiguity” to James Bond.",
+      "sources": 2
+    },
+    {
+      "category": "Politics",
+      "headline": "Trump administration extends ACA enrollment deadline to December 22",
+      "summary": "The Trump administration has extended the deadline to enroll in Affordable Care Act plans through HealthCare.",
+      "sources": 2
+    },
+    {
+      "category": "National",
+      "headline": "Visitors can carry firearms in public areas of national park facilities",
+      "summary": "The National Park Service says visitors can now legally carry firearms in public areas of national park facilities.",
+      "sources": 2
+    },
+    {
+      "category": "Business",
+      "headline": "EU fines TikTok $2 billion and orders end to infinite scroll",
+      "summary": "The European Union has fined TikTok $2 billion, the largest penalty issued under the bloc’s Digital Services Act.",
+      "sources": 1
+    },
+    {
+      "category": "Culture",
+      "headline": "Clark Gable’s son licenses his likeness for an AI microdrama",
+      "summary": "Clark Gable will appear as an AI-generated character in The King of Hollywood, a 20-episode microdrama set at Christmas.",
+      "sources": 1
+    },
+    {
       "category": "Science",
-      "headline": "Bacteria coordinate swimming by bundling their flagella",
-      "summary": "Bacteria can swim in a coordinated way despite having no nervous system.",
+      "headline": "Scientists warn of another global coral bleaching event",
+      "summary": "Scientists warn that coral reefs could face another damaging bleaching event over the next 6 months.",
       "sources": 1
     },
     {
-      "category": "Technology",
-      "headline": "Orange Collective raises $56 million for AI-focused venture fund",
-      "summary": "Orange Collective has raised a new $56 million fund as it adopts a playbook for AI-native venture capital.",
+      "category": "Science",
+      "headline": "Could coral mucus help protect Hawaiʻi’s reefs?",
+      "summary": "Hawaiʻi’s coral reefs face growing pressure from warming oceans, pollution, and disease.",
       "sources": 1
     },
     {
-      "category": "Health",
-      "headline": "Largest trial evaluates therapy for congenital diaphragmatic hernia",
-      "summary": "The largest trial of its kind is evaluating therapy for congenital diaphragmatic hernia, or CDH.",
+      "category": "Business",
+      "headline": "A person weighs a $2,000 loan to help a brother buy Christmas gifts",
+      "summary": "A person says they can afford to give their brother $2,000 for Christmas gifts for his children.",
       "sources": 1
     }
   ]

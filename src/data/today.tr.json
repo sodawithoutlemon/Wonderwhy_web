@@ -1,96 +1,96 @@
 {
-  "day": "2026-12-16",
+  "day": "2026-12-17",
   "edition": "tr",
   "items": [
     {
       "category": "Ekonomi",
-      "headline": "TCMB, kredi büyümesine dayalı zorunlu karşılık uygulamasını 2028'e uzattı",
-      "summary": "Türkiye Cumhuriyet Merkez Bankası, kredi büyümesine ve kredili mevduat hesabı limitlerindeki artışa dayalı zorunlu karşılık uygulamalarının süresini uzattı.",
+      "headline": "Esnafın dijital dönüşümü için yeni yol haritası hazırlanıyor",
+      "summary": "Ticaret Bakanlığı koordinasyonunda Esnaf ve Sanatkarlar Stratejisi ve Eylem Planı hazırlanıyor.",
       "sources": 3
     },
     {
       "category": "Ekonomi",
-      "headline": "Asgari ücret komisyonunun 3. toplantısı gelecek hafta yapılacak",
-      "summary": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, asgari ücret tespit komisyonunun 3.",
+      "headline": "TCMB reeskont ve avans faiz oranlarını düşürdü",
+      "summary": "Türkiye Cumhuriyet Merkez Bankası, reeskont ve avans işlemlerinde uygulanan faiz oranlarını düşürdü.",
       "sources": 3
     },
     {
       "category": "Teknoloji",
-      "headline": "Google, Gemini’nin Mac’te bilgisayar kullanma özelliğini ücretsiz açtı",
-      "summary": "Google, Gemini’nin Mac uygulamasındaki bilgisayar kullanma özelliğini ücretsiz hesaplara da açtı.",
+      "headline": "Apple, App Store grup aboneliklerini kullanıma sundu",
+      "summary": "Apple, App Store’da Group Purchases özelliğini kullanıma açtı.",
       "sources": 3
     },
     {
       "category": "Ekonomi",
-      "headline": "79 bin 211 mükellefin 2 trilyon 275 milyar lira vergi borcu var",
-      "summary": "Gelir İdaresi Başkanlığı, 20 Kasım itibarıyla devlete 5 milyon liranın üzerinde vergi borcu bulunan mükelleflerin toplam borcunu açıkladı.",
+      "headline": "Türkiye'de elektrikli otomobil sayısı 515 bini aştı",
+      "summary": "Türkiye'de trafiğe kayıtlı elektrikli otomobil sayısı kasım itibarıyla 515 bin 359'a yükseldi.",
+      "sources": 3
+    },
+    {
+      "category": "Teknoloji",
+      "headline": "Gemini’nin Mac’teki bilgisayar kullanma özelliği ücretsiz oldu",
+      "summary": "Google, Mac için Gemini uygulamasındaki bilgisayar kullanma özelliğini ücretsiz hesaplara açtı.",
       "sources": 3
     },
     {
       "category": "Gündem",
-      "headline": "TBMM’de 2027 yılı bakanlık bütçeleri kabul edildi",
-      "summary": "TBMM Genel Kurulu, Adalet Bakanlığı ile Gençlik ve Spor Bakanlığının 2027 yılı bütçelerini kabul etti.",
+      "headline": "2027 yılı bütçeleri TBMM Genel Kurulu’nda kabul edildi",
+      "summary": "TBMM Genel Kurulu, Cumhurbaşkanlığı ile Çalışma ve Sosyal Güvenlik Bakanlığının 2027 yılı bütçelerini kabul etti.",
       "sources": 3
     },
     {
-      "category": "Gündem",
-      "headline": "Erdoğan ve Bahçeli’den Dünya Türk Dili Ailesi Günü mesajları",
-      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, 15 Aralık Dünya Türk Dili Ailesi Günü dolayısıyla mesaj yayımladı.",
-      "sources": 3
+      "category": "Kültür",
+      "headline": "Panorama Konya Müzesi, 13. yüzyılı canlandırıyor",
+      "summary": "Konya'daki Panorama Konya Müzesi, Mevlana Celaleddin Rumi'nin yaşadığı 13.",
+      "sources": 2
+    },
+    {
+      "category": "Teknoloji",
+      "headline": "GTA 6’da Ultimate Edition içerikleri kayboluyor",
+      "summary": "Xbox Series X|S’te bazı GTA 6 oyuncuları, oyundan çıkıp geri döndüklerinde Ultimate Edition’a özel içeriklerin kaybolduğunu bildiriyor.",
+      "sources": 2
     },
     {
       "category": "Bilim",
-      "headline": "TÜBİTAK’ın uluslararası araştırmacı programlarında 2026 çağrıları açıldı",
-      "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, TÜBİTAK’ın 2 uluslararası araştırmacı programı için 2026 yılı çağrılarının başvuruya açıldığını duyurdu.",
-      "sources": 2
-    },
-    {
-      "category": "Teknoloji",
-      "headline": "Apple'ın iPhone 18 serisinde seri üretim Mart sonunda başlayabilir",
-      "summary": "Apple'ın iPhone 18, iPhone 18e ve iPhone Air 2 modellerinin seri üretiminin Mart sonunda başlaması planlanıyor.",
-      "sources": 2
-    },
-    {
-      "category": "Dünya",
-      "headline": "Miami’de Trump ile Şi Cinping görüştü",
-      "summary": "ABD Başkanı Donald Trump, G20 Liderler Zirvesi için Miami’de bulunan Çin Devlet Başkanı Şi Cinping ile görüştü.",
-      "sources": 2
-    },
-    {
-      "category": "Spor",
-      "headline": "Trabzonspor, Kızılyıldız deplasmanına çıkacak",
-      "summary": "Trabzonspor, UEFA Konferans Ligi’nin 6. ve son haftasında Kızılyıldız ile karşılaşacak.",
+      "headline": "TÜBİTAK’ın araştırmacı programlarında 2026 çağrıları açıldı",
+      "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, TÜBİTAK’ın iki uluslararası araştırmacı programı için 2026 yılı çağrılarının başvuruya açıldığını duyurdu.",
       "sources": 2
     },
     {
       "category": "Magazin",
-      "headline": "Megan Fox, 2 yıldır cinsel ilişkiye girmediğini açıkladı",
-      "summary": "Megan Fox, 2 yıldır kimseyle cinsel ilişkiye girmediğini söyledi.",
+      "headline": "Rapçi Ati242, kesinleşmiş hapis cezası nedeniyle tutuklandı",
+      "summary": "Ati242 adıyla tanınan rapçi Atilla Serin, 14 Aralık’ta Almanya’nın Frankfurt kentinden Antalya Havalimanı’na geldi.",
       "sources": 2
     },
     {
-      "category": "Gündem",
-      "headline": "Mustafa Çiftçi, AFAD’ın 17. kuruluş yıl dönümünü kutladı",
-      "summary": "İçişleri Bakanı Mustafa Çiftçi, Afet ve Acil Durum Yönetimi Başkanlığının, yani AFAD’ın, 17.",
+      "category": "Sağlık",
+      "headline": "Sağlık Bakanlığı 38 bin personel istihdam edecek",
+      "summary": "Sağlık Bakanlığı, 38 bin personel istihdam edeceğini duyurdu.",
       "sources": 2
     },
     {
-      "category": "Teknoloji",
-      "headline": "Ford ve Fiat’ın Aralık 2026 fiyat listeleri açıklandı",
-      "summary": "Ford’un Aralık 2026 sıfır araç fiyatları ve kampanyaları gündemde.",
+      "category": "Spor",
+      "headline": "Trabzonspor, Konferans Ligi’nde Kızılyıldız’a konuk olacak",
+      "summary": "Trabzonspor, UEFA Konferans Ligi’nin 6. ve son haftasında Sırbistan’a gidiyor.",
+      "sources": 2
+    },
+    {
+      "category": "Magazin",
+      "headline": "Kadir İnanır’ın vasiyeti Beykoz Adliyesi’nde okundu",
+      "summary": "Kadir İnanır’ın vasiyetnamesi, Beykoz Adliyesi’nde görülen duruşmada okundu.",
       "sources": 2
     },
     {
       "category": "Kültür",
-      "headline": "Kapadokya yer altı şehirlerinin yakın geçmişi sözlü tarihle kaydedilecek",
-      "summary": "Kapadokya'daki yer altı şehirlerinin yöre halkının yakın geçmişindeki yeri sözlü tarih çalışmasıyla kayıt altına alınacak.",
-      "sources": 1
+      "headline": "Kolossai'de yaklaşık 2 bin yıllık koku şişesi bulundu",
+      "summary": "Denizli'nin Honaz ilçesinde bulunan Kolossai Antik Kenti'ndeki kazılarda, yaklaşık 2 bin yıllık bir koku şişesi ortaya çıkarıldı.",
+      "sources": 2
     },
     {
-      "category": "Siyaset",
-      "headline": "6 ülke Trump Yolu koridorunu destekleyen bildirgeyi imzaladı",
-      "summary": "ABD, Türkiye, Azerbaycan, Ermenistan, Kazakistan ve Özbekistan, “Trump Yolu” olarak adlandırılan transit koridorunu destekleyen bir bildirge imzaladı.",
-      "sources": 1
+      "category": "Kültür",
+      "headline": "Mevlana’nın “Gel” çağrısı 753. yılında Konya’da karşılık buluyor",
+      "summary": "Mevlana Celaleddin-i Rumi’nin vefatının 753. yılında, “Gel” çağrısına kulak verenler bu yıl da Konya’da buluşuyor.",
+      "sources": 2
     }
   ]
 }

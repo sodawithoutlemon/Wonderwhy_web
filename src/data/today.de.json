@@ -1,95 +1,95 @@
 {
-  "day": "2026-12-16",
+  "day": "2026-12-17",
   "edition": "de",
   "items": [
     {
-      "category": "Wissen",
-      "headline": "Weniger Tiere für Versuche in Deutschland",
-      "summary": "In Deutschland ist die Zahl der Tiere in Versuchen 2025 gesunken.",
-      "sources": 3
-    },
-    {
-      "category": "Topthemen",
-      "headline": "Siegmund hält erste Regierungserklärung in Sachsen-Anhalt",
-      "summary": "Der neue AfD-Ministerpräsident Siegmund hat im Landtag von Sachsen-Anhalt seine erste Regierungserklärung abgegeben.",
-      "sources": 3
-    },
-    {
-      "category": "Sport",
-      "headline": "FIFA will Friedenspreis nach Kritik an Trump-Ehrung reformieren",
-      "summary": "FIFA-Präsident Gianni Infantino verlieh den neu geschaffenen Friedenspreis im vergangenen Jahr an US-Präsident Donald Trump.",
-      "sources": 3
-    },
-    {
-      "category": "Topthemen",
+      "category": "Wirtschaft",
       "headline": "VW-Aufsichtsrat genehmigt Audi-Werk in Georgia",
-      "summary": "Der Aufsichtsrat von Volkswagen hat den Bau eines Audi-Werks im US-Bundesstaat Georgia genehmigt.",
+      "summary": "Der Aufsichtsrat von Volkswagen hat den Bau eines neuen Audi-Werks in den USA genehmigt.",
       "sources": 3
     },
     {
-      "category": "Wirtschaft",
-      "headline": "EU-Parlament stimmt für Lockerung des Verbrenner-Aus",
-      "summary": "Das Europaparlament hat sich dafür ausgesprochen, die europäischen Klimaregeln für neue Autos aufzuweichen.",
-      "sources": 2
+      "category": "Topthemen",
+      "headline": "In Deutschland sind 6,4 Millionen Menschen auf Pflege angewiesen",
+      "summary": "In Deutschland waren Ende 2025 rund 6,4 Millionen Menschen auf Pflege angewiesen.",
+      "sources": 3
+    },
+    {
+      "category": "Topthemen",
+      "headline": "Bayern-Frauen schlagen Barcelona 4:2 und erreichen das Viertelfinale",
+      "summary": "Die Fußballerinnen des FC Bayern haben den FC Barcelona in der Champions League mit 4:2 besiegt.",
+      "sources": 3
     },
     {
       "category": "Technik",
-      "headline": "PIF bündelt EA und Savvy Games unter Savvy Entertainment",
-      "summary": "Der saudische Staatsfonds PIF plant eine gemeinsame Struktur für seine Spielefirmen.",
+      "headline": "Tesla-Cybercab verirrt sich in Miami an eine Fußgängerpromenade",
+      "summary": "Kurz nach dem Debüt der fahrerlosen Cybercabs in Miami ist es zu einem Zwischenfall gekommen.",
+      "sources": 2
+    },
+    {
+      "category": "Wissen",
+      "headline": "Europa will Astronauten eigenständig ins All bringen",
+      "summary": "Europa will künftig eigenständig Astronauten ins All bringen.",
       "sources": 2
     },
     {
       "category": "Leute",
-      "headline": "Stefan Raab spricht in RTL-Show über seine voraussichtliche Rente",
-      "summary": "Stefan Raab hat in seiner RTL-Show über seine voraussichtliche gesetzliche Rente gesprochen.",
+      "headline": "Sophia Thomalla kehrt für Weihnachtsshow zu „Let’s Dance“ zurück",
+      "summary": "Sophia Thomalla steht wieder auf dem Tanzparkett von „Let’s Dance“.",
+      "sources": 2
+    },
+    {
+      "category": "Technik",
+      "headline": "Saudi-Arabien bündelt EA und Savvy Games in Savvy Entertainment",
+      "summary": "Saudi-Arabiens Staatsfonds PIF will seine Spielefirmen unter dem Namen Savvy Entertainment bündeln.",
+      "sources": 2
+    },
+    {
+      "category": "Wirtschaft",
+      "headline": "Frauen verdienen 2026 im Schnitt 15 Prozent weniger als Männer",
+      "summary": "Frauen in Deutschland verdienen weiterhin weniger als Männer.",
+      "sources": 2
+    },
+    {
+      "category": "Leute",
+      "headline": "Jan Böhmermann verteidigt das Ende von „ZDF Magazin Royale“",
+      "summary": "Am Freitag läuft „ZDF Magazin Royale“ zum letzten Mal. Jan Böhmermann verteidigt das Ende der Sendung und zeigt sich gelassen.",
+      "sources": 2
+    },
+    {
+      "category": "Leute",
+      "headline": "Esther Sedlaczek spricht über Depressionen nach der Geburt ihres ersten Kindes",
+      "summary": "Nach der Geburt ihres ersten Kindes im Jahr 2019 geriet Esther Sedlaczek in eine schwere psychische Krise.",
+      "sources": 2
+    },
+    {
+      "category": "Politik",
+      "headline": "AfD plant Änderungen in Bildung und Rundfunk in Sachsen-Anhalt",
+      "summary": "Die AfD in Sachsen-Anhalt plant weitreichende Änderungen in der Bildungspolitik.",
       "sources": 2
     },
     {
       "category": "Topthemen",
-      "headline": "EU und Indien unterzeichnen Abkommen für große Freihandelszone",
-      "summary": "Die Europäische Union und Indien haben ein Freihandelsabkommen unterzeichnet.",
-      "sources": 2
-    },
-    {
-      "category": "Leute",
-      "headline": "Carsten Maschmeyer verbringt Weihnachten nach der Trennung in den USA",
-      "summary": "Carsten Maschmeyer verbringt Weihnachten in diesem Jahr bei seiner Familie in den USA.",
-      "sources": 2
-    },
-    {
-      "category": "Leute",
-      "headline": "„Bauer sucht Frau“: Daniel und Hannah sprechen über Liebe und Kochen",
-      "summary": "Bei „Bauer sucht Frau“ enden mehrere Hofwochen mit positiven Aussichten.",
+      "headline": "Pablo Hernández de Cos wird neuer EZB-Präsident",
+      "summary": "Die EU-Staats- und Regierungschefs haben Pablo Hernández de Cos zum nächsten Präsidenten der Europäischen Zentralbank ernannt.",
       "sources": 2
     },
     {
       "category": "Wirtschaft",
-      "headline": "Berichte: Jensen Huang soll weitere Beziehungen eingeräumt haben",
-      "summary": "Nvidia-Chef Jensen Huang soll vor einem US-Geheimdienstausschuss weitere Affären eingeräumt haben.",
+      "headline": "Jensen Huang soll weitere Affären eingeräumt haben",
+      "summary": "Nvidia-Chef Jensen Huang soll vor einem Ausschuss des US-Kongresses weitere Affären eingeräumt haben.",
       "sources": 2
     },
     {
-      "category": "Technik",
-      "headline": "HBO sucht offenbar Autoren für neue Star-Trek-Serie",
-      "summary": "HBO arbeitet offenbar an einer neuen Serie aus dem Star-Trek-Universum.",
-      "sources": 2
-    },
-    {
-      "category": "Sport",
-      "headline": "Sieben zentralamerikanische Verbände unterstützen Infantino",
-      "summary": "Sieben Fußballverbände aus Zentralamerika haben sich für Gianni Infantino ausgesprochen.",
+      "category": "Politik",
+      "headline": "Schwesig kandidiert mit Heil für den SPD-Vorsitz",
+      "summary": "Manuela Schwesig tritt gemeinsam mit Hubertus Heil bei der Wahl zum SPD-Vorsitz an.",
       "sources": 2
     },
     {
       "category": "Sport",
-      "headline": "Darts-WM 2027: 128 Spieler treten in London an",
-      "summary": "Die Darts-WM 2027 läuft von Mitte Dezember bis Anfang Januar.",
-      "sources": 2
-    },
-    {
-      "category": "Technik",
-      "headline": "Berichte über weitere Affären von Nvidia-Chef Jensen Huang",
-      "summary": "Jensen Huang, Chef des Chipkonzerns Nvidia, soll bei einer geheimen Befragung im US-Kongress weitere Affären eingeräumt haben.",
+      "headline": "FIFA überprüft Kriterien für Friedenspreis nach Kritik an Trump-Auszeichnung",
+      "summary": "Der FIFA-Friedenspreis soll reformiert werden. FIFA-Präsident Gianni Infantino hatte die neu geschaffene Auszeichnung vor einem Jahr erstmals an US-Präsident Donald Trump verliehen.",
       "sources": 2
     }
   ]
