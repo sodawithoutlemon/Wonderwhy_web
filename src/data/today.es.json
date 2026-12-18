@@ -1,95 +1,95 @@
 {
-  "day": "2026-12-17",
+  "day": "2026-12-18",
   "edition": "es",
   "items": [
     {
       "category": "Cultura",
-      "headline": "«Vivienda» es la palabra del año 2026 para FundéuRAE",
-      "summary": "FundéuRAE ha elegido «vivienda» como palabra del año 2026. La decisión se anunció este jueves.",
+      "headline": "«Vivienda» es la palabra del año 2026 para la FundéuRAE",
+      "summary": "La FundéuRAE ha elegido «vivienda» como palabra del año 2026.",
+      "sources": 4
+    },
+    {
+      "category": "Deportes",
+      "headline": "El Real Madrid pasa a octavos tras ganar en Ávila",
+      "summary": "El Real Madrid de Mourinho se clasificó para los octavos de final tras superar al Real Ávila.",
+      "sources": 3
+    },
+    {
+      "category": "Política",
+      "headline": "Puigdemont deja su escaño en el Parlament sin designar relevo en la oposición",
+      "summary": "Carles Puigdemont ha anunciado que renuncia a su escaño en el Parlament.",
       "sources": 3
     },
     {
       "category": "Nacional",
       "headline": "León XIV recibirá a Juan Carlos I en audiencia privada en el Vaticano",
-      "summary": "El papa León XIV recibirá este sábado a Juan Carlos I en una audiencia privada en el Vaticano.",
+      "summary": "El papa León XIV recibirá a Juan Carlos I este sábado en una audiencia privada en el Vaticano.",
       "sources": 3
+    },
+    {
+      "category": "Gente",
+      "headline": "Ana Obregón y Alessandro Lequio coinciden en un acto por su hijo Aless",
+      "summary": "Ana Obregón y Alessandro Lequio han coincidido en un acto de la Fundación Aless Lequio, dedicada a apoyar la investigación del cáncer que padeció su hijo.",
+      "sources": 2
     },
     {
       "category": "Salud",
       "headline": "Alerta por semillas tóxicas en patés de 4 marcas",
-      "summary": "La Agencia de Seguridad Alimentaria ha alertado de que patés de 4 marcas contienen semillas tóxicas.",
+      "summary": "La Agencia de Seguridad Alimentaria ha alertado de la presencia de semillas tóxicas en patés de 4 marcas.",
+      "sources": 2
+    },
+    {
+      "category": "Nacional",
+      "headline": "Juanfran Serrano deja la política y renuncia a su acta de diputado",
+      "summary": "Juanfran Serrano, diputado del PSOE por Jaén y antiguo colaborador cercano de Santos Cerdán, deja la política.",
       "sources": 2
     },
     {
       "category": "Gente",
-      "headline": "Víctor Janeiro critica las bromas de Juan Dávila sobre su familia",
-      "summary": "Víctor Janeiro ha contado que se sintió incómodo durante una función del humorista Juan Dávila.",
-      "sources": 2
-    },
-    {
-      "category": "Deportes",
-      "headline": "El Bayern supera al Barça tras una primera parte decisiva",
-      "summary": "El Bayern goleó al Barça en Múnich, con una primera parte en la que las azulgranas encajaron 2 goles de Bühl.",
-      "sources": 2
-    },
-    {
-      "category": "Deportes",
-      "headline": "El Real Madrid debuta en la Copa ante el Real Ávila",
-      "summary": "El Real Madrid se estrena en la Copa del Rey frente al Real Ávila en el estadio Alfonso Suárez, a las 21.",
+      "headline": "Paula Vázquez habla de Belén Esteban y María José Campanario como «las dos Españas»",
+      "summary": "Paula Vázquez ha hablado de Belén Esteban y María José Campanario, con quienes ha coincidido en televisión.",
       "sources": 2
     },
     {
       "category": "Economía",
-      "headline": "Deoleo prevé liquidarse tras vender su participación a Dcoop y Acesur",
-      "summary": "Deoleo prevé disolverse y liquidarse cuando cierre la venta de su participación en Deoleo Holding al consorcio formado por Dcoop y Acesur.",
+      "headline": "El Banco de España mantiene el crecimiento previsto y mejora sus previsiones de inflación",
+      "summary": "El Banco de España mantiene su previsión de crecimiento de la economía española: un 2,6% en 2026 y un 2,2% en 2027.",
       "sources": 2
     },
     {
       "category": "Deportes",
-      "headline": "Antonio Pérez, mejor jugador del mundo de fútbol sala en 2026",
-      "summary": "Antonio Pérez, de 26 años, ha sido elegido mejor jugador del mundo de fútbol sala de 2026.",
+      "headline": "Reebok por 24 euros y relojes inteligentes por menos de 50, entre las propuestas de Navidad",
+      "summary": "Dos artículos presentan regalos navideños para personas activas.",
       "sources": 2
     },
     {
-      "category": "Economía",
-      "headline": "Telefónica completa la venta de su negocio en México por unos 422 millones de euros",
-      "summary": "Telefónica ha completado la venta de su negocio en México. El comprador es Melisa Acquisition, y el importe de la operación se cifra en 421,8 millones de euros, equivalentes a 450 millones de dólares.",
+      "category": "Cultura",
+      "headline": "La crítica española cuestiona el rumbo de Vengadores: Doomsday",
+      "summary": "Dos críticas españolas coinciden en señalar el multiverso como un problema para Vengadores: Doomsday.",
+      "sources": 2
+    },
+    {
+      "category": "Cultura",
+      "headline": "Anton Corbijn lleva a Tom Ripley a un juego de espejos",
+      "summary": "El thriller «Talento para matar», de Anton Corbijn, homenajea a Patricia Highsmith y vuelve sobre Tom Ripley, su célebre personaje.",
       "sources": 2
     },
     {
       "category": "Salud",
       "headline": "María Jesús Lamas dirigirá la Agencia Europea del Medicamento desde mayo de 2027",
-      "summary": "María Jesús Lamas, actual directora de la Agencia Española del Medicamento, está llamada a dirigir la Agencia Europea del Medicamento.",
+      "summary": "María Jesús Lamas, actual directora de la Agencia Española del Medicamento, está previsto que asuma en mayo de 2027 la dirección de la Agencia Europea del Medicamento.",
       "sources": 2
     },
     {
-      "category": "Gente",
-      "headline": "Detenido Nacho Vidal por una presunta agresión sexual",
-      "summary": "Nacho Vidal, actor de cine para adultos de 52 años, fue detenido este miércoles por la Guardia Civil por una presunta agresión sexual.",
-      "sources": 2
-    },
-    {
-      "category": "Cultura",
-      "headline": "David Uclés denuncia amenazas de muerte y asegura que seguirá defendiendo valores antifascistas",
-      "summary": "El escritor David Uclés ha denunciado amenazas de muerte ante la Policía.",
-      "sources": 2
-    },
-    {
-      "category": "Cultura",
-      "headline": "15 autores optan al II Premio Aena de Narrativa Hispanoamericana",
-      "summary": "Arturo Pérez-Reverte, Alana S. Portero, Jorge Volpi, Valeria Luiselli, Andrea Abreu, Selva Almada y Bernardo Atxaga figuran entre los 15 autores de la lista larga del II Premio Aena de Narrativa Hispanoamericana.",
-      "sources": 2
-    },
-    {
-      "category": "Salud",
-      "headline": "EEUU aprueba Galleri, un test de sangre para detectar varios tipos de cáncer",
-      "summary": "Estados Unidos ha aprobado Galleri, un test que busca detectar varios tipos de cáncer con una sola muestra de sangre.",
+      "category": "Deportes",
+      "headline": "Tardozzi respalda la llegada de Raúl Fernández al equipo oficial de Ducati",
+      "summary": "Davide Tardozzi, responsable del equipo Ducati Lenovo, se ha pronunciado sobre Raúl Fernández como sustituto de Marc Márquez en la escudería oficial de MotoGP.",
       "sources": 2
     },
     {
       "category": "Internacional",
-      "headline": "Colombia rompe relaciones con Cuba y Nicaragua",
-      "summary": "El presidente colombiano, Abelardo de la Espriella, ha roto relaciones con Cuba y Nicaragua.",
+      "headline": "Ucrania y Moldavia abren todos los capítulos de negociación para entrar en la UE",
+      "summary": "La Unión Europea ha abierto los 2 últimos grupos de capítulos de negociación para la adhesión de Ucrania y Moldavia.",
       "sources": 2
     }
   ]

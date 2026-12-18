@@ -1,95 +1,95 @@
 {
-  "day": "2026-12-17",
+  "day": "2026-12-18",
   "edition": "en",
   "items": [
     {
+      "category": "National",
+      "headline": "Senate passes 5-year farm bill and sends it to Trump",
+      "summary": "The Senate passed a 5-year farm bill on Friday by a vote of 88 to 9.",
+      "sources": 4
+    },
+    {
       "category": "Entertainment",
-      "headline": "The Odyssey leads London Critics’ Circle Film Awards nominations with 7",
-      "summary": "Christopher Nolan’s The Odyssey leads nominations for the 47th London Critics’ Circle Film Awards, with 7 nods.",
+      "headline": "Robert Pattinson and Matt Reeves to produce remake of ‘The Hidden’",
+      "summary": "Robert Pattinson and Matt Reeves are teaming up to produce a remake of the 1987 science fiction horror film “The Hidden” for New Line Cinema.",
       "sources": 3
+    },
+    {
+      "category": "Entertainment",
+      "headline": "China cancels advance screenings of ‘Dune: Part Three’ as release date remains uncertain",
+      "summary": "Advance screenings of ‘Dune: Part Three’ planned for December 19 and 20 in mainland China have been canceled.",
+      "sources": 3
+    },
+    {
+      "category": "Sports",
+      "headline": "EFL weekend focus includes Norwich’s support for Philippe Clement",
+      "summary": "A look across the English Football League highlights 5 things to watch.",
+      "sources": 2
+    },
+    {
+      "category": "Business",
+      "headline": "Congress passes bill to ban Chinese connected vehicles in the U.S.",
+      "summary": "Congress has passed the Connected Vehicle Security Act of 2026, a bill targeting Chinese vehicles, and sent it to President Donald Trump.",
+      "sources": 2
     },
     {
       "category": "Technology",
-      "headline": "Muse begins rolling out on Meta’s smart glasses in the US",
-      "summary": "Meta is beginning to roll out its Muse assistant on AI smart glasses in the US as a beta feature.",
-      "sources": 3
-    },
-    {
-      "category": "Sports",
-      "headline": "BBC to show England’s final 2 World Cup group matches",
-      "summary": "The BBC will show England’s final 2 group-stage matches at next summer’s Women’s World Cup in Brazil.",
+      "headline": "Mistral releases 2 open-weight AI models aimed at Chinese rivals",
+      "summary": "French AI startup Mistral has released 2 smaller open-weight models.",
       "sources": 2
     },
     {
       "category": "Sports",
-      "headline": "Asa Tribe earns England Test cap",
-      "summary": "Asa Tribe has earned an England Test cap, becoming the first Glamorgan player to do so since Simon Jones in 2005.",
+      "headline": "England take control of first Test against South Africa",
+      "summary": "South Africa were bowled out for 150 in the first Test against England.",
       "sources": 2
     },
     {
       "category": "Entertainment",
-      "headline": "Jimmy Kimmel renews his ABC deal for 1 year and thanks Trump",
-      "summary": "Jimmy Kimmel has signed a 1-year extension to keep Jimmy Kimmel Live!",
+      "headline": "Netflix cancels ‘Leanne’ after 2 seasons as CBS move is explored",
+      "summary": "Netflix has canceled the comedy series “Leanne” after 2 seasons.",
       "sources": 2
     },
     {
       "category": "Sports",
-      "headline": "Mary Earps saves 5 penalties in London City shootout win",
-      "summary": "Former England goalkeeper Mary Earps saved 5 penalties in a shootout, helping the London City Lionesses beat Bristol City in the Women's Players Cup.",
-      "sources": 2
-    },
-    {
-      "category": "Politics",
-      "headline": "Senate unveils official portrait of Mitch McConnell",
-      "summary": "The Senate unveiled an official portrait of Mitch McConnell, the longtime Republican lawmaker, in a farewell as he prepares to leave the chamber.",
-      "sources": 2
-    },
-    {
-      "category": "Entertainment",
-      "headline": "Denis Villeneuve says Robert Pattinson will bring a rock-star style to James Bond",
-      "summary": "Director Denis Villeneuve says Robert Pattinson will bring a rock-star style and “inner darkness and ambiguity” to James Bond.",
-      "sources": 2
-    },
-    {
-      "category": "Politics",
-      "headline": "Trump administration extends ACA enrollment deadline to December 22",
-      "summary": "The Trump administration has extended the deadline to enroll in Affordable Care Act plans through HealthCare.",
+      "headline": "Bucky Irving will miss Buccaneers’ Week 15 game against Saints",
+      "summary": "The Tampa Bay Buccaneers have ruled running back Bucky Irving out for Week 15.",
       "sources": 2
     },
     {
       "category": "National",
-      "headline": "Visitors can carry firearms in public areas of national park facilities",
-      "summary": "The National Park Service says visitors can now legally carry firearms in public areas of national park facilities.",
+      "headline": "U.S. population growth hits a record low amid immigration crackdown",
+      "summary": "The U. S.",
       "sources": 2
     },
     {
-      "category": "Business",
-      "headline": "EU fines TikTok $2 billion and orders end to infinite scroll",
-      "summary": "The European Union has fined TikTok $2 billion, the largest penalty issued under the bloc’s Digital Services Act.",
+      "category": "National",
+      "headline": "Lutnick faces bipartisan criticism over Nvidia chips in China",
+      "summary": "Commerce Secretary Howard Lutnick faced bipartisan criticism on Capitol Hill over Nvidia artificial intelligence chips that ended up in China.",
+      "sources": 2
+    },
+    {
+      "category": "Politics",
+      "headline": "Trump expected to meet Israel’s new prime minister in Florida",
+      "summary": "President Trump is expected to meet Israeli Prime Minister Gadi Eisenkot in Florida next week.",
+      "sources": 2
+    },
+    {
+      "category": "Science",
+      "headline": "Limited fertility helps keep 2 roe deer species distinct",
+      "summary": "European and Siberian roe deer can interbreed, but they remain genetically distinct species.",
       "sources": 1
     },
     {
       "category": "Culture",
-      "headline": "Clark Gable’s son licenses his likeness for an AI microdrama",
-      "summary": "Clark Gable will appear as an AI-generated character in The King of Hollywood, a 20-episode microdrama set at Christmas.",
+      "headline": "Botticelli’s Christmas nativity hides apocalyptic details",
+      "summary": "A Christmas card sold by London’s National Gallery shows the central scene of Sandro Botticelli’s Mystic Nativity: Mary adoring the infant Jesus.",
       "sources": 1
     },
     {
       "category": "Science",
-      "headline": "Scientists warn of another global coral bleaching event",
-      "summary": "Scientists warn that coral reefs could face another damaging bleaching event over the next 6 months.",
-      "sources": 1
-    },
-    {
-      "category": "Science",
-      "headline": "Could coral mucus help protect Hawaiʻi’s reefs?",
-      "summary": "Hawaiʻi’s coral reefs face growing pressure from warming oceans, pollution, and disease.",
-      "sources": 1
-    },
-    {
-      "category": "Business",
-      "headline": "A person weighs a $2,000 loan to help a brother buy Christmas gifts",
-      "summary": "A person says they can afford to give their brother $2,000 for Christmas gifts for his children.",
+      "headline": "Report says Spain’s immigration system prioritizes control over migrant rights",
+      "summary": "A report from the Observatory of New Trends at Universidad Carlos III de Madrid says Spain’s immigration legal system gives greater weight to control and security than to protecting migrants’ human rights.",
       "sources": 1
     }
   ]

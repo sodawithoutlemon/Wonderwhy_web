@@ -1,95 +1,95 @@
 {
-  "day": "2026-12-17",
+  "day": "2026-12-18",
   "edition": "de",
   "items": [
     {
+      "category": "Leute",
+      "headline": "Schokoladenpaket bei Merkels Wohnung löst Polizeieinsatz aus",
+      "summary": "Bei der Wohnung der früheren Bundeskanzlerin Angela Merkel ist ein Paket mit Schokolade untersucht worden.",
+      "sources": 3
+    },
+    {
       "category": "Wirtschaft",
-      "headline": "VW-Aufsichtsrat genehmigt Audi-Werk in Georgia",
-      "summary": "Der Aufsichtsrat von Volkswagen hat den Bau eines neuen Audi-Werks in den USA genehmigt.",
+      "headline": "EZB erhöht Leitzins zum dritten Mal auf 2,75 Prozent",
+      "summary": "Die Europäische Zentralbank erhöht den Leitzins zum dritten Mal in diesem Jahr.",
       "sources": 3
     },
     {
       "category": "Topthemen",
-      "headline": "In Deutschland sind 6,4 Millionen Menschen auf Pflege angewiesen",
-      "summary": "In Deutschland waren Ende 2025 rund 6,4 Millionen Menschen auf Pflege angewiesen.",
+      "headline": "Dietmar Hopp gibt seine verbliebenen Anteile an Hoffenheim zurück",
+      "summary": "Dietmar Hopp zieht sich als Anteilseigner der TSG Hoffenheim zurück.",
       "sources": 3
     },
     {
-      "category": "Topthemen",
-      "headline": "Bayern-Frauen schlagen Barcelona 4:2 und erreichen das Viertelfinale",
-      "summary": "Die Fußballerinnen des FC Bayern haben den FC Barcelona in der Champions League mit 4:2 besiegt.",
-      "sources": 3
+      "category": "Kultur",
+      "headline": "Neue „Harry Potter“-Serie feiert Premiere in London",
+      "summary": "In London hat die neue „Harry Potter“-Serie von HBO Weltpremiere gefeiert.",
+      "sources": 2
+    },
+    {
+      "category": "Leute",
+      "headline": "Katzenelnbogen: Fahrer verletzt zwei Polizisten und flüchtet",
+      "summary": "In Katzenelnbogen wollten zwei Polizisten ein Auto kontrollieren.",
+      "sources": 2
     },
     {
       "category": "Technik",
-      "headline": "Tesla-Cybercab verirrt sich in Miami an eine Fußgängerpromenade",
+      "headline": "SpaceX will rund 1.000 Starlink-Satelliten aus dem Orbit holen",
+      "summary": "SpaceX will rund 1. 000 Starlink-Satelliten aus dem Orbit holen.",
+      "sources": 2
+    },
+    {
+      "category": "Technik",
+      "headline": "Teslas Cybercab verirrt sich in Miami an den Strand",
       "summary": "Kurz nach dem Debüt der fahrerlosen Cybercabs in Miami ist es zu einem Zwischenfall gekommen.",
       "sources": 2
     },
     {
-      "category": "Wissen",
-      "headline": "Europa will Astronauten eigenständig ins All bringen",
-      "summary": "Europa will künftig eigenständig Astronauten ins All bringen.",
+      "category": "Sport",
+      "headline": "UEFA bestraft Olympique Marseille nach Vorfällen gegen Sofia",
+      "summary": "Die UEFA hat Olympique Marseille wegen Vorfällen rund um das Europa-League-Spiel gegen Levski Sofia bestraft.",
       "sources": 2
     },
     {
       "category": "Leute",
-      "headline": "Sophia Thomalla kehrt für Weihnachtsshow zu „Let’s Dance“ zurück",
-      "summary": "Sophia Thomalla steht wieder auf dem Tanzparkett von „Let’s Dance“.",
-      "sources": 2
-    },
-    {
-      "category": "Technik",
-      "headline": "Saudi-Arabien bündelt EA und Savvy Games in Savvy Entertainment",
-      "summary": "Saudi-Arabiens Staatsfonds PIF will seine Spielefirmen unter dem Namen Savvy Entertainment bündeln.",
-      "sources": 2
-    },
-    {
-      "category": "Wirtschaft",
-      "headline": "Frauen verdienen 2026 im Schnitt 15 Prozent weniger als Männer",
-      "summary": "Frauen in Deutschland verdienen weiterhin weniger als Männer.",
-      "sources": 2
-    },
-    {
-      "category": "Leute",
-      "headline": "Jan Böhmermann verteidigt das Ende von „ZDF Magazin Royale“",
-      "summary": "Am Freitag läuft „ZDF Magazin Royale“ zum letzten Mal. Jan Böhmermann verteidigt das Ende der Sendung und zeigt sich gelassen.",
-      "sources": 2
-    },
-    {
-      "category": "Leute",
-      "headline": "Esther Sedlaczek spricht über Depressionen nach der Geburt ihres ersten Kindes",
-      "summary": "Nach der Geburt ihres ersten Kindes im Jahr 2019 geriet Esther Sedlaczek in eine schwere psychische Krise.",
-      "sources": 2
-    },
-    {
-      "category": "Politik",
-      "headline": "AfD plant Änderungen in Bildung und Rundfunk in Sachsen-Anhalt",
-      "summary": "Die AfD in Sachsen-Anhalt plant weitreichende Änderungen in der Bildungspolitik.",
-      "sources": 2
-    },
-    {
-      "category": "Topthemen",
-      "headline": "Pablo Hernández de Cos wird neuer EZB-Präsident",
-      "summary": "Die EU-Staats- und Regierungschefs haben Pablo Hernández de Cos zum nächsten Präsidenten der Europäischen Zentralbank ernannt.",
-      "sources": 2
-    },
-    {
-      "category": "Wirtschaft",
-      "headline": "Jensen Huang soll weitere Affären eingeräumt haben",
-      "summary": "Nvidia-Chef Jensen Huang soll vor einem Ausschuss des US-Kongresses weitere Affären eingeräumt haben.",
-      "sources": 2
-    },
-    {
-      "category": "Politik",
-      "headline": "Schwesig kandidiert mit Heil für den SPD-Vorsitz",
-      "summary": "Manuela Schwesig tritt gemeinsam mit Hubertus Heil bei der Wahl zum SPD-Vorsitz an.",
+      "headline": "Mark Zuckerberg und Priscilla Chan bekommen ihr 4. Kind",
+      "summary": "Mark Zuckerberg und Priscilla Chan sind zum vierten Mal Eltern geworden.",
       "sources": 2
     },
     {
       "category": "Sport",
-      "headline": "FIFA überprüft Kriterien für Friedenspreis nach Kritik an Trump-Auszeichnung",
-      "summary": "Der FIFA-Friedenspreis soll reformiert werden. FIFA-Präsident Gianni Infantino hatte die neu geschaffene Auszeichnung vor einem Jahr erstmals an US-Präsident Donald Trump verliehen.",
+      "headline": "Die Darts-WM 2027 läuft bis Anfang Januar",
+      "summary": "Bei der Darts-WM 2027 treten 128 Spieler im Londoner Ally Pally an.",
+      "sources": 2
+    },
+    {
+      "category": "Wirtschaft",
+      "headline": "Bund übernimmt 50 Prozent an KNDS",
+      "summary": "Der Bund steigt mit 50 Prozent beim Panzerbauer KNDS ein. Der milliardenschwere Deal ist abgeschlossen.",
+      "sources": 2
+    },
+    {
+      "category": "Sport",
+      "headline": "Super-G der Männer in Gröden abgesagt",
+      "summary": "Der Super-G der Männer in Gröden ist abgesagt worden. Das Rennen in Südtirol konnte zunächst nicht starten: Zweimal verschob die Jury den Beginn.",
+      "sources": 2
+    },
+    {
+      "category": "Topthemen",
+      "headline": "DFB beschließt Reform der Regionalliga",
+      "summary": "Der DFB-Bundestag hat einer Reform der Regionalliga zugestimmt.",
+      "sources": 2
+    },
+    {
+      "category": "Politik",
+      "headline": "Linke und AfD fehlen im Bundestag am häufigsten",
+      "summary": "Abgeordnete von Die Linke und der AfD haben in diesem Jahr besonders häufig bei Sitzungen des Bundestages gefehlt.",
+      "sources": 2
+    },
+    {
+      "category": "Topthemen",
+      "headline": "Bundestag beschließt Investitionspflicht für Streamingdienste",
+      "summary": "Der Bundestag hat eine Investitionspflicht für Streamingdienste beschlossen.",
       "sources": 2
     }
   ]

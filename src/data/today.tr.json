@@ -1,95 +1,95 @@
 {
-  "day": "2026-12-17",
+  "day": "2026-12-18",
   "edition": "tr",
   "items": [
     {
       "category": "Ekonomi",
-      "headline": "Esnafın dijital dönüşümü için yeni yol haritası hazırlanıyor",
-      "summary": "Ticaret Bakanlığı koordinasyonunda Esnaf ve Sanatkarlar Stratejisi ve Eylem Planı hazırlanıyor.",
-      "sources": 3
-    },
-    {
-      "category": "Ekonomi",
-      "headline": "TCMB reeskont ve avans faiz oranlarını düşürdü",
-      "summary": "Türkiye Cumhuriyet Merkez Bankası, reeskont ve avans işlemlerinde uygulanan faiz oranlarını düşürdü.",
-      "sources": 3
-    },
-    {
-      "category": "Teknoloji",
-      "headline": "Apple, App Store grup aboneliklerini kullanıma sundu",
-      "summary": "Apple, App Store’da Group Purchases özelliğini kullanıma açtı.",
-      "sources": 3
-    },
-    {
-      "category": "Ekonomi",
-      "headline": "Türkiye'de elektrikli otomobil sayısı 515 bini aştı",
-      "summary": "Türkiye'de trafiğe kayıtlı elektrikli otomobil sayısı kasım itibarıyla 515 bin 359'a yükseldi.",
-      "sources": 3
-    },
-    {
-      "category": "Teknoloji",
-      "headline": "Gemini’nin Mac’teki bilgisayar kullanma özelliği ücretsiz oldu",
-      "summary": "Google, Mac için Gemini uygulamasındaki bilgisayar kullanma özelliğini ücretsiz hesaplara açtı.",
-      "sources": 3
+      "headline": "BDDK, kredi kartı ve ihtiyaç kredisi borçlarına 48 ay yapılandırma imkânı tanıdı",
+      "summary": "BDDK, dönem borcunun bir kısmı ya da tamamı ödenmemiş bireysel kredi kartı borçlarının ve ödemesi 30 günden fazla gecikmiş ihtiyaç kredilerinin 48 aya kadar yeniden yapılandırılmasına karar verdi.",
+      "sources": 5
     },
     {
       "category": "Gündem",
-      "headline": "2027 yılı bütçeleri TBMM Genel Kurulu’nda kabul edildi",
-      "summary": "TBMM Genel Kurulu, Cumhurbaşkanlığı ile Çalışma ve Sosyal Güvenlik Bakanlığının 2027 yılı bütçelerini kabul etti.",
+      "headline": "Erdoğan, İzmir Koordinasyon Toplantısı'na katıldı",
+      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, İstanbul'da düzenlenen İzmir Koordinasyon Toplantısı'na katıldı.",
+      "sources": 4
+    },
+    {
+      "category": "Ekonomi",
+      "headline": "Bolat’tan market zincirlerine asgari ücret uyarısı",
+      "summary": "Ticaret Bakanı Ömer Bolat, ulusal market zincirlerinin temsilcileriyle bir araya geldi.",
+      "sources": 4
+    },
+    {
+      "category": "Gündem",
+      "headline": "Erdoğan, Burcu Köksal'ı kabul etti",
+      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Afyonkarahisar Belediye Başkanı Burcu Köksal'ı İstanbul'da kabul etti.",
       "sources": 3
+    },
+    {
+      "category": "Ekonomi",
+      "headline": "Merkez Bankası 2027 para politikası metnini yayımladı",
+      "summary": "Türkiye Cumhuriyet Merkez Bankası, 2027 Yılı Para Politikası metnini yayımladı.",
+      "sources": 3
+    },
+    {
+      "category": "Teknoloji",
+      "headline": "My Time at Sandrock, Epic Games Store’da ücretsiz",
+      "summary": "Epic Games Store, yıl sonu gizemli oyun kampanyasında My Time at Sandrock’u ücretsiz sunuyor.",
+      "sources": 3
+    },
+    {
+      "category": "Teknoloji",
+      "headline": "YouTube Premium'a 6 yeni özellik geldi",
+      "summary": "YouTube Premium aboneleri için 6 yeni özellik duyuruldu. Kullanıcılar uygulama simgesini değiştirebilecek, televizyonda izlenecek videolar için sıra oluşturabilecek.",
+      "sources": 3
+    },
+    {
+      "category": "Spor",
+      "headline": "Trabzonspor, yenilgiye rağmen Konferans Ligi'nde son 16'ya yükseldi",
+      "summary": "Trabzonspor, UEFA Konferans Ligi'nde doğrudan son 16 turuna yükseldi.",
+      "sources": 2
+    },
+    {
+      "category": "Dünya",
+      "headline": "BM iklim fonu 5 ülkeye ilk ödemeyi onayladı",
+      "summary": "Birleşmiş Milletler’in iklim kaynaklı kayıp ve zararlar için kurduğu fon, ilk ödeme paketini 5 ülke için onayladı.",
+      "sources": 2
+    },
+    {
+      "category": "Teknoloji",
+      "headline": "Netflix, 2030 ve 2034 Dünya Kupası yayın haklarını aldı",
+      "summary": "Netflix, 2030 ve 2034 FIFA Dünya Kupası için yayın haklarını aldı.",
+      "sources": 2
     },
     {
       "category": "Kültür",
       "headline": "Panorama Konya Müzesi, 13. yüzyılı canlandırıyor",
-      "summary": "Konya'daki Panorama Konya Müzesi, Mevlana Celaleddin Rumi'nin yaşadığı 13.",
-      "sources": 2
-    },
-    {
-      "category": "Teknoloji",
-      "headline": "GTA 6’da Ultimate Edition içerikleri kayboluyor",
-      "summary": "Xbox Series X|S’te bazı GTA 6 oyuncuları, oyundan çıkıp geri döndüklerinde Ultimate Edition’a özel içeriklerin kaybolduğunu bildiriyor.",
-      "sources": 2
-    },
-    {
-      "category": "Bilim",
-      "headline": "TÜBİTAK’ın araştırmacı programlarında 2026 çağrıları açıldı",
-      "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, TÜBİTAK’ın iki uluslararası araştırmacı programı için 2026 yılı çağrılarının başvuruya açıldığını duyurdu.",
-      "sources": 2
-    },
-    {
-      "category": "Magazin",
-      "headline": "Rapçi Ati242, kesinleşmiş hapis cezası nedeniyle tutuklandı",
-      "summary": "Ati242 adıyla tanınan rapçi Atilla Serin, 14 Aralık’ta Almanya’nın Frankfurt kentinden Antalya Havalimanı’na geldi.",
+      "summary": "Konya’daki Panorama Konya Müzesi, Mevlana Celaleddin Rumi’nin yaşadığı 13.",
       "sources": 2
     },
     {
       "category": "Sağlık",
-      "headline": "Sağlık Bakanlığı 38 bin personel istihdam edecek",
+      "headline": "Sağlık Bakanlığı 38 bin personel alacak",
       "summary": "Sağlık Bakanlığı, 38 bin personel istihdam edeceğini duyurdu.",
       "sources": 2
     },
     {
-      "category": "Spor",
-      "headline": "Trabzonspor, Konferans Ligi’nde Kızılyıldız’a konuk olacak",
-      "summary": "Trabzonspor, UEFA Konferans Ligi’nin 6. ve son haftasında Sırbistan’a gidiyor.",
+      "category": "Kültür",
+      "headline": "Dünya Türk Dili Ailesi Günü için iki program düzenlendi",
+      "summary": "15 Aralık Dünya Türk Dili Ailesi Günü dolayısıyla Türkiye’de ve Paris’te programlar düzenlendi.",
       "sources": 2
     },
     {
-      "category": "Magazin",
-      "headline": "Kadir İnanır’ın vasiyeti Beykoz Adliyesi’nde okundu",
-      "summary": "Kadir İnanır’ın vasiyetnamesi, Beykoz Adliyesi’nde görülen duruşmada okundu.",
+      "category": "Gündem",
+      "headline": "Erdoğan'dan Mevlana'nın 753. Vuslat Yıl Dönümü mesajı",
+      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Hazreti Mevlana'nın 753.",
       "sources": 2
     },
     {
       "category": "Kültür",
-      "headline": "Kolossai'de yaklaşık 2 bin yıllık koku şişesi bulundu",
-      "summary": "Denizli'nin Honaz ilçesinde bulunan Kolossai Antik Kenti'ndeki kazılarda, yaklaşık 2 bin yıllık bir koku şişesi ortaya çıkarıldı.",
-      "sources": 2
-    },
-    {
-      "category": "Kültür",
-      "headline": "Mevlana’nın “Gel” çağrısı 753. yılında Konya’da karşılık buluyor",
-      "summary": "Mevlana Celaleddin-i Rumi’nin vefatının 753. yılında, “Gel” çağrısına kulak verenler bu yıl da Konya’da buluşuyor.",
+      "headline": "Kolossai’de yaklaşık 2 bin yıllık koku şişesi bulundu",
+      "summary": "Denizli’nin Honaz ilçesindeki Kolossai Antik Kenti’nde yürütülen kazılarda yaklaşık 2 bin yıllık bir koku şişesi bulundu.",
       "sources": 2
     }
   ]
