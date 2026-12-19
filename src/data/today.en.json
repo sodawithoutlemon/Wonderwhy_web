@@ -4,14 +4,20 @@
   "items": [
     {
       "category": "Sports",
+      "headline": "2027 World Darts Championship schedule and results",
+      "summary": "The 2027 World Darts Championship is set for Alexandra Palace.",
+      "sources": 2
+    },
+    {
+      "category": "Sports",
       "headline": "Vancouver wins its first MLS Cup with a 1-0 victory",
       "summary": "The Vancouver Whitecaps have won their first MLS Cup, beating the New England Revolution 1-0.",
       "sources": 2
     },
     {
       "category": "Sports",
-      "headline": "Eagles and Seahawks set for Saturday matchup",
-      "summary": "The Philadelphia Eagles and Seattle Seahawks are set to meet in a Saturday pro football game.",
+      "headline": "Chisnall defeats Ashton, leaving Greaves as last woman in the championship",
+      "summary": "Dave Chisnall defeated Lisa Ashton at the PDC World Darts Championship.",
       "sources": 2
     },
     {
@@ -21,16 +27,16 @@
       "sources": 2
     },
     {
-      "category": "Sports",
-      "headline": "Week 15 picks spotlight the Colts and Titans",
-      "summary": "Ahead of Week 15, Yahoo Sports’ Titans Wire staff shared picks and predictions for the Tennessee Titans’ game against the Indianapolis Colts.",
-      "sources": 2
-    },
-    {
       "category": "Entertainment",
       "headline": "Samuel L. Jackson questions Nick Fury’s absence from Avengers films",
       "summary": "Samuel L. Jackson is asking why Nick Fury was left out of Avengers films, including Avengers: Endgame.",
       "sources": 2
+    },
+    {
+      "category": "Politics",
+      "headline": "Senate stays in Washington with key bills still pending",
+      "summary": "The Senate remained in Washington over the weekend, past its planned December 18 adjournment.",
+      "sources": 1
     },
     {
       "category": "Technology",
@@ -45,51 +51,45 @@
       "sources": 1
     },
     {
-      "category": "Science",
-      "headline": "NASA features a pinhole panorama solargraph for December 19, 2026",
-      "summary": "NASA’s Astronomy Picture of the Day for December 19, 2026, is titled “Pinhole Panorama Solargraph.",
+      "category": "Technology",
+      "headline": "Out-of-warranty iPhone battery replacement costs vary",
+      "summary": "An iPhone battery will eventually fail, and replacing it after the warranty expires can come with a cost.",
       "sources": 1
     },
     {
       "category": "Culture",
-      "headline": "Raffi’s song “I Wonder If I’m Growing” becomes a picture book after 50 years",
-      "summary": "Raffi’s song “I Wonder If I’m Growing” is marking its 50th anniversary in a new form.",
-      "sources": 1
-    },
-    {
-      "category": "Technology",
-      "headline": "Sonos soundbars and speakers are discounted by up to 30% in 2026",
-      "summary": "Sonos soundbars and home speakers are featured in a 2026 deals roundup, with discounts of up to 30%.",
+      "headline": "Wait Wait brings Freida Pinto to its December 19, 2026, Chicago show",
+      "summary": "Wait Wait is set to broadcast live from Chicago for its December 19, 2026, edition.",
       "sources": 1
     },
     {
       "category": "Politics",
-      "headline": "Vance prepares for major speech as he weighs 2028 run",
-      "summary": "Vance is preparing to address roughly 20,000 people from the MAGA grassroots on Saturday.",
+      "headline": "Only 18% of Americans are satisfied with the country’s direction",
+      "summary": "Recent polling suggests that just 18% of Americans are satisfied with the direction of the country.",
       "sources": 1
     },
     {
       "category": "Business",
-      "headline": "Nvidia confirms board contacts with Trump officials during Huang’s 11-day exit",
-      "summary": "Nvidia says its board of directors and a board representative spoke with multiple Trump administration officials during the 11 days between CEO Jensen Huang’s resignation and his reinstatement.",
+      "headline": "Inflation, interest rates and AI anxiety cloud the growth outlook",
+      "summary": "The economy faces several obstacles to growth: high inflation, rising interest rates and anxiety about artificial intelligence.",
       "sources": 1
     },
     {
-      "category": "Culture",
-      "headline": "Book clubs offer lively debate and human connection",
-      "summary": "Book clubs are drawing renewed interest, and one longtime participant says they offer more than a reason to drink wine.",
+      "category": "Science",
+      "headline": "Cleaner ship fuels may reduce a source of cooling",
+      "summary": "In 2020, the International Maritime Organization introduced rules that sharply limited sulfur in ship fuel.",
       "sources": 1
     },
     {
       "category": "Technology",
-      "headline": "20-year cosmology survey finds a mismatch with a leading theory",
-      "summary": "A cosmological survey spanning 20 years has produced a major finding: something appears to be missing.",
+      "headline": "Xteink X4 Classic offers a lot for $59, but may not stay distraction-free",
+      "summary": "The Xteink X4 Classic is a mini-reader currently selling for $59.",
       "sources": 1
     },
     {
-      "category": "Politics",
-      "headline": "Senators make a last-ditch push for chip export control bills",
-      "summary": "Senators are making a last-ditch effort to pass 3 measures on chip export controls.",
+      "category": "Science",
+      "headline": "Pointed shoes may help explain higher arthritis rates among wealthy Dutch people",
+      "summary": "A study of post-medieval Dutch populations suggests that pointed, ill-fitting shoes may have contributed to bunions and arthritis.",
       "sources": 1
     }
   ]

@@ -39,12 +39,6 @@
       "sources": 2
     },
     {
-      "category": "Deportes",
-      "headline": "Diego Ribas recuerda que rechazó al Real Madrid tras una tercera reunión",
-      "summary": "Diego Ribas ha contado cómo se frustró su posible fichaje por el Real Madrid cuando jugaba en el Werder Bremen.",
-      "sources": 2
-    },
-    {
       "category": "Cultura",
       "headline": "Muere Geneviève Bujold, nominada al Oscar, a los 84 años",
       "summary": "La actriz canadiense Geneviève Bujold ha muerto a los 84 años.",
@@ -54,6 +48,18 @@
       "category": "Economía",
       "headline": "El Banco de España mantiene sus previsiones de crecimiento para 2026 y 2027",
       "summary": "El Banco de España mantiene su previsión de crecimiento de la economía española: un 2,6% para 2026 y un 2,2% para 2027.",
+      "sources": 2
+    },
+    {
+      "category": "Deportes",
+      "headline": "Diego Ribas recuerda que rechazó al Real Madrid tras una tercera reunión",
+      "summary": "Diego Ribas ha contado cómo se frustró su posible fichaje por el Real Madrid cuando jugaba en el Werder Bremen.",
+      "sources": 2
+    },
+    {
+      "category": "Internacional",
+      "headline": "Un desahucio obliga a 18 ancianos a dejar una residencia de Oporto",
+      "summary": "18 ancianos tuvieron que abandonar una residencia de Oporto tras un desahucio.",
       "sources": 2
     },
     {
@@ -75,21 +81,15 @@
       "sources": 1
     },
     {
+      "category": "Política",
+      "headline": "Una guía sobre quemaduras de Ciudad Real recibe acreditación nacional",
+      "summary": "Quince profesionales de la Gerencia de Atención Integrada de Ciudad Real han elaborado una guía para el cuidado de las quemaduras.",
+      "sources": 1
+    },
+    {
       "category": "Ciencia",
       "headline": "Identifican 30 cuencas subglaciales bajo la Antártida Oriental",
       "summary": "Un equipo internacional ha identificado bajo la Antártida Oriental una gran estructura geológica vinculada al antiguo supercontinente Gondwana.",
-      "sources": 1
-    },
-    {
-      "category": "Salud",
-      "headline": "ONG proponen regalos solidarios para esta Navidad",
-      "summary": "Varias ONG vuelven a proponer regalos solidarios para esta Navidad.",
-      "sources": 1
-    },
-    {
-      "category": "Economía",
-      "headline": "Antolin cierra la reestructuración de 1.300 millones de deuda",
-      "summary": "Antolin ha mejorado la oferta a sus bonistas y ha cerrado la reestructuración de 1.",
       "sources": 1
     }
   ]
