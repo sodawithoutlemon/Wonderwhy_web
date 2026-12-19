@@ -1,66 +1,30 @@
 {
-  "day": "2026-12-18",
+  "day": "2026-12-19",
   "edition": "tr",
   "items": [
     {
       "category": "Ekonomi",
-      "headline": "BDDK, kredi kartı ve ihtiyaç kredisi borçlarına 48 ay yapılandırma imkânı tanıdı",
-      "summary": "BDDK, dönem borcunun bir kısmı ya da tamamı ödenmemiş bireysel kredi kartı borçlarının ve ödemesi 30 günden fazla gecikmiş ihtiyaç kredilerinin 48 aya kadar yeniden yapılandırılmasına karar verdi.",
-      "sources": 5
+      "headline": "Çiftçilere 3 milyar 93 milyon lira tarımsal destek ödemesi yapılacak",
+      "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, çiftçilerin hesaplarına 3 milyar 93 milyon 135 bin lira tarımsal destekleme ödemesi aktarılacağını bildirdi.",
+      "sources": 4
+    },
+    {
+      "category": "Ekonomi",
+      "headline": "IPARD III kapsamında kırsal kalkınmaya 52 milyon liralık destek",
+      "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, IPARD III Programı'nın 13.",
+      "sources": 3
     },
     {
       "category": "Gündem",
-      "headline": "Erdoğan, İzmir Koordinasyon Toplantısı'na katıldı",
+      "headline": "Erdoğan, İstanbul'daki İzmir Koordinasyon Toplantısı'na katıldı",
       "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, İstanbul'da düzenlenen İzmir Koordinasyon Toplantısı'na katıldı.",
-      "sources": 4
-    },
-    {
-      "category": "Ekonomi",
-      "headline": "Bolat’tan market zincirlerine asgari ücret uyarısı",
-      "summary": "Ticaret Bakanı Ömer Bolat, ulusal market zincirlerinin temsilcileriyle bir araya geldi.",
-      "sources": 4
-    },
-    {
-      "category": "Gündem",
-      "headline": "Erdoğan, Burcu Köksal'ı kabul etti",
-      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Afyonkarahisar Belediye Başkanı Burcu Köksal'ı İstanbul'da kabul etti.",
       "sources": 3
     },
     {
       "category": "Ekonomi",
-      "headline": "Merkez Bankası 2027 para politikası metnini yayımladı",
-      "summary": "Türkiye Cumhuriyet Merkez Bankası, 2027 Yılı Para Politikası metnini yayımladı.",
+      "headline": "Ticaret Bakanlığı zincir marketleri asgari ücret zammı konusunda uyardı",
+      "summary": "Ticaret Bakanı Ömer Bolat, ulusal market zincirlerinin temsilcileriyle görüştü.",
       "sources": 3
-    },
-    {
-      "category": "Teknoloji",
-      "headline": "My Time at Sandrock, Epic Games Store’da ücretsiz",
-      "summary": "Epic Games Store, yıl sonu gizemli oyun kampanyasında My Time at Sandrock’u ücretsiz sunuyor.",
-      "sources": 3
-    },
-    {
-      "category": "Teknoloji",
-      "headline": "YouTube Premium'a 6 yeni özellik geldi",
-      "summary": "YouTube Premium aboneleri için 6 yeni özellik duyuruldu. Kullanıcılar uygulama simgesini değiştirebilecek, televizyonda izlenecek videolar için sıra oluşturabilecek.",
-      "sources": 3
-    },
-    {
-      "category": "Spor",
-      "headline": "Trabzonspor, yenilgiye rağmen Konferans Ligi'nde son 16'ya yükseldi",
-      "summary": "Trabzonspor, UEFA Konferans Ligi'nde doğrudan son 16 turuna yükseldi.",
-      "sources": 2
-    },
-    {
-      "category": "Dünya",
-      "headline": "BM iklim fonu 5 ülkeye ilk ödemeyi onayladı",
-      "summary": "Birleşmiş Milletler’in iklim kaynaklı kayıp ve zararlar için kurduğu fon, ilk ödeme paketini 5 ülke için onayladı.",
-      "sources": 2
-    },
-    {
-      "category": "Teknoloji",
-      "headline": "Netflix, 2030 ve 2034 Dünya Kupası yayın haklarını aldı",
-      "summary": "Netflix, 2030 ve 2034 FIFA Dünya Kupası için yayın haklarını aldı.",
-      "sources": 2
     },
     {
       "category": "Kültür",
@@ -69,27 +33,63 @@
       "sources": 2
     },
     {
-      "category": "Sağlık",
-      "headline": "Sağlık Bakanlığı 38 bin personel alacak",
-      "summary": "Sağlık Bakanlığı, 38 bin personel istihdam edeceğini duyurdu.",
+      "category": "Kültür",
+      "headline": "Hat sanatının 555 yıllık mirası dijital erişime açıldı",
+      "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, en eskisi 1471 yılına tarihlenen 253 murakkanın dijital erişime açıldığını duyurdu.",
+      "sources": 2
+    },
+    {
+      "category": "Teknoloji",
+      "headline": "ChatGPT’nin Skydive özelliği Windows’a geldi",
+      "summary": "OpenAI’ın bilgisayarları sesle kontrol etmeye yarayan Skydive özelliği, Mac’in ardından Windows için de kullanıma açıldı.",
       "sources": 2
     },
     {
       "category": "Kültür",
-      "headline": "Dünya Türk Dili Ailesi Günü için iki program düzenlendi",
-      "summary": "15 Aralık Dünya Türk Dili Ailesi Günü dolayısıyla Türkiye’de ve Paris’te programlar düzenlendi.",
+      "headline": "Kolossai Antik Kenti'nde yaklaşık 2 bin yıllık koku şişesi bulundu",
+      "summary": "Denizli'nin Honaz ilçesindeki Kolossai Antik Kenti'nde yürütülen kazılarda, yaklaşık 2 bin yıllık bir koku şişesi gün yüzüne çıkarıldı.",
+      "sources": 2
+    },
+    {
+      "category": "Magazin",
+      "headline": "Pelin Akil’in Baran Bölükbaşı’yla ilişkisi olduğu öne sürüldü",
+      "summary": "8 yıllık evliliği Anıl Altan’la sona eren oyuncu Pelin Akil’in adı, oyuncu Baran Bölükbaşı’yla anıldı.",
+      "sources": 2
+    },
+    {
+      "category": "Teknoloji",
+      "headline": "Microsoft, klasik Outlook’a otomatik geçiş planından vazgeçti",
+      "summary": "Microsoft, kurumları Mart 2027’de yeni Outlook’a otomatik geçirme planını iptal etti.",
+      "sources": 2
+    },
+    {
+      "category": "Magazin",
+      "headline": "Naomi Campbell İstanbul’da görüntülendi",
+      "summary": "Dünyaca ünlü İngiliz model Naomi Campbell, İstanbul’da görüntülendi.",
+      "sources": 2
+    },
+    {
+      "category": "Magazin",
+      "headline": "Serenay Sarıkaya ve Kıvanç Tatlıtuğ halay çekti",
+      "summary": "Aile dizisinde başrolleri paylaşan Kıvanç Tatlıtuğ ile Serenay Sarıkaya, yeniden bir araya geldi.",
+      "sources": 2
+    },
+    {
+      "category": "Teknoloji",
+      "headline": "Hyundai, Project N GT yarış otomobilini duyurdu",
+      "summary": "Hyundai, Project N GT adını verdiği yeni yarış otomobilini duyurdu.",
       "sources": 2
     },
     {
       "category": "Gündem",
-      "headline": "Erdoğan'dan Mevlana'nın 753. Vuslat Yıl Dönümü mesajı",
-      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Hazreti Mevlana'nın 753.",
+      "headline": "Yurt genelinde sıcaklıklar 2-4 derece artacak",
+      "summary": "MGM'nin son hava durumu tahminine göre yurt genelinde sıcaklıklar 2-4 derece artacak.",
       "sources": 2
     },
     {
-      "category": "Kültür",
-      "headline": "Kolossai’de yaklaşık 2 bin yıllık koku şişesi bulundu",
-      "summary": "Denizli’nin Honaz ilçesindeki Kolossai Antik Kenti’nde yürütülen kazılarda yaklaşık 2 bin yıllık bir koku şişesi bulundu.",
+      "category": "Gündem",
+      "headline": "Bayraktar TB2 1,5 milyon uçuş saatini aştı",
+      "summary": "Türkiye’nin ilk milli silahlı insansız hava aracı Bayraktar TB2, toplam 1,5 milyon uçuş saatini geride bıraktı.",
       "sources": 2
     }
   ]

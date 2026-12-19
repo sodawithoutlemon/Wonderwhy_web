@@ -1,89 +1,59 @@
 {
-  "day": "2026-12-18",
+  "day": "2026-12-19",
   "edition": "es",
   "items": [
     {
       "category": "Cultura",
-      "headline": "«Vivienda» es la palabra del año 2026 para la FundéuRAE",
-      "summary": "La FundéuRAE ha elegido «vivienda» como palabra del año 2026.",
-      "sources": 4
+      "headline": "Eduardo Mendoza gana el Premio Francisco Umbral 2026",
+      "summary": "Eduardo Mendoza ha ganado el Premio Francisco Umbral al Libro del Año 2026 por su novela ‘La intriga del funeral inconveniente’, publicada por Seix Barral.",
+      "sources": 3
     },
     {
       "category": "Deportes",
-      "headline": "El Real Madrid pasa a octavos tras ganar en Ávila",
-      "summary": "El Real Madrid de Mourinho se clasificó para los octavos de final tras superar al Real Ávila.",
+      "headline": "Mourinho endurece su postura sobre una posible salida de Endrick",
+      "summary": "José Mourinho afirmó que la puerta para Endrick está ahora “más cerrada todavía”, después de que el delantero expresara su deseo de salir del Real Madrid en enero.",
       "sources": 3
+    },
+    {
+      "category": "Cultura",
+      "headline": "«Vivienda», palabra del año para la FundéuRAE",
+      "summary": "La FundéuRAE ha elegido «vivienda» como palabra del año. La voz se ha impuesto a otras 11 candidatas: «algoritmo», «aura», «cayuco», «ciberataque», «eclipse», «elecciones», «geopolítica», «guerra híbrida», «humano», «migrante» y «transparencia».",
+      "sources": 3
+    },
+    {
+      "category": "Deportes",
+      "headline": "El Bayern cierra 2026 con una victoria ante el Werder Bremen",
+      "summary": "El Bayern Múnich derrotó 2-0 al Werder Bremen y cerró 2026 con una victoria que puso fin a una racha de 2 derrotas consecutivas.",
+      "sources": 2
+    },
+    {
+      "category": "Gente",
+      "headline": "Prisión provisional para Nacho Vidal por presunta agresión sexual",
+      "summary": "Nacho Vidal ha ingresado en prisión provisional, comunicada y sin fianza, por un presunto delito de agresión sexual.",
+      "sources": 2
     },
     {
       "category": "Política",
-      "headline": "Puigdemont deja su escaño en el Parlament sin designar relevo en la oposición",
-      "summary": "Carles Puigdemont ha anunciado que renuncia a su escaño en el Parlament.",
-      "sources": 3
-    },
-    {
-      "category": "Nacional",
-      "headline": "León XIV recibirá a Juan Carlos I en audiencia privada en el Vaticano",
-      "summary": "El papa León XIV recibirá a Juan Carlos I este sábado en una audiencia privada en el Vaticano.",
-      "sources": 3
-    },
-    {
-      "category": "Gente",
-      "headline": "Ana Obregón y Alessandro Lequio coinciden en un acto por su hijo Aless",
-      "summary": "Ana Obregón y Alessandro Lequio han coincidido en un acto de la Fundación Aless Lequio, dedicada a apoyar la investigación del cáncer que padeció su hijo.",
+      "headline": "Octavi Vilà toma posesión como arzobispo de Barcelona",
+      "summary": "Octavi Vilà, hasta ahora obispo de Girona, tomó posesión este viernes como arzobispo de Barcelona, en una ceremonia religiosa celebrada en la catedral de la Santa Cruz y Santa Eulalia.",
       "sources": 2
     },
     {
-      "category": "Salud",
-      "headline": "Alerta por semillas tóxicas en patés de 4 marcas",
-      "summary": "La Agencia de Seguridad Alimentaria ha alertado de la presencia de semillas tóxicas en patés de 4 marcas.",
+      "category": "Deportes",
+      "headline": "Diego Ribas recuerda que rechazó al Real Madrid tras una tercera reunión",
+      "summary": "Diego Ribas ha contado cómo se frustró su posible fichaje por el Real Madrid cuando jugaba en el Werder Bremen.",
       "sources": 2
     },
     {
-      "category": "Nacional",
-      "headline": "Juanfran Serrano deja la política y renuncia a su acta de diputado",
-      "summary": "Juanfran Serrano, diputado del PSOE por Jaén y antiguo colaborador cercano de Santos Cerdán, deja la política.",
-      "sources": 2
-    },
-    {
-      "category": "Gente",
-      "headline": "Paula Vázquez habla de Belén Esteban y María José Campanario como «las dos Españas»",
-      "summary": "Paula Vázquez ha hablado de Belén Esteban y María José Campanario, con quienes ha coincidido en televisión.",
+      "category": "Cultura",
+      "headline": "Muere Geneviève Bujold, nominada al Oscar, a los 84 años",
+      "summary": "La actriz canadiense Geneviève Bujold ha muerto a los 84 años.",
       "sources": 2
     },
     {
       "category": "Economía",
-      "headline": "El Banco de España mantiene el crecimiento previsto y mejora sus previsiones de inflación",
-      "summary": "El Banco de España mantiene su previsión de crecimiento de la economía española: un 2,6% en 2026 y un 2,2% en 2027.",
-      "sources": 2
-    },
-    {
-      "category": "Deportes",
-      "headline": "Reebok por 24 euros y relojes inteligentes por menos de 50, entre las propuestas de Navidad",
-      "summary": "Dos artículos presentan regalos navideños para personas activas.",
-      "sources": 2
-    },
-    {
-      "category": "Cultura",
-      "headline": "La crítica española cuestiona el rumbo de Vengadores: Doomsday",
-      "summary": "Dos críticas españolas coinciden en señalar el multiverso como un problema para Vengadores: Doomsday.",
-      "sources": 2
-    },
-    {
-      "category": "Cultura",
-      "headline": "Anton Corbijn lleva a Tom Ripley a un juego de espejos",
-      "summary": "El thriller «Talento para matar», de Anton Corbijn, homenajea a Patricia Highsmith y vuelve sobre Tom Ripley, su célebre personaje.",
-      "sources": 2
-    },
-    {
-      "category": "Salud",
-      "headline": "María Jesús Lamas dirigirá la Agencia Europea del Medicamento desde mayo de 2027",
-      "summary": "María Jesús Lamas, actual directora de la Agencia Española del Medicamento, está previsto que asuma en mayo de 2027 la dirección de la Agencia Europea del Medicamento.",
-      "sources": 2
-    },
-    {
-      "category": "Deportes",
-      "headline": "Tardozzi respalda la llegada de Raúl Fernández al equipo oficial de Ducati",
-      "summary": "Davide Tardozzi, responsable del equipo Ducati Lenovo, se ha pronunciado sobre Raúl Fernández como sustituto de Marc Márquez en la escudería oficial de MotoGP.",
+      "headline": "El Banco de España mantiene sus previsiones de crecimiento para 2026 y 2027",
+      "summary": "El Banco de España mantiene su previsión de crecimiento de la economía española: un 2,6% para 2026 y un 2,2% para 2027.",
       "sources": 2
     },
     {
@@ -91,6 +61,36 @@
       "headline": "Ucrania y Moldavia abren todos los capítulos de negociación para entrar en la UE",
       "summary": "La Unión Europea ha abierto los 2 últimos grupos de capítulos de negociación para la adhesión de Ucrania y Moldavia.",
       "sources": 2
+    },
+    {
+      "category": "Salud",
+      "headline": "Las compras navideñas y la presión social pueden aumentar el estrés",
+      "summary": "Las compras de Navidad y la presión social pueden elevar el estrés durante estas fechas.",
+      "sources": 1
+    },
+    {
+      "category": "Salud",
+      "headline": "La alerta por productos con semillas tóxicas en pimientas se amplía a 9 referencias",
+      "summary": "La alerta alimentaria por semillas tóxicas en productos de pimienta a la venta en España se ha ampliado a 9 referencias.",
+      "sources": 1
+    },
+    {
+      "category": "Ciencia",
+      "headline": "Identifican 30 cuencas subglaciales bajo la Antártida Oriental",
+      "summary": "Un equipo internacional ha identificado bajo la Antártida Oriental una gran estructura geológica vinculada al antiguo supercontinente Gondwana.",
+      "sources": 1
+    },
+    {
+      "category": "Salud",
+      "headline": "ONG proponen regalos solidarios para esta Navidad",
+      "summary": "Varias ONG vuelven a proponer regalos solidarios para esta Navidad.",
+      "sources": 1
+    },
+    {
+      "category": "Economía",
+      "headline": "Antolin cierra la reestructuración de 1.300 millones de deuda",
+      "summary": "Antolin ha mejorado la oferta a sus bonistas y ha cerrado la reestructuración de 1.",
+      "sources": 1
     }
   ]
 }

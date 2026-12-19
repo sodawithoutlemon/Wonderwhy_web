@@ -1,96 +1,96 @@
 {
-  "day": "2026-12-18",
+  "day": "2026-12-19",
   "edition": "de",
   "items": [
     {
-      "category": "Leute",
-      "headline": "Schokoladenpaket bei Merkels Wohnung löst Polizeieinsatz aus",
-      "summary": "Bei der Wohnung der früheren Bundeskanzlerin Angela Merkel ist ein Paket mit Schokolade untersucht worden.",
-      "sources": 3
-    },
-    {
-      "category": "Wirtschaft",
-      "headline": "EZB erhöht Leitzins zum dritten Mal auf 2,75 Prozent",
-      "summary": "Die Europäische Zentralbank erhöht den Leitzins zum dritten Mal in diesem Jahr.",
-      "sources": 3
+      "category": "Technik",
+      "headline": "Bundestag beschließt Speicherpflicht für IP-Adressen",
+      "summary": "Der Bundestag hat eine neue Speicherpflicht für IP-Adressen beschlossen.",
+      "sources": 4
     },
     {
       "category": "Topthemen",
-      "headline": "Dietmar Hopp gibt seine verbliebenen Anteile an Hoffenheim zurück",
-      "summary": "Dietmar Hopp zieht sich als Anteilseigner der TSG Hoffenheim zurück.",
-      "sources": 3
-    },
-    {
-      "category": "Kultur",
-      "headline": "Neue „Harry Potter“-Serie feiert Premiere in London",
-      "summary": "In London hat die neue „Harry Potter“-Serie von HBO Weltpremiere gefeiert.",
+      "headline": "Wero hat 12,6 Millionen Nutzer in Deutschland",
+      "summary": "Der europäische Bezahldienst Wero zählt in Deutschland inzwischen 12,6 Millionen Nutzer.",
       "sources": 2
     },
     {
       "category": "Leute",
-      "headline": "Katzenelnbogen: Fahrer verletzt zwei Polizisten und flüchtet",
-      "summary": "In Katzenelnbogen wollten zwei Polizisten ein Auto kontrollieren.",
-      "sources": 2
-    },
-    {
-      "category": "Technik",
-      "headline": "SpaceX will rund 1.000 Starlink-Satelliten aus dem Orbit holen",
-      "summary": "SpaceX will rund 1. 000 Starlink-Satelliten aus dem Orbit holen.",
-      "sources": 2
-    },
-    {
-      "category": "Technik",
-      "headline": "Teslas Cybercab verirrt sich in Miami an den Strand",
-      "summary": "Kurz nach dem Debüt der fahrerlosen Cybercabs in Miami ist es zu einem Zwischenfall gekommen.",
-      "sources": 2
-    },
-    {
-      "category": "Sport",
-      "headline": "UEFA bestraft Olympique Marseille nach Vorfällen gegen Sofia",
-      "summary": "Die UEFA hat Olympique Marseille wegen Vorfällen rund um das Europa-League-Spiel gegen Levski Sofia bestraft.",
+      "headline": "Polizei Köln ermittelt wegen mutmaßlichen Spendenbetrugs für Gaby Köster",
+      "summary": "Ein Unbekannter soll im Internet Spenden für Gaby Köster gesammelt haben.",
       "sources": 2
     },
     {
       "category": "Leute",
-      "headline": "Mark Zuckerberg und Priscilla Chan bekommen ihr 4. Kind",
-      "summary": "Mark Zuckerberg und Priscilla Chan sind zum vierten Mal Eltern geworden.",
+      "headline": "Harry und Meghan sind mit ihren Kindern zurück in Kalifornien",
+      "summary": "Prinz Harry und Herzogin Meghan sind mit ihren Kindern in Kalifornien angekommen.",
       "sources": 2
     },
     {
       "category": "Sport",
-      "headline": "Die Darts-WM 2027 läuft bis Anfang Januar",
-      "summary": "Bei der Darts-WM 2027 treten 128 Spieler im Londoner Ally Pally an.",
+      "headline": "128 Spieler bei der Darts-WM 2027 in London",
+      "summary": "Die Darts-WM 2027 läuft in London. Von Mitte Dezember bis Anfang Januar treten dort 128 Spieler im Ally Pally gegeneinander an.",
+      "sources": 2
+    },
+    {
+      "category": "Sport",
+      "headline": "Frauen-Super-G in St. Moritz abgesagt",
+      "summary": "Der Super-G der Frauen in St. Moritz ist abgesagt.",
+      "sources": 2
+    },
+    {
+      "category": "Topthemen",
+      "headline": "Hausärzte kritisieren Regeln zur Teilkrankschreibung",
+      "summary": "Die Schwarz-rote Koalition hat die Regeln für eine Teilkrankschreibung festgelegt.",
       "sources": 2
     },
     {
       "category": "Wirtschaft",
       "headline": "Bund übernimmt 50 Prozent an KNDS",
-      "summary": "Der Bund steigt mit 50 Prozent beim Panzerbauer KNDS ein. Der milliardenschwere Deal ist abgeschlossen.",
+      "summary": "Der Bund steigt mit 50 Prozent beim Rüstungskonzern KNDS ein.",
+      "sources": 2
+    },
+    {
+      "category": "Leute",
+      "headline": "Vicky Leandros singt beim Adventssingen im Bundestag",
+      "summary": "Vicky Leandros ist beim Adventssingen im Bundestag aufgetreten.",
+      "sources": 2
+    },
+    {
+      "category": "Topthemen",
+      "headline": "Böhmermann verabschiedet sich mit einer Endabrechnung",
+      "summary": "Jan Böhmermann hat sich in der letzten Folge des „ZDF Magazin Royale“ von seinem Publikum verabschiedet.",
+      "sources": 2
+    },
+    {
+      "category": "Technik",
+      "headline": "SpaceX steuert rund 1.000 Starlink-Satelliten aus dem Orbit",
+      "summary": "SpaceX will rund 1. 000 Starlink-Satelliten aus dem Orbit holen und in die Erdatmosphäre führen.",
       "sources": 2
     },
     {
       "category": "Sport",
-      "headline": "Super-G der Männer in Gröden abgesagt",
-      "summary": "Der Super-G der Männer in Gröden ist abgesagt worden. Das Rennen in Südtirol konnte zunächst nicht starten: Zweimal verschob die Jury den Beginn.",
+      "headline": "Thomas Müller gewinnt mit Vancouver die MLS-Meisterschaft",
+      "summary": "Thomas Müller hat mit den Vancouver Whitecaps die Meisterschaft der nordamerikanischen Profiliga MLS gewonnen.",
       "sources": 2
     },
     {
-      "category": "Topthemen",
-      "headline": "DFB beschließt Reform der Regionalliga",
-      "summary": "Der DFB-Bundestag hat einer Reform der Regionalliga zugestimmt.",
-      "sources": 2
+      "category": "Wissen",
+      "headline": "US-Zulassung für Bluttest auf rund 100 Krebsarten",
+      "summary": "In den USA ist ein Bluttest zugelassen worden, der Hinweise auf rund 100 Krebsarten und ihre Unterformen liefern kann.",
+      "sources": 1
     },
     {
-      "category": "Politik",
-      "headline": "Linke und AfD fehlen im Bundestag am häufigsten",
-      "summary": "Abgeordnete von Die Linke und der AfD haben in diesem Jahr besonders häufig bei Sitzungen des Bundestages gefehlt.",
-      "sources": 2
+      "category": "Gesundheit",
+      "headline": "Wie Ernährung und Schlaf zusammenhängen",
+      "summary": "Späte Mahlzeiten können die Nachtruhe stören. Umgekehrt kann Schlafmangel den Appetit auf Süßes verstärken.",
+      "sources": 1
     },
     {
-      "category": "Topthemen",
-      "headline": "Bundestag beschließt Investitionspflicht für Streamingdienste",
-      "summary": "Der Bundestag hat eine Investitionspflicht für Streamingdienste beschlossen.",
-      "sources": 2
+      "category": "Wissen",
+      "headline": "Warum wenige Beispiele einen falschen Trend nahelegen",
+      "summary": "Schon wenige Beispiele können den Eindruck erwecken, dass sich ein Trend abzeichnet.",
+      "sources": 1
     }
   ]
 }

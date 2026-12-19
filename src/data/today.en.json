@@ -1,95 +1,95 @@
 {
-  "day": "2026-12-18",
+  "day": "2026-12-19",
   "edition": "en",
   "items": [
     {
-      "category": "National",
-      "headline": "Senate passes 5-year farm bill and sends it to Trump",
-      "summary": "The Senate passed a 5-year farm bill on Friday by a vote of 88 to 9.",
-      "sources": 4
-    },
-    {
-      "category": "Entertainment",
-      "headline": "Robert Pattinson and Matt Reeves to produce remake of ‘The Hidden’",
-      "summary": "Robert Pattinson and Matt Reeves are teaming up to produce a remake of the 1987 science fiction horror film “The Hidden” for New Line Cinema.",
-      "sources": 3
-    },
-    {
-      "category": "Entertainment",
-      "headline": "China cancels advance screenings of ‘Dune: Part Three’ as release date remains uncertain",
-      "summary": "Advance screenings of ‘Dune: Part Three’ planned for December 19 and 20 in mainland China have been canceled.",
-      "sources": 3
-    },
-    {
       "category": "Sports",
-      "headline": "EFL weekend focus includes Norwich’s support for Philippe Clement",
-      "summary": "A look across the English Football League highlights 5 things to watch.",
+      "headline": "Vancouver wins its first MLS Cup with a 1-0 victory",
+      "summary": "The Vancouver Whitecaps have won their first MLS Cup, beating the New England Revolution 1-0.",
       "sources": 2
     },
     {
-      "category": "Business",
-      "headline": "Congress passes bill to ban Chinese connected vehicles in the U.S.",
-      "summary": "Congress has passed the Connected Vehicle Security Act of 2026, a bill targeting Chinese vehicles, and sent it to President Donald Trump.",
+      "category": "Sports",
+      "headline": "Eagles and Seahawks set for Saturday matchup",
+      "summary": "The Philadelphia Eagles and Seattle Seahawks are set to meet in a Saturday pro football game.",
+      "sources": 2
+    },
+    {
+      "category": "Entertainment",
+      "headline": "Skydance to develop Halo movie and Warcraft series with Xbox",
+      "summary": "Skydance is developing a movie based on the video game Halo and a television series based on Warcraft as part of an expanded partnership with Xbox.",
+      "sources": 2
+    },
+    {
+      "category": "Sports",
+      "headline": "Week 15 picks spotlight the Colts and Titans",
+      "summary": "Ahead of Week 15, Yahoo Sports’ Titans Wire staff shared picks and predictions for the Tennessee Titans’ game against the Indianapolis Colts.",
+      "sources": 2
+    },
+    {
+      "category": "Entertainment",
+      "headline": "Samuel L. Jackson questions Nick Fury’s absence from Avengers films",
+      "summary": "Samuel L. Jackson is asking why Nick Fury was left out of Avengers films, including Avengers: Endgame.",
       "sources": 2
     },
     {
       "category": "Technology",
-      "headline": "Mistral releases 2 open-weight AI models aimed at Chinese rivals",
-      "summary": "French AI startup Mistral has released 2 smaller open-weight models.",
-      "sources": 2
+      "headline": "Android and iOS add features to ease motion sickness",
+      "summary": "Android and iOS now include features intended to help reduce motion sickness when people use their phones while moving.",
+      "sources": 1
     },
     {
-      "category": "Sports",
-      "headline": "England take control of first Test against South Africa",
-      "summary": "South Africa were bowled out for 150 in the first Test against England.",
-      "sources": 2
-    },
-    {
-      "category": "Entertainment",
-      "headline": "Netflix cancels ‘Leanne’ after 2 seasons as CBS move is explored",
-      "summary": "Netflix has canceled the comedy series “Leanne” after 2 seasons.",
-      "sources": 2
-    },
-    {
-      "category": "Sports",
-      "headline": "Bucky Irving will miss Buccaneers’ Week 15 game against Saints",
-      "summary": "The Tampa Bay Buccaneers have ruled running back Bucky Irving out for Week 15.",
-      "sources": 2
-    },
-    {
-      "category": "National",
-      "headline": "U.S. population growth hits a record low amid immigration crackdown",
-      "summary": "The U. S.",
-      "sources": 2
-    },
-    {
-      "category": "National",
-      "headline": "Lutnick faces bipartisan criticism over Nvidia chips in China",
-      "summary": "Commerce Secretary Howard Lutnick faced bipartisan criticism on Capitol Hill over Nvidia artificial intelligence chips that ended up in China.",
-      "sources": 2
-    },
-    {
-      "category": "Politics",
-      "headline": "Trump expected to meet Israel’s new prime minister in Florida",
-      "summary": "President Trump is expected to meet Israeli Prime Minister Gadi Eisenkot in Florida next week.",
-      "sources": 2
+      "category": "Health",
+      "headline": "Study examines why ambulance patients may need 4 or more hospital calls",
+      "summary": "A research team led by Keiko Ueno of Kanazawa University examined why ambulance crews sometimes have to contact 4 or more hospitals before one agrees to accept a patient.",
+      "sources": 1
     },
     {
       "category": "Science",
-      "headline": "Limited fertility helps keep 2 roe deer species distinct",
-      "summary": "European and Siberian roe deer can interbreed, but they remain genetically distinct species.",
+      "headline": "NASA features a pinhole panorama solargraph for December 19, 2026",
+      "summary": "NASA’s Astronomy Picture of the Day for December 19, 2026, is titled “Pinhole Panorama Solargraph.",
       "sources": 1
     },
     {
       "category": "Culture",
-      "headline": "Botticelli’s Christmas nativity hides apocalyptic details",
-      "summary": "A Christmas card sold by London’s National Gallery shows the central scene of Sandro Botticelli’s Mystic Nativity: Mary adoring the infant Jesus.",
+      "headline": "Raffi’s song “I Wonder If I’m Growing” becomes a picture book after 50 years",
+      "summary": "Raffi’s song “I Wonder If I’m Growing” is marking its 50th anniversary in a new form.",
       "sources": 1
     },
     {
-      "category": "Science",
-      "headline": "Report says Spain’s immigration system prioritizes control over migrant rights",
-      "summary": "A report from the Observatory of New Trends at Universidad Carlos III de Madrid says Spain’s immigration legal system gives greater weight to control and security than to protecting migrants’ human rights.",
+      "category": "Technology",
+      "headline": "Sonos soundbars and speakers are discounted by up to 30% in 2026",
+      "summary": "Sonos soundbars and home speakers are featured in a 2026 deals roundup, with discounts of up to 30%.",
+      "sources": 1
+    },
+    {
+      "category": "Politics",
+      "headline": "Vance prepares for major speech as he weighs 2028 run",
+      "summary": "Vance is preparing to address roughly 20,000 people from the MAGA grassroots on Saturday.",
+      "sources": 1
+    },
+    {
+      "category": "Business",
+      "headline": "Nvidia confirms board contacts with Trump officials during Huang’s 11-day exit",
+      "summary": "Nvidia says its board of directors and a board representative spoke with multiple Trump administration officials during the 11 days between CEO Jensen Huang’s resignation and his reinstatement.",
+      "sources": 1
+    },
+    {
+      "category": "Culture",
+      "headline": "Book clubs offer lively debate and human connection",
+      "summary": "Book clubs are drawing renewed interest, and one longtime participant says they offer more than a reason to drink wine.",
+      "sources": 1
+    },
+    {
+      "category": "Technology",
+      "headline": "20-year cosmology survey finds a mismatch with a leading theory",
+      "summary": "A cosmological survey spanning 20 years has produced a major finding: something appears to be missing.",
+      "sources": 1
+    },
+    {
+      "category": "Politics",
+      "headline": "Senators make a last-ditch push for chip export control bills",
+      "summary": "Senators are making a last-ditch effort to pass 3 measures on chip export controls.",
       "sources": 1
     }
   ]
