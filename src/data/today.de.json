@@ -1,95 +1,95 @@
 {
-  "day": "2026-12-19",
+  "day": "2026-12-20",
   "edition": "de",
   "items": [
     {
+      "category": "International",
+      "headline": "Trump droht Südkorea mit Abzug von US-Truppen",
+      "summary": "US-Präsident Donald Trump hat Südkorea mit einem Abzug amerikanischer Truppen gedroht.",
+      "sources": 3
+    },
+    {
+      "category": "Leute",
+      "headline": "Marius Borg Høiby darf Heiligabend mit seiner Familie verbringen",
+      "summary": "Marius Borg Høiby darf Heiligabend mit seiner Familie feiern.",
+      "sources": 3
+    },
+    {
+      "category": "Sport",
+      "headline": "Darts-WM 2027: 128 Spieler treten in London an",
+      "summary": "Die Darts-WM 2027 läuft im Londoner „Ally Pally“. Von Mitte Dezember bis Anfang Januar treten dort 128 Spieler gegeneinander an.",
+      "sources": 2
+    },
+    {
       "category": "Technik",
-      "headline": "Bundestag beschließt Speicherpflicht für IP-Adressen",
-      "summary": "Der Bundestag hat eine neue Speicherpflicht für IP-Adressen beschlossen.",
-      "sources": 4
-    },
-    {
-      "category": "Leute",
-      "headline": "Polizei Köln ermittelt wegen mutmaßlichen Spendenbetrugs für Gaby Köster",
-      "summary": "Ein Unbekannter soll im Internet Spenden für Gaby Köster gesammelt haben.",
-      "sources": 2
-    },
-    {
-      "category": "Leute",
-      "headline": "Harry und Meghan sind mit ihren Kindern zurück in Kalifornien",
-      "summary": "Prinz Harry und Herzogin Meghan sind mit ihren Kindern in Kalifornien angekommen.",
-      "sources": 2
-    },
-    {
-      "category": "Sport",
-      "headline": "128 Spieler bei der Darts-WM 2027 in London",
-      "summary": "Die Darts-WM 2027 läuft in London. Von Mitte Dezember bis Anfang Januar treten dort 128 Spieler im Ally Pally gegeneinander an.",
-      "sources": 2
-    },
-    {
-      "category": "Sport",
-      "headline": "Frauen-Super-G in St. Moritz abgesagt",
-      "summary": "Der Super-G der Frauen in St. Moritz ist abgesagt.",
-      "sources": 2
-    },
-    {
-      "category": "Topthemen",
-      "headline": "Hausärzte kritisieren Regeln zur Teilkrankschreibung",
-      "summary": "Die Schwarz-rote Koalition hat die Regeln für eine Teilkrankschreibung festgelegt.",
+      "headline": "Anthropic verschärft Sicherheitsregeln für Claude",
+      "summary": "Anthropic schränkt die Forschung an der nächsten Version seines Sprachmodells Claude ein.",
       "sources": 2
     },
     {
       "category": "Wirtschaft",
-      "headline": "Bund übernimmt 50 Prozent an KNDS",
-      "summary": "Der Bund steigt mit 50 Prozent beim Rüstungskonzern KNDS ein.",
-      "sources": 2
-    },
-    {
-      "category": "Leute",
-      "headline": "Robert Maschio nach Polizeieinsatz in Kalifornien vorübergehend festgenommen",
-      "summary": "Der Schauspieler Robert Maschio ist nach einem Polizeieinsatz in Kalifornien vorübergehend festgenommen worden.",
-      "sources": 2
-    },
-    {
-      "category": "Topthemen",
-      "headline": "Böhmermann verabschiedet sich mit einer Endabrechnung",
-      "summary": "Jan Böhmermann hat sich in der letzten Folge des „ZDF Magazin Royale“ von seinem Publikum verabschiedet.",
-      "sources": 2
-    },
-    {
-      "category": "Technik",
-      "headline": "SpaceX steuert rund 1.000 Starlink-Satelliten aus dem Orbit",
-      "summary": "SpaceX will rund 1. 000 Starlink-Satelliten aus dem Orbit holen und in die Erdatmosphäre führen.",
+      "headline": "Tesla plant Tausende neue Jobs für Werk in Grünheide",
+      "summary": "Tesla will sein Werk in Grünheide ausbauen und dafür zahlreiche neue Beschäftigte einstellen.",
       "sources": 2
     },
     {
       "category": "Sport",
       "headline": "Thomas Müller gewinnt mit Vancouver die MLS-Meisterschaft",
-      "summary": "Thomas Müller hat mit den Vancouver Whitecaps die Meisterschaft der nordamerikanischen Profiliga MLS gewonnen.",
+      "summary": "Thomas Müller ist mit den Vancouver Whitecaps Meister der Major League Soccer geworden.",
+      "sources": 2
+    },
+    {
+      "category": "Leute",
+      "headline": "Soraya Lewe-Tacke äußert sich im Streit zwischen Anna-Maria Ferchichi und Sarah Connor",
+      "summary": "Im Streit zwischen Anna-Maria Ferchichi und Sarah Connor hat sich ihre Mutter Soraya Lewe-Tacke erneut zu Wort gemeldet.",
+      "sources": 2
+    },
+    {
+      "category": "Sport",
+      "headline": "Rostock besiegt Trier deutlich mit 94:73",
+      "summary": "Vor dem Spiel flogen Tausende Kuscheltiere aufs Feld. Danach entwickelte sich zwischen den Gladiators Trier und den Rostock Seawolves eine hitzige Partie.",
       "sources": 2
     },
     {
       "category": "Topthemen",
-      "headline": "Schwesig und Heil bekennen sich zur Koalition mit der Union",
-      "summary": "Manuela Schwesig und Hubertus Heil, die designierte Führungsspitze der SPD, bekennen sich zur Regierungskoalition mit der Union.",
+      "headline": "Bilger will Ticketschranken an deutschen Bahnhöfen testen",
+      "summary": "Bundesverkehrsminister Bilger will Ticketschranken an deutschen Bahnhöfen testen.",
       "sources": 2
     },
     {
-      "category": "Wissen",
-      "headline": "US-Zulassung für Bluttest auf rund 100 Krebsarten",
-      "summary": "In den USA ist ein Bluttest zugelassen worden, der Hinweise auf rund 100 Krebsarten und ihre Unterformen liefern kann.",
+      "category": "Topthemen",
+      "headline": "Freiburg springt mit spätem Tor auf Platz zwei",
+      "summary": "Der SC Freiburg hat den VfB Stuttgart mit 2:1 besiegt und sich damit den zweiten Tabellenplatz gesichert.",
+      "sources": 2
+    },
+    {
+      "category": "Leute",
+      "headline": "Mutter Soraya verteidigt Sarah Connor im Familienstreit",
+      "summary": "Im Streit zwischen Anna-Maria Ferchichi und Sarah Connor hat sich nun ihre Mutter Soraya zu Wort gemeldet.",
+      "sources": 2
+    },
+    {
+      "category": "Wirtschaft",
+      "headline": "Hausärzte kritisieren Regeln zur Teilkrankschreibung",
+      "summary": "Die Schwarz-rote Koalition hat Regeln für eine Teilkrankschreibung festgelegt.",
+      "sources": 2
+    },
+    {
+      "category": "Topthemen",
+      "headline": "Wero wächst in Deutschland auf 12,6 Millionen Nutzer",
+      "summary": "Der europäische Bezahldienst Wero hat in Deutschland inzwischen 12,6 Millionen Nutzer.",
+      "sources": 2
+    },
+    {
+      "category": "Gesundheit",
+      "headline": "Alexander Fischer über Rückzug und verlorenes Vertrauen",
+      "summary": "Wenn Menschen sich nicht mehr gehört fühlen, suchen sie an anderer Stelle Halt.",
       "sources": 1
     },
     {
       "category": "Technik",
-      "headline": "Baugenehmigung für Gigawatt-Batteriespeicher bei Pulverdingen erteilt",
-      "summary": "Für einen Gigawatt-Batteriespeicher bei Pulverdingen in Baden-Württemberg ist die Baugenehmigung erteilt worden.",
-      "sources": 1
-    },
-    {
-      "category": "Gesundheit",
-      "headline": "Warum manche Menschen krank werden, wenn der Stress nachlässt",
-      "summary": "Viele Menschen werden krank, wenn der Stress nachlässt. Das fällt oft gerade in die Zeit der Feiertage.",
+      "headline": "Apple schließt Sicherheitslücken in iOS und macOS",
+      "summary": "Apple hat zahlreiche Sicherheitslücken in iOS und macOS geschlossen.",
       "sources": 1
     }
   ]

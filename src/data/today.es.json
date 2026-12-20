@@ -1,95 +1,95 @@
 {
-  "day": "2026-12-19",
+  "day": "2026-12-20",
   "edition": "es",
   "items": [
     {
+      "category": "Gente",
+      "headline": "Alejandro Sanz celebra sus 58 años con una fiesta inspirada en «Las mil y una noches»",
+      "summary": "Alejandro Sanz celebró su 58 cumpleaños en Madrid con una fiesta inspirada en «Las mil y una noches».",
+      "sources": 3
+    },
+    {
       "category": "Cultura",
       "headline": "Eduardo Mendoza gana el Premio Francisco Umbral 2026",
-      "summary": "Eduardo Mendoza ha ganado el Premio Francisco Umbral al Libro del Año 2026 por su novela ‘La intriga del funeral inconveniente’, publicada por Seix Barral.",
+      "summary": "Eduardo Mendoza ha ganado el Premio Francisco Umbral al Libro del Año 2026 por su novela La intriga del funeral inconveniente, publicada por Seix Barral.",
       "sources": 3
     },
     {
       "category": "Deportes",
-      "headline": "Mourinho endurece su postura sobre una posible salida de Endrick",
-      "summary": "José Mourinho afirmó que la puerta para Endrick está ahora “más cerrada todavía”, después de que el delantero expresara su deseo de salir del Real Madrid en enero.",
+      "headline": "Coudet, nuevo entrenador del Elche",
+      "summary": "Eduardo «Chacho» Coudet es el nuevo entrenador del Elche. El técnico argentino firma hasta 2028 con el equipo ilicitano.",
       "sources": 3
     },
     {
-      "category": "Cultura",
-      "headline": "«Vivienda», palabra del año para la FundéuRAE",
-      "summary": "La FundéuRAE ha elegido «vivienda» como palabra del año. La voz se ha impuesto a otras 11 candidatas: «algoritmo», «aura», «cayuco», «ciberataque», «eclipse», «elecciones», «geopolítica», «guerra híbrida», «humano», «migrante» y «transparencia».",
-      "sources": 3
+      "category": "Nacional",
+      "headline": "León XIV recibe a Juan Carlos I en una audiencia privada",
+      "summary": "El papa León XIV ha recibido a Juan Carlos I en una audiencia privada en el Vaticano.",
+      "sources": 2
     },
     {
       "category": "Deportes",
-      "headline": "El Bayern cierra 2026 con una victoria ante el Werder Bremen",
-      "summary": "El Bayern Múnich derrotó 2-0 al Werder Bremen y cerró 2026 con una victoria que puso fin a una racha de 2 derrotas consecutivas.",
-      "sources": 2
-    },
-    {
-      "category": "Gente",
-      "headline": "Prisión provisional para Nacho Vidal por presunta agresión sexual",
-      "summary": "Nacho Vidal ha ingresado en prisión provisional, comunicada y sin fianza, por un presunto delito de agresión sexual.",
-      "sources": 2
-    },
-    {
-      "category": "Política",
-      "headline": "Octavi Vilà toma posesión como arzobispo de Barcelona",
-      "summary": "Octavi Vilà, hasta ahora obispo de Girona, tomó posesión este viernes como arzobispo de Barcelona, en una ceremonia religiosa celebrada en la catedral de la Santa Cruz y Santa Eulalia.",
+      "headline": "La NBA sanciona a los Bucks por el contrato de Gary Trent Jr.",
+      "summary": "La NBA ha sancionado a los Milwaukee Bucks por el contrato de Gary Trent Jr.",
       "sources": 2
     },
     {
       "category": "Cultura",
-      "headline": "Muere Geneviève Bujold, nominada al Oscar, a los 84 años",
+      "headline": "Muere Geneviève Bujold, nominada al Oscar por Ana de los mil días, a los 84 años",
       "summary": "La actriz canadiense Geneviève Bujold ha muerto a los 84 años.",
       "sources": 2
     },
     {
-      "category": "Economía",
-      "headline": "El Banco de España mantiene sus previsiones de crecimiento para 2026 y 2027",
-      "summary": "El Banco de España mantiene su previsión de crecimiento de la economía española: un 2,6% para 2026 y un 2,2% para 2027.",
-      "sources": 2
-    },
-    {
       "category": "Deportes",
-      "headline": "Diego Ribas recuerda que rechazó al Real Madrid tras una tercera reunión",
-      "summary": "Diego Ribas ha contado cómo se frustró su posible fichaje por el Real Madrid cuando jugaba en el Werder Bremen.",
+      "headline": "El Rayo marca 2 goles en 2 minutos ante el Málaga",
+      "summary": "El Rayo Vallecano marcó 2 goles en 2 minutos frente al Málaga, en un partido de LaLiga EA Sports.",
+      "sources": 2
+    },
+    {
+      "category": "Nacional",
+      "headline": "Los presidentes autonómicos reclaman a Feijóo financiación, presupuestos e infraestructuras",
+      "summary": "Los presidentes autonómicos han empezado a trasladar sus peticiones al próximo Gobierno central, que previsiblemente encabezará Alberto Núñez Feijóo.",
       "sources": 2
     },
     {
       "category": "Internacional",
-      "headline": "Un desahucio obliga a 18 ancianos a dejar una residencia de Oporto",
-      "summary": "18 ancianos tuvieron que abandonar una residencia de Oporto tras un desahucio.",
-      "sources": 2
-    },
-    {
-      "category": "Internacional",
-      "headline": "Ucrania y Moldavia abren todos los capítulos de negociación para entrar en la UE",
-      "summary": "La Unión Europea ha abierto los 2 últimos grupos de capítulos de negociación para la adhesión de Ucrania y Moldavia.",
+      "headline": "Decenas de miles de simpatizantes de Hezbolá piden expulsar al embajador de Estados Unidos",
+      "summary": "Decenas de miles de simpatizantes de Hezbolá se manifestaron este domingo en el centro de Beirut.",
       "sources": 2
     },
     {
       "category": "Salud",
-      "headline": "Las compras navideñas y la presión social pueden aumentar el estrés",
-      "summary": "Las compras de Navidad y la presión social pueden elevar el estrés durante estas fechas.",
-      "sources": 1
-    },
-    {
-      "category": "Salud",
-      "headline": "La alerta por productos con semillas tóxicas en pimientas se amplía a 9 referencias",
-      "summary": "La alerta alimentaria por semillas tóxicas en productos de pimienta a la venta en España se ha ampliado a 9 referencias.",
-      "sources": 1
-    },
-    {
-      "category": "Política",
-      "headline": "Una guía sobre quemaduras de Ciudad Real recibe acreditación nacional",
-      "summary": "Quince profesionales de la Gerencia de Atención Integrada de Ciudad Real han elaborado una guía para el cuidado de las quemaduras.",
+      "headline": "UNAF lanza una campaña para ayudar a las familias a combatir los bulos",
+      "summary": "La Unión de Asociaciones Familiares, UNAF, ha lanzado la campaña «A dudar también se aprende».",
       "sources": 1
     },
     {
       "category": "Ciencia",
-      "headline": "Identifican 30 cuencas subglaciales bajo la Antártida Oriental",
-      "summary": "Un equipo internacional ha identificado bajo la Antártida Oriental una gran estructura geológica vinculada al antiguo supercontinente Gondwana.",
+      "headline": "Un escarabajo de 53 millones de años hallado en ámbar es una nueva especie",
+      "summary": "Un diminuto escarabajo quedó atrapado en resina hace unos 53 millones de años, en un bosque cálido y húmedo del norte de Francia.",
+      "sources": 1
+    },
+    {
+      "category": "Salud",
+      "headline": "El alcohol en exceso puede alterar el ritmo del corazón en Navidad",
+      "summary": "Las comidas y cenas de Navidad pueden venir acompañadas de un consumo elevado de alcohol.",
+      "sources": 1
+    },
+    {
+      "category": "Ciencia",
+      "headline": "Noor Ouarzazate abastece de electricidad a cerca de 1,1 millones de marroquíes",
+      "summary": "El complejo solar Noor Ouarzazate, cerca de la ciudad marroquí de Uarzazat, cumple 10 años desde la inauguración de su primera fase.",
+      "sources": 1
+    },
+    {
+      "category": "Política",
+      "headline": "Miguel Santalices deja la presidencia del Parlamento gallego y pasa al Senado",
+      "summary": "Miguel Santalices se despidió esta semana de la presidencia del Parlamento de Galicia, que ocupó durante los últimos 10 años, y abre una nueva etapa política en el Senado.",
+      "sources": 1
+    },
+    {
+      "category": "Tecnología",
+      "headline": "Joaquín Sabina explicó en 1996 por qué tener dinero no es lo mismo que ser rico",
+      "summary": "En 1996, durante una entrevista en un programa chileno, preguntaron a Joaquín Sabina qué suponía pasar de ser un joven pobre a tener dinero.",
       "sources": 1
     }
   ]

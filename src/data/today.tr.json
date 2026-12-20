@@ -1,96 +1,96 @@
 {
-  "day": "2026-12-19",
+  "day": "2026-12-20",
   "edition": "tr",
   "items": [
     {
       "category": "Ekonomi",
-      "headline": "Çiftçilere 3 milyar 93 milyon lira tarımsal destek ödemesi yapılacak",
-      "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, çiftçilerin hesaplarına 3 milyar 93 milyon 135 bin lira tarımsal destekleme ödemesi aktarılacağını bildirdi.",
-      "sources": 4
-    },
-    {
-      "category": "Ekonomi",
       "headline": "2027 enerji verimliliği desteklerinin üst limitleri açıklandı",
-      "summary": "2027’de enerji verimliliği desteklerinde uygulanacak üst limitler açıklandı.",
-      "sources": 3
-    },
-    {
-      "category": "Gündem",
-      "headline": "Erdoğan, İstanbul'daki İzmir Koordinasyon Toplantısı'na katıldı",
-      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, İstanbul'da düzenlenen İzmir Koordinasyon Toplantısı'na katıldı.",
+      "summary": "2027’de enerji verimliliği desteklerinde uygulanacak üst limitler belli oldu.",
       "sources": 3
     },
     {
       "category": "Ekonomi",
-      "headline": "IPARD III kapsamında kırsal kalkınmaya 52 milyon liralık destek",
-      "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, IPARD III Programı'nın 13.",
+      "headline": "TÜSİAD’dan Türkiye’nin Made in EU’ya dahil edilmesi çağrısı",
+      "summary": "TÜSİAD Yönetim Kurulu Başkanı Ozan Diren, Avrupa Birliği’ne Türkiye’yi Made in EU yaklaşımına açıkça dahil etmesi çağrısı yaptı.",
       "sources": 3
     },
     {
-      "category": "Kültür",
-      "headline": "Panorama Konya Müzesi, 13. yüzyılı canlandırıyor",
-      "summary": "Konya’daki Panorama Konya Müzesi, Mevlana Celaleddin Rumi’nin yaşadığı 13.",
-      "sources": 2
+      "category": "Ekonomi",
+      "headline": "IPARD III’ün 13. başvuru çağrısı yayımlandı",
+      "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, IPARD III Programı’nın 13.",
+      "sources": 3
     },
     {
       "category": "Kültür",
       "headline": "Hat sanatının 555 yıllık mirası dijital erişime açıldı",
-      "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, en eskisi 1471 yılına tarihlenen 253 murakkanın dijital erişime açıldığını duyurdu.",
-      "sources": 2
-    },
-    {
-      "category": "Teknoloji",
-      "headline": "ChatGPT’nin Skydive özelliği Windows’a geldi",
-      "summary": "OpenAI’ın bilgisayarları sesle kontrol etmeye yarayan Skydive özelliği, Mac’in ardından Windows için de kullanıma açıldı.",
-      "sources": 2
-    },
-    {
-      "category": "Kültür",
-      "headline": "Kolossai Antik Kenti'nde yaklaşık 2 bin yıllık koku şişesi bulundu",
-      "summary": "Denizli'nin Honaz ilçesindeki Kolossai Antik Kenti'nde yürütülen kazılarda, yaklaşık 2 bin yıllık bir koku şişesi gün yüzüne çıkarıldı.",
+      "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, hat sanatına ait 253 murakkanın ilk kez toplu bir katalogla dijital erişime açıldığını bildirdi.",
       "sources": 2
     },
     {
       "category": "Magazin",
-      "headline": "Pelin Akil’in Baran Bölükbaşı’yla ilişkisi olduğu öne sürüldü",
-      "summary": "8 yıllık evliliği Anıl Altan’la sona eren oyuncu Pelin Akil’in adı, oyuncu Baran Bölükbaşı’yla anıldı.",
+      "headline": "Duygu Sarışın ve Mete Atatüre İzmir’de kız isteme töreni yaptı",
+      "summary": "Oyuncu Duygu Sarışın ile fizik profesörü Mete Atatüre, İzmir’de aile arasında düzenlenen kız isteme töreniyle evlilik yolunda ilk adımı attı.",
       "sources": 2
     },
     {
       "category": "Teknoloji",
-      "headline": "Microsoft, klasik Outlook’a otomatik geçiş planından vazgeçti",
-      "summary": "Microsoft, kurumları Mart 2027’de yeni Outlook’a otomatik geçirme planını iptal etti.",
+      "headline": "Anthropic, yapay zekâ kodunu doğrulamayı hedefleyen Rattle’ı tanıttı",
+      "summary": "Anthropic, Rattle adlı yeni bir programlama dilini tanıttı. Dil, yapay zekânın yazdığı programların doğruluğunu matematiksel olarak kanıtlamayı hedefliyor ve Rust’a benziyor.",
       "sources": 2
     },
     {
-      "category": "Magazin",
-      "headline": "Naomi Campbell İstanbul’da görüntülendi",
-      "summary": "Dünyaca ünlü İngiliz model Naomi Campbell, İstanbul’da görüntülendi.",
-      "sources": 2
-    },
-    {
-      "category": "Magazin",
-      "headline": "Serenay Sarıkaya ve Kıvanç Tatlıtuğ halay çekti",
-      "summary": "Aile dizisinde başrolleri paylaşan Kıvanç Tatlıtuğ ile Serenay Sarıkaya, yeniden bir araya geldi.",
-      "sources": 2
-    },
-    {
-      "category": "Teknoloji",
-      "headline": "Hyundai, Project N GT yarış otomobilini duyurdu",
-      "summary": "Hyundai, Project N GT adını verdiği yeni yarış otomobilini duyurdu.",
+      "category": "Spor",
+      "headline": "Galatasaray, Alanyaspor karşısında son dakikada 2 puan kaybetti",
+      "summary": "Galatasaray, Süper Lig’in 16. haftasında sahasında Corendon Alanyaspor’u ağırladı.",
       "sources": 2
     },
     {
       "category": "Gündem",
-      "headline": "Yurt genelinde sıcaklıklar 2-4 derece artacak",
-      "summary": "MGM'nin son hava durumu tahminine göre yurt genelinde sıcaklıklar 2-4 derece artacak.",
+      "headline": "Türk Hava Kuvvetleri Akdeniz’de eğitim uçuşu yaptı",
+      "summary": "Türk Hava Kuvvetleri, Akdeniz’de Kıbrıs Adası’nın güneyinde eğitim uçuşu gerçekleştirdi.",
       "sources": 2
     },
     {
       "category": "Gündem",
-      "headline": "Bayraktar TB2 1,5 milyon uçuş saatini aştı",
-      "summary": "Türkiye’nin ilk milli silahlı insansız hava aracı Bayraktar TB2, toplam 1,5 milyon uçuş saatini geride bıraktı.",
+      "headline": "Yılın son kabine toplantısı yarın yapılacak",
+      "summary": "Yılın son kabine toplantısı yarın yapılacak. Habertürk Gündem’in aktardığına göre toplantı Beştepe’de, Cumhurbaşkanı Erdoğan’ın başkanlığında düzenlenecek.",
       "sources": 2
+    },
+    {
+      "category": "Teknoloji",
+      "headline": "Redmi Note 18 serisinin özellikleri lansman öncesinde sızdırıldı",
+      "summary": "Redmi Note 18 serisinin teknik özellikleri, lansmana sayılı günler kala ortaya çıktı.",
+      "sources": 1
+    },
+    {
+      "category": "Siyaset",
+      "headline": "Ankara-Eskişehir YHT Hattı’nda 2. ekolojik köprü tamamlandı",
+      "summary": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Ankara-Eskişehir Yüksek Hızlı Tren Hattı’nda 2.",
+      "sources": 1
+    },
+    {
+      "category": "Bilim",
+      "headline": "Kentlerde yaşayanlar doğa hakkında kırsaldakilerden daha az bilgi sahibi",
+      "summary": "Kopenhag Üniversitesi araştırmacılarının Danimarka’da yaptığı yeni bir araştırmaya göre, kentlerde yaşayanlar doğa hakkında kırsal bölgelerde yaşayanlardan daha az bilgi sahibi.",
+      "sources": 1
+    },
+    {
+      "category": "Bilim",
+      "headline": "PFAS’ın yüksek ısıda parçalanma sürecindeki gizli adımlar incelendi",
+      "summary": "Bilim insanları, PFAS adı verilen ve doğada kalıcılığıyla bilinen sentetik kimyasalları yok etmenin yollarını uzun süredir araştırıyor.",
+      "sources": 1
+    },
+    {
+      "category": "Teknoloji",
+      "headline": "Aralık 2026 televizyon tavsiyeleri yayımlandı",
+      "summary": "Aralık 2026 için hazırlanan televizyon tavsiyeleri bölümünde, fiyatına göre güçlü seçenekler ele alındı.",
+      "sources": 1
+    },
+    {
+      "category": "Siyaset",
+      "headline": "BBC eleştirmenleri 2026'nın en iyi 26 filmini seçti",
+      "summary": "BBC Türkçe’nin aktardığı seçkide, sinema eleştirmenleri Caryn James ve Nicholas Barber 2026'nın en iyi 26 filmini belirledi.",
+      "sources": 1
     }
   ]
 }

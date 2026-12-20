@@ -1,95 +1,95 @@
 {
-  "day": "2026-12-19",
+  "day": "2026-12-20",
   "edition": "en",
   "items": [
     {
+      "category": "National",
+      "headline": "Congress approves sweeping college sports overhaul and sends it to Trump",
+      "summary": "The Senate has approved the Protect College Sports Act, a sweeping overhaul of college sports, and sent it to President Donald Trump for his signature.",
+      "sources": 3
+    },
+    {
+      "category": "Entertainment",
+      "headline": "Timothée Chalamet hosts the final ‘SNL’ of 2026 with surprise cameos",
+      "summary": "Timothée Chalamet hosted the final “Saturday Night Live” episode of 2026.",
+      "sources": 3
+    },
+    {
       "category": "Sports",
-      "headline": "2027 World Darts Championship schedule and results",
-      "summary": "The 2027 World Darts Championship is set for Alexandra Palace.",
+      "headline": "Asa Tribe’s first-Test performance may prompt an England selection decision",
+      "summary": "Asa Tribe joined England on the morning of the first Test against South Africa.",
+      "sources": 2
+    },
+    {
+      "category": "World",
+      "headline": "Hezbollah supporters hold major anti-government protest in Beirut",
+      "summary": "Hezbollah supporters held a large anti-government protest in Beirut on Sunday, as tensions between the group and Lebanon’s government intensified.",
       "sources": 2
     },
     {
       "category": "Sports",
-      "headline": "Vancouver wins its first MLS Cup with a 1-0 victory",
-      "summary": "The Vancouver Whitecaps have won their first MLS Cup, beating the New England Revolution 1-0.",
+      "headline": "Van den Berg gives Celtic a glimpse without McGregor",
+      "summary": "Celtic played Sunday without captain Callum McGregor. Teenager Joel van der Berg helped make the captain’s absence barely noticeable, giving the club a glimpse of life without one of its key players.",
       "sources": 2
     },
     {
       "category": "Sports",
-      "headline": "Chisnall defeats Ashton, leaving Greaves as last woman in the championship",
-      "summary": "Dave Chisnall defeated Lisa Ashton at the PDC World Darts Championship.",
+      "headline": "Maresca cites Arsenal after Manchester City’s narrow win over Hull",
+      "summary": "Manchester City beat Hull City 2-1 in the Premier League at the Etihad Stadium.",
+      "sources": 2
+    },
+    {
+      "category": "National",
+      "headline": "Senate fails to advance annual defense bill",
+      "summary": "The Senate failed to advance an estimated $1 trillion defense policy bill in early morning voting.",
+      "sources": 2
+    },
+    {
+      "category": "National",
+      "headline": "Senate bans sexual relations between senators and staff",
+      "summary": "The Senate unanimously approved a rule banning sexual relations between senators and staff.",
       "sources": 2
     },
     {
       "category": "Entertainment",
-      "headline": "Skydance to develop Halo movie and Warcraft series with Xbox",
-      "summary": "Skydance is developing a movie based on the video game Halo and a television series based on Warcraft as part of an expanded partnership with Xbox.",
+      "headline": "Timothée Chalamet calls for AI guardrails during ‘SNL’ goodnights",
+      "summary": "Timothée Chalamet used the closing moments of his latest “Saturday Night Live” hosting gig to call for guardrails on artificial intelligence.",
       "sources": 2
     },
     {
       "category": "Entertainment",
-      "headline": "Samuel L. Jackson questions Nick Fury’s absence from Avengers films",
-      "summary": "Samuel L. Jackson is asking why Nick Fury was left out of Avengers films, including Avengers: Endgame.",
+      "headline": "Scarlett Johansson says she wanted to work with Robert Pattinson for years",
+      "summary": "Scarlett Johansson says she had been hoping to work with Robert Pattinson for a long time.",
       "sources": 2
     },
     {
-      "category": "Politics",
-      "headline": "Senate stays in Washington with key bills still pending",
-      "summary": "The Senate remained in Washington over the weekend, past its planned December 18 adjournment.",
+      "category": "Technology",
+      "headline": "11 email services offer alternatives to Gmail for privacy-minded users",
+      "summary": "A new guide highlights 11 alternatives to Gmail for people concerned about email privacy.",
       "sources": 1
     },
     {
       "category": "Technology",
-      "headline": "Android and iOS add features to ease motion sickness",
-      "summary": "Android and iOS now include features intended to help reduce motion sickness when people use their phones while moving.",
-      "sources": 1
-    },
-    {
-      "category": "Health",
-      "headline": "Study examines why ambulance patients may need 4 or more hospital calls",
-      "summary": "A research team led by Keiko Ueno of Kanazawa University examined why ambulance crews sometimes have to contact 4 or more hospitals before one agrees to accept a patient.",
+      "headline": "Samsung fixes One UI 9 issue affecting Android Auto",
+      "summary": "A problem in Samsung’s One UI 9 software disrupted Android Auto for some Galaxy phone owners.",
       "sources": 1
     },
     {
       "category": "Technology",
-      "headline": "Out-of-warranty iPhone battery replacement costs vary",
-      "summary": "An iPhone battery will eventually fail, and replacing it after the warranty expires can come with a cost.",
-      "sources": 1
-    },
-    {
-      "category": "Culture",
-      "headline": "Wait Wait brings Freida Pinto to its December 19, 2026, Chicago show",
-      "summary": "Wait Wait is set to broadcast live from Chicago for its December 19, 2026, edition.",
-      "sources": 1
-    },
-    {
-      "category": "Politics",
-      "headline": "Only 18% of Americans are satisfied with the country’s direction",
-      "summary": "Recent polling suggests that just 18% of Americans are satisfied with the direction of the country.",
+      "headline": "What the blue dot in Google Messages means",
+      "summary": "A blue dot next to a contact in Google Messages indicates that the person can use RCS messaging.",
       "sources": 1
     },
     {
       "category": "Business",
-      "headline": "Inflation, interest rates and AI anxiety cloud the growth outlook",
-      "summary": "The economy faces several obstacles to growth: high inflation, rising interest rates and anxiety about artificial intelligence.",
+      "headline": "Micron is set to rank among the S&P 500’s top profit makers",
+      "summary": "Micron is projected to deliver the second-highest operating profit among S&P 500 companies next year, behind only Nvidia.",
       "sources": 1
     },
     {
-      "category": "Science",
-      "headline": "Cleaner ship fuels may reduce a source of cooling",
-      "summary": "In 2020, the International Maritime Organization introduced rules that sharply limited sulfur in ship fuel.",
-      "sources": 1
-    },
-    {
-      "category": "Technology",
-      "headline": "Xteink X4 Classic offers a lot for $59, but may not stay distraction-free",
-      "summary": "The Xteink X4 Classic is a mini-reader currently selling for $59.",
-      "sources": 1
-    },
-    {
-      "category": "Science",
-      "headline": "Pointed shoes may help explain higher arthritis rates among wealthy Dutch people",
-      "summary": "A study of post-medieval Dutch populations suggests that pointed, ill-fitting shoes may have contributed to bunions and arthritis.",
+      "category": "Politics",
+      "headline": "Senate wraps up session with bills and Trump nominees",
+      "summary": "The Senate worked into early Sunday morning to close out the GOP-led 119th Congress.",
       "sources": 1
     }
   ]
