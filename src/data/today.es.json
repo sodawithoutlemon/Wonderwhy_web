@@ -1,95 +1,95 @@
 {
-  "day": "2026-12-20",
+  "day": "2026-12-22",
   "edition": "es",
   "items": [
     {
+      "category": "Cultura",
+      "headline": "Carmen Maura recibirá el Goya de Honor 2027",
+      "summary": "Carmen Maura ha sido nombrada Goya de Honor 2027 por la Academia de Cine.",
+      "sources": 3
+    },
+    {
+      "category": "Salud",
+      "headline": "La OMS confirma 3 casos de MERS en China y 1 fallecido",
+      "summary": "La Organización Mundial de la Salud ha confirmado 3 casos de coronavirus MERS en China, uno de ellos mortal.",
+      "sources": 3
+    },
+    {
+      "category": "Cultura",
+      "headline": "Muere a los 86 años Lance Henriksen, el androide Bishop de «Alien»",
+      "summary": "Lance Henriksen ha muerto a los 86 años. El actor estadounidense interpretó al androide Bishop en «Aliens: El regreso», la película de 1986.",
+      "sources": 3
+    },
+    {
       "category": "Gente",
-      "headline": "Alejandro Sanz celebra sus 58 años con una fiesta inspirada en «Las mil y una noches»",
-      "summary": "Alejandro Sanz celebró su 58 cumpleaños en Madrid con una fiesta inspirada en «Las mil y una noches».",
-      "sources": 3
-    },
-    {
-      "category": "Cultura",
-      "headline": "Eduardo Mendoza gana el Premio Francisco Umbral 2026",
-      "summary": "Eduardo Mendoza ha ganado el Premio Francisco Umbral al Libro del Año 2026 por su novela La intriga del funeral inconveniente, publicada por Seix Barral.",
-      "sources": 3
-    },
-    {
-      "category": "Deportes",
-      "headline": "Coudet, nuevo entrenador del Elche",
-      "summary": "Eduardo «Chacho» Coudet es el nuevo entrenador del Elche. El técnico argentino firma hasta 2028 con el equipo ilicitano.",
-      "sources": 3
-    },
-    {
-      "category": "Nacional",
-      "headline": "León XIV recibe a Juan Carlos I en una audiencia privada",
-      "summary": "El papa León XIV ha recibido a Juan Carlos I en una audiencia privada en el Vaticano.",
+      "headline": "Marta Peñate y Tony Spina dejarán el alquiler para ser propietarios",
+      "summary": "Marta Peñate ha compartido una noticia sobre su futuro con Tony Spina: dejarán de vivir de alquiler y pasarán a ser propietarios.",
       "sources": 2
     },
     {
       "category": "Deportes",
-      "headline": "La NBA sanciona a los Bucks por el contrato de Gary Trent Jr.",
-      "summary": "La NBA ha sancionado a los Milwaukee Bucks por el contrato de Gary Trent Jr.",
-      "sources": 2
-    },
-    {
-      "category": "Cultura",
-      "headline": "Muere Geneviève Bujold, nominada al Oscar por Ana de los mil días, a los 84 años",
-      "summary": "La actriz canadiense Geneviève Bujold ha muerto a los 84 años.",
+      "headline": "La Lotería de Navidad 2026 se celebra en el Teatro Real",
+      "summary": "El Sorteo Extraordinario de la Lotería de Navidad se celebró este martes, 22 de diciembre, en el Teatro Real de Madrid.",
       "sources": 2
     },
     {
       "category": "Deportes",
-      "headline": "El Rayo marca 2 goles en 2 minutos ante el Málaga",
-      "summary": "El Rayo Vallecano marcó 2 goles en 2 minutos frente al Málaga, en un partido de LaLiga EA Sports.",
+      "headline": "El mercado de fichajes centra la atención en rumores, altas y bajas",
+      "summary": "El mercado de fichajes de fútbol reúne novedades sobre rumores, posibles incorporaciones y salidas.",
       "sources": 2
     },
     {
-      "category": "Nacional",
-      "headline": "Los presidentes autonómicos reclaman a Feijóo financiación, presupuestos e infraestructuras",
-      "summary": "Los presidentes autonómicos han empezado a trasladar sus peticiones al próximo Gobierno central, que previsiblemente encabezará Alberto Núñez Feijóo.",
+      "category": "Economía",
+      "headline": "Ana Botín compra 200.000 acciones más de Santander",
+      "summary": "Ana Botín ha comprado 200. 000 acciones más de Banco Santander.",
       "sources": 2
     },
     {
-      "category": "Internacional",
-      "headline": "Decenas de miles de simpatizantes de Hezbolá piden expulsar al embajador de Estados Unidos",
-      "summary": "Decenas de miles de simpatizantes de Hezbolá se manifestaron este domingo en el centro de Beirut.",
+      "category": "Economía",
+      "headline": "Enagás cae un 7% tras la propuesta de recorte de la CNMC",
+      "summary": "Enagás cerró este lunes con una caída del 7% en Bolsa y se situó entre los valores más bajistas del Ibex 35.",
       "sources": 2
     },
     {
-      "category": "Salud",
-      "headline": "UNAF lanza una campaña para ayudar a las familias a combatir los bulos",
-      "summary": "La Unión de Asociaciones Familiares, UNAF, ha lanzado la campaña «A dudar también se aprende».",
-      "sources": 1
+      "category": "Deportes",
+      "headline": "LaRavia da a los Lakers una victoria por 109-108 ante los Pacers",
+      "summary": "Los Lakers vencieron por 109-108 a los Indiana Pacers en Los Ángeles.",
+      "sources": 2
     },
     {
-      "category": "Ciencia",
-      "headline": "Un escarabajo de 53 millones de años hallado en ámbar es una nueva especie",
-      "summary": "Un diminuto escarabajo quedó atrapado en resina hace unos 53 millones de años, en un bosque cálido y húmedo del norte de Francia.",
-      "sources": 1
-    },
-    {
-      "category": "Salud",
-      "headline": "El alcohol en exceso puede alterar el ritmo del corazón en Navidad",
-      "summary": "Las comidas y cenas de Navidad pueden venir acompañadas de un consumo elevado de alcohol.",
-      "sources": 1
-    },
-    {
-      "category": "Ciencia",
-      "headline": "Noor Ouarzazate abastece de electricidad a cerca de 1,1 millones de marroquíes",
-      "summary": "El complejo solar Noor Ouarzazate, cerca de la ciudad marroquí de Uarzazat, cumple 10 años desde la inauguración de su primera fase.",
-      "sources": 1
+      "category": "Economía",
+      "headline": "CaixaBank acuerda comprar Cetelem Portugal por 620 millones",
+      "summary": "CaixaBank ha alcanzado un acuerdo en exclusiva para comprar Cetelem Portugal, el negocio de financiación al consumo de BNP Paribas Personal Finance en el país.",
+      "sources": 2
     },
     {
       "category": "Política",
-      "headline": "Miguel Santalices deja la presidencia del Parlamento gallego y pasa al Senado",
-      "summary": "Miguel Santalices se despidió esta semana de la presidencia del Parlamento de Galicia, que ocupó durante los últimos 10 años, y abre una nueva etapa política en el Senado.",
-      "sources": 1
+      "headline": "El Gobierno considera reconducida la crisis migratoria de Ceuta",
+      "summary": "El Gobierno considera superada o reconducida la crisis migratoria de Ceuta, después del retorno a Marruecos de 20.",
+      "sources": 2
+    },
+    {
+      "category": "Cultura",
+      "headline": "Patrimonio Nacional reúne 338 rarezas de las Colecciones Reales",
+      "summary": "Patrimonio Nacional inaugura este martes en la Galería de las Colecciones Reales una exposición con 338 piezas.",
+      "sources": 2
     },
     {
       "category": "Tecnología",
-      "headline": "Joaquín Sabina explicó en 1996 por qué tener dinero no es lo mismo que ser rico",
-      "summary": "En 1996, durante una entrevista en un programa chileno, preguntaron a Joaquín Sabina qué suponía pasar de ser un joven pobre a tener dinero.",
+      "headline": "Una responsable del BCE recomienda tener efectivo en casa para emergencias",
+      "summary": "Anneli Tuominen, miembro del consejo de supervisión del Banco Central Europeo, recomienda guardar en casa suficiente efectivo para afrontar una emergencia.",
+      "sources": 1
+    },
+    {
+      "category": "Ciencia",
+      "headline": "El CNIO estudia por qué las defensas pierden eficacia frente al cáncer de mama",
+      "summary": "El Centro Nacional de Investigaciones Oncológicas, el CNIO, investiga por qué las defensas del organismo pierden eficacia frente al cáncer de mama.",
+      "sources": 1
+    },
+    {
+      "category": "Gente",
+      "headline": "El horóscopo del martes 22 de diciembre aborda amor, trabajo y salud",
+      "summary": "El horóscopo de este martes 22 de diciembre reúne predicciones para cada signo del zodiaco.",
       "sources": 1
     }
   ]

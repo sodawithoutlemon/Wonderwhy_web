@@ -1,95 +1,95 @@
 {
-  "day": "2026-12-20",
+  "day": "2026-12-22",
   "edition": "en",
   "items": [
     {
-      "category": "National",
-      "headline": "Congress approves sweeping college sports overhaul and sends it to Trump",
-      "summary": "The Senate has approved the Protect College Sports Act, a sweeping overhaul of college sports, and sent it to President Donald Trump for his signature.",
+      "category": "Entertainment",
+      "headline": "Gene Jankowski, former CBS president, dies at 92",
+      "summary": "Gene Jankowski, the former president of the CBS Broadcast Group, has died at 92.",
       "sources": 3
     },
     {
       "category": "Entertainment",
-      "headline": "Timothée Chalamet hosts the final ‘SNL’ of 2026 with surprise cameos",
-      "summary": "Timothée Chalamet hosted the final “Saturday Night Live” episode of 2026.",
+      "headline": "Brian Roberts to sell his Versant stake to Len Blavatnik",
+      "summary": "Comcast chairman and CEO Brian Roberts is selling his stake in Versant Media to Len Blavatnik.",
+      "sources": 3
+    },
+    {
+      "category": "Entertainment",
+      "headline": "Richard Portnow, ‘The Sopranos’ actor, dies at 79",
+      "summary": "Richard Portnow, known for playing attorney Harold Melvoin on “The Sopranos,” has died at 79.",
       "sources": 3
     },
     {
       "category": "Sports",
-      "headline": "Asa Tribe’s first-Test performance may prompt an England selection decision",
-      "summary": "Asa Tribe joined England on the morning of the first Test against South Africa.",
+      "headline": "3 college football bowl games scheduled for December 22",
+      "summary": "The 2026 college football bowl season continues Tuesday, December 22, with 3 games scheduled.",
       "sources": 2
     },
     {
       "category": "World",
-      "headline": "Hezbollah supporters hold major anti-government protest in Beirut",
-      "summary": "Hezbollah supporters held a large anti-government protest in Beirut on Sunday, as tensions between the group and Lebanon’s government intensified.",
+      "headline": "SpaceX catches Starship booster during 16th test flight",
+      "summary": "SpaceX caught the Super Heavy booster during Starship’s 16th test flight.",
+      "sources": 2
+    },
+    {
+      "category": "Technology",
+      "headline": "Xbox outage blocks sign-ins and access to games",
+      "summary": "Xbox is experiencing a major outage that is preventing some players from signing in and playing games.",
       "sources": 2
     },
     {
       "category": "Sports",
-      "headline": "Van den Berg gives Celtic a glimpse without McGregor",
-      "summary": "Celtic played Sunday without captain Callum McGregor. Teenager Joel van der Berg helped make the captain’s absence barely noticeable, giving the club a glimpse of life without one of its key players.",
+      "headline": "Arizona State and Washington meet in Independence Bowl",
+      "summary": "Arizona State and Washington will meet Tuesday in the Independence Bowl, bringing former Pac-12 rivals together for the first time since both left the conference.",
       "sources": 2
     },
     {
       "category": "Sports",
-      "headline": "Maresca cites Arsenal after Manchester City’s narrow win over Hull",
-      "summary": "Manchester City beat Hull City 2-1 in the Premier League at the Etihad Stadium.",
+      "headline": "James Trotman succeeds Leon Smith as Great Britain’s Davis Cup captain",
+      "summary": "James Trotman has succeeded Leon Smith as captain of Great Britain’s Davis Cup team.",
       "sources": 2
-    },
-    {
-      "category": "National",
-      "headline": "Senate fails to advance annual defense bill",
-      "summary": "The Senate failed to advance an estimated $1 trillion defense policy bill in early morning voting.",
-      "sources": 2
-    },
-    {
-      "category": "National",
-      "headline": "Senate bans sexual relations between senators and staff",
-      "summary": "The Senate unanimously approved a rule banning sexual relations between senators and staff.",
-      "sources": 2
-    },
-    {
-      "category": "Entertainment",
-      "headline": "Timothée Chalamet calls for AI guardrails during ‘SNL’ goodnights",
-      "summary": "Timothée Chalamet used the closing moments of his latest “Saturday Night Live” hosting gig to call for guardrails on artificial intelligence.",
-      "sources": 2
-    },
-    {
-      "category": "Entertainment",
-      "headline": "Scarlett Johansson says she wanted to work with Robert Pattinson for years",
-      "summary": "Scarlett Johansson says she had been hoping to work with Robert Pattinson for a long time.",
-      "sources": 2
-    },
-    {
-      "category": "Technology",
-      "headline": "11 email services offer alternatives to Gmail for privacy-minded users",
-      "summary": "A new guide highlights 11 alternatives to Gmail for people concerned about email privacy.",
-      "sources": 1
-    },
-    {
-      "category": "Technology",
-      "headline": "Samsung fixes One UI 9 issue affecting Android Auto",
-      "summary": "A problem in Samsung’s One UI 9 software disrupted Android Auto for some Galaxy phone owners.",
-      "sources": 1
-    },
-    {
-      "category": "Technology",
-      "headline": "What the blue dot in Google Messages means",
-      "summary": "A blue dot next to a contact in Google Messages indicates that the person can use RCS messaging.",
-      "sources": 1
-    },
-    {
-      "category": "Business",
-      "headline": "Micron is set to rank among the S&P 500’s top profit makers",
-      "summary": "Micron is projected to deliver the second-highest operating profit among S&P 500 companies next year, behind only Nvidia.",
-      "sources": 1
     },
     {
       "category": "Politics",
-      "headline": "Senate wraps up session with bills and Trump nominees",
-      "summary": "The Senate worked into early Sunday morning to close out the GOP-led 119th Congress.",
+      "headline": "SpaceX and Elon Musk donate shares to active Trump Accounts",
+      "summary": "SpaceX and CEO Elon Musk are donating shares to children’s Trump Accounts.",
+      "sources": 2
+    },
+    {
+      "category": "Science",
+      "headline": "NASA’s Mars Odyssey mission ends after 25 years",
+      "summary": "NASA’s 2001 Mars Odyssey orbiter ended its mission at Mars on Dec.",
+      "sources": 2
+    },
+    {
+      "category": "National",
+      "headline": "U.S. revokes visas of 9 Latin Americans accused of aiding China",
+      "summary": "The Trump administration has revoked the visas of 9 former Latin American officials and current business executives from 4 countries.",
+      "sources": 2
+    },
+    {
+      "category": "Politics",
+      "headline": "Trump administration proposes subsidies for some stay-at-home parents",
+      "summary": "The Trump administration has proposed using federal childcare funds to support some parents who stay home with their children.",
+      "sources": 2
+    },
+    {
+      "category": "World",
+      "headline": "Large mosaic uncovered at ancient school in Greece",
+      "summary": "Archaeologists have uncovered a large mosaic at the royal gymnasium in Mieza, northern Greece, where Aristotle taught Alexander the Great.",
+      "sources": 2
+    },
+    {
+      "category": "Health",
+      "headline": "Tobacco delivery can violate campus rules at California colleges",
+      "summary": "Many California colleges ban tobacco products across their campuses.",
+      "sources": 1
+    },
+    {
+      "category": "Technology",
+      "headline": "Slate begins production of its $24,950 electric pickup",
+      "summary": "Slate has begun production of its no-frills electric pickup truck.",
       "sources": 1
     }
   ]

@@ -1,96 +1,96 @@
 {
-  "day": "2026-12-20",
+  "day": "2026-12-22",
   "edition": "de",
   "items": [
     {
-      "category": "International",
-      "headline": "Trump droht Südkorea mit Abzug von US-Truppen",
-      "summary": "US-Präsident Donald Trump hat Südkorea mit einem Abzug amerikanischer Truppen gedroht.",
+      "category": "Topthemen",
+      "headline": "UN-Sicherheitsrat nominiert Catherine Pollard als vorläufige Generalsekretärin",
+      "summary": "Nach monatelangen erfolglosen Verhandlungen über die Nachfolge von António Guterres hat der UN-Sicherheitsrat eine Übergangslösung gefunden.",
       "sources": 3
     },
     {
       "category": "Leute",
-      "headline": "Marius Borg Høiby darf Heiligabend mit seiner Familie verbringen",
-      "summary": "Marius Borg Høiby darf Heiligabend mit seiner Familie feiern.",
+      "headline": "Sarah Kuttner zeigt sich während der Chemotherapie mit Perücke",
+      "summary": "Sarah Kuttner hat sich während ihrer Chemotherapie erstmals öffentlich mit Perücke gezeigt.",
       "sources": 3
     },
     {
-      "category": "Sport",
-      "headline": "Darts-WM 2027: 128 Spieler treten in London an",
-      "summary": "Die Darts-WM 2027 läuft im Londoner „Ally Pally“. Von Mitte Dezember bis Anfang Januar treten dort 128 Spieler gegeneinander an.",
+      "category": "Wirtschaft",
+      "headline": "Telekom plant KI-Rechenzentrum in Bayern",
+      "summary": "Die Deutsche Telekom will in Bayern ihre erste KI-Gigafactory bauen.",
       "sources": 2
     },
     {
-      "category": "Technik",
-      "headline": "Anthropic verschärft Sicherheitsregeln für Claude",
-      "summary": "Anthropic schränkt die Forschung an der nächsten Version seines Sprachmodells Claude ein.",
+      "category": "Leute",
+      "headline": "Britney Spears nimmt Justin Timberlake in Schutz",
+      "summary": "Britney Spears hat sich öffentlich hinter ihren früheren Partner Justin Timberlake gestellt.",
       "sources": 2
     },
     {
       "category": "Wirtschaft",
-      "headline": "Tesla plant Tausende neue Jobs für Werk in Grünheide",
-      "summary": "Tesla will sein Werk in Grünheide ausbauen und dafür zahlreiche neue Beschäftigte einstellen.",
-      "sources": 2
-    },
-    {
-      "category": "Sport",
-      "headline": "Thomas Müller gewinnt mit Vancouver die MLS-Meisterschaft",
-      "summary": "Thomas Müller ist mit den Vancouver Whitecaps Meister der Major League Soccer geworden.",
-      "sources": 2
-    },
-    {
-      "category": "Leute",
-      "headline": "Soraya Lewe-Tacke äußert sich im Streit zwischen Anna-Maria Ferchichi und Sarah Connor",
-      "summary": "Im Streit zwischen Anna-Maria Ferchichi und Sarah Connor hat sich ihre Mutter Soraya Lewe-Tacke erneut zu Wort gemeldet.",
-      "sources": 2
-    },
-    {
-      "category": "Sport",
-      "headline": "Rostock besiegt Trier deutlich mit 94:73",
-      "summary": "Vor dem Spiel flogen Tausende Kuscheltiere aufs Feld. Danach entwickelte sich zwischen den Gladiators Trier und den Rostock Seawolves eine hitzige Partie.",
+      "headline": "Meyer Werft soll neue Luxusliner für MSC bauen",
+      "summary": "Nach monatelangen Verhandlungen steht ein Milliardengeschäft zwischen der Meyer Werft und MSC.",
       "sources": 2
     },
     {
       "category": "Topthemen",
+      "headline": "Klopp setzt trotz schwieriger Phase weiter auf Musiala",
+      "summary": "Jamal Musiala erlebt eine schwierige Zeit. Zunächst wurde eine neurologische Dysfunktion bei ihm bekannt, danach zog er sich erneut eine Muskelverletzung zu.",
+      "sources": 2
+    },
+    {
+      "category": "Wissen",
+      "headline": "China meldet 3 Mers-Infektionen und einen Todesfall",
+      "summary": "China hat der Weltgesundheitsorganisation 3 neue Infektionen mit dem Mers-Coronavirus gemeldet.",
+      "sources": 2
+    },
+    {
+      "category": "Technik",
+      "headline": "Telekom plant KI-Gigafactory in Schweinfurt",
+      "summary": "Die Telekom will ihre erste KI-Gigafactory im bayerischen Schweinfurt bauen.",
+      "sources": 2
+    },
+    {
+      "category": "Sport",
+      "headline": "Darts-WM 2027: 128 Spieler im Ally Pally",
+      "summary": "Die Darts-WM 2027 läuft von Mitte Dezember bis Anfang Januar in London.",
+      "sources": 2
+    },
+    {
+      "category": "Sport",
+      "headline": "Martin Schindler kritisiert Drohungen gegen Gabriel Clemens",
+      "summary": "Gabriel Clemens ist nach seiner Niederlage bei der Darts-WM im Internet bedroht worden.",
+      "sources": 2
+    },
+    {
+      "category": "Wirtschaft",
+      "headline": "Vier Commerzbank-Vorstände bieten UniCredit Rücktritt an",
+      "summary": "Im Übernahmekampf mit UniCredit haben 4 Vorstände der Commerzbank angeboten, ihre Verträge aufheben zu lassen.",
+      "sources": 2
+    },
+    {
+      "category": "Sport",
+      "headline": "Linus Straßer sucht im Winter weiter nach seiner Form",
+      "summary": "Linus Straßer kommt in diesem Winter nicht in Fahrt. Der Münchner wirkt zunehmend verzweifelt und sucht nach dem „Flow“, also dem Gefühl, im Rennen richtig in den Rhythmus zu kommen.",
+      "sources": 2
+    },
+    {
+      "category": "Politik",
+      "headline": "Eisenkot trifft Trump zu Gesprächen über Iran und Gaza",
+      "summary": "Der israelische Ministerpräsident Gadi Eisenkot reist zum ersten Mal zu US-Präsident Donald Trump.",
+      "sources": 2
+    },
+    {
+      "category": "Leute",
+      "headline": "Prinzessin Ines zieht beim Weihnachtsbaumschmücken die Blicke auf sich",
+      "summary": "Königin Silvia von Schweden hat die Weihnachtszeit mit ihren Enkelkindern verbracht.",
+      "sources": 2
+    },
+    {
+      "category": "Technik",
       "headline": "Bilger will Ticketschranken an deutschen Bahnhöfen testen",
-      "summary": "Bundesverkehrsminister Bilger will Ticketschranken an deutschen Bahnhöfen testen.",
+      "summary": "Verkehrsminister Bilger will an einzelnen deutschen Bahnhöfen Ticketschranken testen.",
       "sources": 2
-    },
-    {
-      "category": "Topthemen",
-      "headline": "Freiburg springt mit spätem Tor auf Platz zwei",
-      "summary": "Der SC Freiburg hat den VfB Stuttgart mit 2:1 besiegt und sich damit den zweiten Tabellenplatz gesichert.",
-      "sources": 2
-    },
-    {
-      "category": "Leute",
-      "headline": "Mutter Soraya verteidigt Sarah Connor im Familienstreit",
-      "summary": "Im Streit zwischen Anna-Maria Ferchichi und Sarah Connor hat sich nun ihre Mutter Soraya zu Wort gemeldet.",
-      "sources": 2
-    },
-    {
-      "category": "Wirtschaft",
-      "headline": "Hausärzte kritisieren Regeln zur Teilkrankschreibung",
-      "summary": "Die Schwarz-rote Koalition hat Regeln für eine Teilkrankschreibung festgelegt.",
-      "sources": 2
-    },
-    {
-      "category": "Topthemen",
-      "headline": "Wero wächst in Deutschland auf 12,6 Millionen Nutzer",
-      "summary": "Der europäische Bezahldienst Wero hat in Deutschland inzwischen 12,6 Millionen Nutzer.",
-      "sources": 2
-    },
-    {
-      "category": "Gesundheit",
-      "headline": "Alexander Fischer über Rückzug und verlorenes Vertrauen",
-      "summary": "Wenn Menschen sich nicht mehr gehört fühlen, suchen sie an anderer Stelle Halt.",
-      "sources": 1
-    },
-    {
-      "category": "Technik",
-      "headline": "Apple schließt Sicherheitslücken in iOS und macOS",
-      "summary": "Apple hat zahlreiche Sicherheitslücken in iOS und macOS geschlossen.",
-      "sources": 1
     }
   ]
 }

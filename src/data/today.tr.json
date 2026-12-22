@@ -1,96 +1,96 @@
 {
-  "day": "2026-12-20",
+  "day": "2026-12-22",
   "edition": "tr",
   "items": [
     {
       "category": "Ekonomi",
-      "headline": "2027 enerji verimliliği desteklerinin üst limitleri açıklandı",
-      "summary": "2027’de enerji verimliliği desteklerinde uygulanacak üst limitler belli oldu.",
-      "sources": 3
+      "headline": "TÜİK, Türkiye Gençlik Endeksi'ni ilk kez açıkladı",
+      "summary": "TÜİK, 2025 yılına ilişkin Türkiye Gençlik Endeksi sonuçlarını ilk kez açıkladı.",
+      "sources": 4
     },
     {
       "category": "Ekonomi",
-      "headline": "TÜSİAD’dan Türkiye’nin Made in EU’ya dahil edilmesi çağrısı",
-      "summary": "TÜSİAD Yönetim Kurulu Başkanı Ozan Diren, Avrupa Birliği’ne Türkiye’yi Made in EU yaklaşımına açıkça dahil etmesi çağrısı yaptı.",
-      "sources": 3
+      "headline": "BIST 100 günü yüzde 0,80 yükselişle kapattı",
+      "summary": "Borsa İstanbul'da BIST 100 endeksi günü yüzde 0,80 yükselişle tamamladı.",
+      "sources": 4
     },
     {
       "category": "Ekonomi",
-      "headline": "IPARD III’ün 13. başvuru çağrısı yayımlandı",
-      "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, IPARD III Programı’nın 13.",
+      "headline": "Kasımda kartlı ödemeler 3 trilyon lirayı aştı",
+      "summary": "Kasım ayında kredi, banka ve ön ödemeli kartlarla yapılan ödemelerin toplamı 3 trilyon 27,7 milyar liraya ulaştı.",
       "sources": 3
-    },
-    {
-      "category": "Kültür",
-      "headline": "Hat sanatının 555 yıllık mirası dijital erişime açıldı",
-      "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, hat sanatına ait 253 murakkanın ilk kez toplu bir katalogla dijital erişime açıldığını bildirdi.",
-      "sources": 2
     },
     {
       "category": "Magazin",
-      "headline": "Duygu Sarışın ve Mete Atatüre İzmir’de kız isteme töreni yaptı",
-      "summary": "Oyuncu Duygu Sarışın ile fizik profesörü Mete Atatüre, İzmir’de aile arasında düzenlenen kız isteme töreniyle evlilik yolunda ilk adımı attı.",
+      "headline": "Merve Dizdar’dan oğlunu 5 dakikada uyuttuğu paylaşım",
+      "summary": "Oyuncu Merve Dizdar, oğlu Metin’i 5 dakikada uyuttuğunu anlattığı paylaşımıyla gündeme geldi.",
+      "sources": 2
+    },
+    {
+      "category": "Dünya",
+      "headline": "SpaceX, Starship’in 16. test uçuşunda güçlendiriciyi yakaladı",
+      "summary": "SpaceX, Starship roketinin 16. test uçuşunda Super Heavy güçlendiricisini başarıyla yakaladı.",
       "sources": 2
     },
     {
       "category": "Teknoloji",
-      "headline": "Anthropic, yapay zekâ kodunu doğrulamayı hedefleyen Rattle’ı tanıttı",
-      "summary": "Anthropic, Rattle adlı yeni bir programlama dilini tanıttı. Dil, yapay zekânın yazdığı programların doğruluğunu matematiksel olarak kanıtlamayı hedefliyor ve Rust’a benziyor.",
+      "headline": "Volkswagen’de ocak ayında üretim durabilir",
+      "summary": "Volkswagen fabrikalarında ocak ayında üretim durabilir. IG Metall sendikasının oylamasının ardından, 1 Ocak’tan itibaren uyarı grevleri gündeme geldi.",
       "sources": 2
     },
     {
       "category": "Spor",
-      "headline": "Galatasaray, Alanyaspor karşısında son dakikada 2 puan kaybetti",
-      "summary": "Galatasaray, Süper Lig’in 16. haftasında sahasında Corendon Alanyaspor’u ağırladı.",
+      "headline": "Trabzonspor bu sezon ilk kez üst üste 3 maç kaybetti",
+      "summary": "Trabzonspor, Süper Lig'in 16. haftasında sahasında Kocaelispor'a 1-0 yenildi.",
       "sources": 2
     },
     {
-      "category": "Gündem",
-      "headline": "Türk Hava Kuvvetleri Akdeniz’de eğitim uçuşu yaptı",
-      "summary": "Türk Hava Kuvvetleri, Akdeniz’de Kıbrıs Adası’nın güneyinde eğitim uçuşu gerçekleştirdi.",
+      "category": "Kültür",
+      "headline": "Cumhurbaşkanlığı Millet Kütüphanesi dünya sıralamasında 3. oldu",
+      "summary": "Cumhurbaşkanlığı Millet Kütüphanesi, dünya kütüphane sıralamasında 3.",
       "sources": 2
     },
     {
-      "category": "Gündem",
-      "headline": "Yılın son kabine toplantısı yarın yapılacak",
-      "summary": "Yılın son kabine toplantısı yarın yapılacak. Habertürk Gündem’in aktardığına göre toplantı Beştepe’de, Cumhurbaşkanı Erdoğan’ın başkanlığında düzenlenecek.",
+      "category": "Bilim",
+      "headline": "Mars Odyssey’nin 25 yıllık görevi sona erdi",
+      "summary": "NASA’nın 2001 Mars Odyssey uzay aracı, Mars çevresindeki 25 yıllık görevini 7 Aralık’ta tamamladı.",
       "sources": 2
     },
     {
       "category": "Teknoloji",
-      "headline": "Redmi Note 18 serisinin özellikleri lansman öncesinde sızdırıldı",
-      "summary": "Redmi Note 18 serisinin teknik özellikleri, lansmana sayılı günler kala ortaya çıktı.",
-      "sources": 1
-    },
-    {
-      "category": "Siyaset",
-      "headline": "Ankara-Eskişehir YHT Hattı’nda 2. ekolojik köprü tamamlandı",
-      "summary": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Ankara-Eskişehir Yüksek Hızlı Tren Hattı’nda 2.",
-      "sources": 1
-    },
-    {
-      "category": "Bilim",
-      "headline": "Kentlerde yaşayanlar doğa hakkında kırsaldakilerden daha az bilgi sahibi",
-      "summary": "Kopenhag Üniversitesi araştırmacılarının Danimarka’da yaptığı yeni bir araştırmaya göre, kentlerde yaşayanlar doğa hakkında kırsal bölgelerde yaşayanlardan daha az bilgi sahibi.",
-      "sources": 1
-    },
-    {
-      "category": "Bilim",
-      "headline": "PFAS’ın yüksek ısıda parçalanma sürecindeki gizli adımlar incelendi",
-      "summary": "Bilim insanları, PFAS adı verilen ve doğada kalıcılığıyla bilinen sentetik kimyasalları yok etmenin yollarını uzun süredir araştırıyor.",
-      "sources": 1
+      "headline": "iPhone Fotoğraflar uygulamasında yeni tasarım hazırlığı",
+      "summary": "iPhone’lardaki Fotoğraflar uygulaması için yeni bir arayüz üzerinde çalışıldığı bildiriliyor.",
+      "sources": 2
     },
     {
       "category": "Teknoloji",
-      "headline": "Aralık 2026 televizyon tavsiyeleri yayımlandı",
-      "summary": "Aralık 2026 için hazırlanan televizyon tavsiyeleri bölümünde, fiyatına göre güçlü seçenekler ele alındı.",
-      "sources": 1
+      "headline": "Anthropic, Claude 5.6 modellerini tanıttı",
+      "summary": "Anthropic, Claude Opus 5. 6 ve Claude Sonnet 5.",
+      "sources": 2
     },
     {
-      "category": "Siyaset",
-      "headline": "BBC eleştirmenleri 2026'nın en iyi 26 filmini seçti",
-      "summary": "BBC Türkçe’nin aktardığı seçkide, sinema eleştirmenleri Caryn James ve Nicholas Barber 2026'nın en iyi 26 filmini belirledi.",
-      "sources": 1
+      "category": "Bilim",
+      "headline": "WStatMap anlık meteoroloji verilerini dünya haritasında sunuyor",
+      "summary": "İTÜ İklim Bilimi ve Meteoroloji Mühendisliği Bölümü araştırma görevlileri Abdurrahman Durmaz ve Sinan Şahinoğlu, WStatMap adlı bir meteoroloji platformu geliştirdi.",
+      "sources": 2
+    },
+    {
+      "category": "Gündem",
+      "headline": "THY’nin transit yolcuları Türk turizmi için hedef kitle olacak",
+      "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Antalya’daki Türk Hava Yolları Yönetim Zirvesi 2027’de turizmin yeni hedefini açıkladı.",
+      "sources": 2
+    },
+    {
+      "category": "Gündem",
+      "headline": "Sağlık Bakanlığı 8 bin 939 sürekli işçi alacak",
+      "summary": "Sağlık Bakanlığı, taşra teşkilatındaki çeşitli pozisyonlarda istihdam edilmek üzere 8 bin 939 sürekli işçi alımı yapacak.",
+      "sources": 2
+    },
+    {
+      "category": "Gündem",
+      "headline": "İstanbul’da kasım yağışları yüzde 136 arttı",
+      "summary": "İstanbul’da kasım ayındaki yağış miktarı, 2025’in aynı ayına göre 2026’da yüzde 136 arttı.",
+      "sources": 2
     }
   ]
 }
