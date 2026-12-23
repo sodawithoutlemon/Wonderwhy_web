@@ -1,95 +1,95 @@
 {
-  "day": "2026-12-22",
+  "day": "2026-12-23",
   "edition": "de",
   "items": [
     {
       "category": "Topthemen",
-      "headline": "UN-Sicherheitsrat nominiert Catherine Pollard als vorläufige Generalsekretärin",
-      "summary": "Nach monatelangen erfolglosen Verhandlungen über die Nachfolge von António Guterres hat der UN-Sicherheitsrat eine Übergangslösung gefunden.",
-      "sources": 3
-    },
-    {
-      "category": "Leute",
-      "headline": "Sarah Kuttner zeigt sich während der Chemotherapie mit Perücke",
-      "summary": "Sarah Kuttner hat sich während ihrer Chemotherapie erstmals öffentlich mit Perücke gezeigt.",
+      "headline": "Ricarda Lang entschuldigt sich bei Friedrich Merz für Therapie-Witz",
+      "summary": "Ricarda Lang hat sich bei Bundeskanzler Friedrich Merz entschuldigt.",
       "sources": 3
     },
     {
       "category": "Wirtschaft",
-      "headline": "Telekom plant KI-Rechenzentrum in Bayern",
-      "summary": "Die Deutsche Telekom will in Bayern ihre erste KI-Gigafactory bauen.",
-      "sources": 2
+      "headline": "Immobilienpreise sinken erstmals seit 2 Jahren",
+      "summary": "Häuser und Wohnungen in Deutschland sind erstmals seit 2 Jahren günstiger geworden.",
+      "sources": 3
     },
     {
       "category": "Leute",
-      "headline": "Britney Spears nimmt Justin Timberlake in Schutz",
-      "summary": "Britney Spears hat sich öffentlich hinter ihren früheren Partner Justin Timberlake gestellt.",
-      "sources": 2
+      "headline": "Villa der Kessler-Zwillinge bei München steht zum Verkauf",
+      "summary": "Die Villa von Alice und Ellen Kessler bei München steht zum Verkauf.",
+      "sources": 3
     },
     {
-      "category": "Wirtschaft",
-      "headline": "Meyer Werft soll neue Luxusliner für MSC bauen",
-      "summary": "Nach monatelangen Verhandlungen steht ein Milliardengeschäft zwischen der Meyer Werft und MSC.",
-      "sources": 2
-    },
-    {
-      "category": "Topthemen",
-      "headline": "Klopp setzt trotz schwieriger Phase weiter auf Musiala",
-      "summary": "Jamal Musiala erlebt eine schwierige Zeit. Zunächst wurde eine neurologische Dysfunktion bei ihm bekannt, danach zog er sich erneut eine Muskelverletzung zu.",
-      "sources": 2
+      "category": "Sport",
+      "headline": "Las Vegas bekommt ab 2029/30 ein NBA-Team",
+      "summary": "Die NBA wird um ein Team erweitert. In Las Vegas soll ab der Saison 2029/30 die 31.",
+      "sources": 3
     },
     {
       "category": "Wissen",
-      "headline": "China meldet 3 Mers-Infektionen und einen Todesfall",
-      "summary": "China hat der Weltgesundheitsorganisation 3 neue Infektionen mit dem Mers-Coronavirus gemeldet.",
-      "sources": 2
-    },
-    {
-      "category": "Technik",
-      "headline": "Telekom plant KI-Gigafactory in Schweinfurt",
-      "summary": "Die Telekom will ihre erste KI-Gigafactory im bayerischen Schweinfurt bauen.",
-      "sources": 2
-    },
-    {
-      "category": "Sport",
-      "headline": "Darts-WM 2027: 128 Spieler im Ally Pally",
-      "summary": "Die Darts-WM 2027 läuft von Mitte Dezember bis Anfang Januar in London.",
-      "sources": 2
-    },
-    {
-      "category": "Sport",
-      "headline": "Martin Schindler kritisiert Drohungen gegen Gabriel Clemens",
-      "summary": "Gabriel Clemens ist nach seiner Niederlage bei der Darts-WM im Internet bedroht worden.",
-      "sources": 2
-    },
-    {
-      "category": "Wirtschaft",
-      "headline": "Vier Commerzbank-Vorstände bieten UniCredit Rücktritt an",
-      "summary": "Im Übernahmekampf mit UniCredit haben 4 Vorstände der Commerzbank angeboten, ihre Verträge aufheben zu lassen.",
-      "sources": 2
-    },
-    {
-      "category": "Sport",
-      "headline": "Linus Straßer sucht im Winter weiter nach seiner Form",
-      "summary": "Linus Straßer kommt in diesem Winter nicht in Fahrt. Der Münchner wirkt zunehmend verzweifelt und sucht nach dem „Flow“, also dem Gefühl, im Rennen richtig in den Rhythmus zu kommen.",
+      "headline": "Archäologen entdecken wohl Grab von Ramses’ Familie",
+      "summary": "Südlich von Kairo haben Archäologen zwei Sarkophage entdeckt.",
       "sources": 2
     },
     {
       "category": "Politik",
-      "headline": "Eisenkot trifft Trump zu Gesprächen über Iran und Gaza",
-      "summary": "Der israelische Ministerpräsident Gadi Eisenkot reist zum ersten Mal zu US-Präsident Donald Trump.",
+      "headline": "Trump will Gelände des Weißen Hauses erweitern",
+      "summary": "Donald Trump will den Hauptsitz des Roten Kreuzes in das Gelände des Weißen Hauses einbeziehen.",
       "sources": 2
     },
     {
       "category": "Leute",
-      "headline": "Prinzessin Ines zieht beim Weihnachtsbaumschmücken die Blicke auf sich",
-      "summary": "Königin Silvia von Schweden hat die Weihnachtszeit mit ihren Enkelkindern verbracht.",
+      "headline": "Prinz Harry verlegt offiziellen Wohnsitz zurück nach Großbritannien",
+      "summary": "Prinz Harry hat seinen offiziellen Wohnsitz von den USA zurück nach Großbritannien verlegt.",
+      "sources": 2
+    },
+    {
+      "category": "Wissen",
+      "headline": "Mehr als 70 Menschen in der Schweiz wegen Masern in Quarantäne",
+      "summary": "In der Schweiz sind mehr als 70 Menschen wegen Masern in Quarantäne oder Isolation.",
+      "sources": 2
+    },
+    {
+      "category": "Wirtschaft",
+      "headline": "Bundesnetzagentur plant Beteiligung von Stromerzeugern an Netzkosten ab 2029",
+      "summary": "Ab 2029 sollen sich Stromerzeuger und Betreiber von Batteriespeichern an den Kosten der Stromnetze beteiligen.",
+      "sources": 2
+    },
+    {
+      "category": "Gesundheit",
+      "headline": "Kenia erklärt sich nach 42 Tagen ohne neue Fälle für Ebola-frei",
+      "summary": "Kenia ist nach Angaben seines Gesundheitsministeriums offiziell Ebola-frei.",
+      "sources": 2
+    },
+    {
+      "category": "Kultur",
+      "headline": "Clint Eastwood: Erinnerungen an eine Hollywoodlegende",
+      "summary": "Clint Eastwood ist im Alter von 96 Jahren gestorben. Er galt als einer der größten Schauspieler und Regisseure Hollywoods.",
+      "sources": 2
+    },
+    {
+      "category": "International",
+      "headline": "Serbische Studentenbewegung nominiert Dejan Šoškić als Ministerpräsidenten",
+      "summary": "Die serbische Studentenbewegung hat den früheren Notenbankchef Dejan Šoškić als künftigen Ministerpräsidenten nominiert.",
+      "sources": 2
+    },
+    {
+      "category": "Wirtschaft",
+      "headline": "Commerzbank-Vorstände bieten UniCredit Rücktritt an",
+      "summary": "Im Übernahmekampf um die Commerzbank haben 4 Vorstände UniCredit angeboten, ihre Verträge aufheben zu lassen.",
       "sources": 2
     },
     {
       "category": "Technik",
-      "headline": "Bilger will Ticketschranken an deutschen Bahnhöfen testen",
-      "summary": "Verkehrsminister Bilger will an einzelnen deutschen Bahnhöfen Ticketschranken testen.",
+      "headline": "Audi und Cariad testen automatisiertes Fahren auf Autobahnen",
+      "summary": "Audi und Cariad wollen automatisiertes Fahren der Stufe 4 auf Autobahnen testen.",
+      "sources": 2
+    },
+    {
+      "category": "Sport",
+      "headline": "Russische Biathleten bleiben vom Weltcup ausgeschlossen",
+      "summary": "Russische Biathletinnen und Biathleten bleiben vom Weltcup ausgeschlossen.",
       "sources": 2
     }
   ]

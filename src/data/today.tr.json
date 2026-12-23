@@ -1,47 +1,71 @@
 {
-  "day": "2026-12-22",
+  "day": "2026-12-23",
   "edition": "tr",
   "items": [
     {
       "category": "Ekonomi",
-      "headline": "TÜİK, Türkiye Gençlik Endeksi'ni ilk kez açıkladı",
-      "summary": "TÜİK, 2025 yılına ilişkin Türkiye Gençlik Endeksi sonuçlarını ilk kez açıkladı.",
+      "headline": "Hanehalkının enflasyon beklentisi yüzde 43,37’ye yükseldi",
+      "summary": "Hanehalkının 12 ay sonrası için yıllık enflasyon beklentisi aralıkta bir önceki aya göre 0,13 puan arttı ve yüzde 43,37’ye çıktı.",
       "sources": 4
     },
     {
       "category": "Ekonomi",
-      "headline": "BIST 100 günü yüzde 0,80 yükselişle kapattı",
-      "summary": "Borsa İstanbul'da BIST 100 endeksi günü yüzde 0,80 yükselişle tamamladı.",
-      "sources": 4
-    },
-    {
-      "category": "Ekonomi",
-      "headline": "Kasımda kartlı ödemeler 3 trilyon lirayı aştı",
-      "summary": "Kasım ayında kredi, banka ve ön ödemeli kartlarla yapılan ödemelerin toplamı 3 trilyon 27,7 milyar liraya ulaştı.",
+      "headline": "S&P, Nvidia’nın uzun vadeli kredi notunu düşürdü",
+      "summary": "S&P Global Ratings, Nvidia’nın uzun vadeli kredi notunu “AA”dan “AA-”ye indirdi.",
       "sources": 3
     },
     {
-      "category": "Magazin",
-      "headline": "Merve Dizdar’dan oğlunu 5 dakikada uyuttuğu paylaşım",
-      "summary": "Oyuncu Merve Dizdar, oğlu Metin’i 5 dakikada uyuttuğunu anlattığı paylaşımıyla gündeme geldi.",
+      "category": "Ekonomi",
+      "headline": "Küresel piyasalar ABD verilerine odaklandı",
+      "summary": "Küresel piyasalarda yatırımcılar, bugün açıklanacak ABD büyüme ve kişisel tüketim harcamaları fiyat endeksi verilerini bekliyor.",
+      "sources": 3
+    },
+    {
+      "category": "Gündem",
+      "headline": "Erdoğan Ankara’da bir kafede vatandaşlarla sohbet etti",
+      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Ankara’da bir kafeyi ziyaret ederek vatandaşlarla sohbet etti.",
+      "sources": 3
+    },
+    {
+      "category": "Gündem",
+      "headline": "Erdoğan, AK Parti TBMM Grup Toplantısı'nda konuşuyor",
+      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, AK Parti'nin TBMM Grup Toplantısı'nda konuşuyor.",
+      "sources": 3
+    },
+    {
+      "category": "Gündem",
+      "headline": "Fidan bazı diplomatik temsilcilikler için yeni görevleri tebliğ etti",
+      "summary": "Dışişleri Bakanı Hakan Fidan, bazı büyükelçilik ve daimi temsilcilikler için yeni görevleri tebliğ etti.",
+      "sources": 3
+    },
+    {
+      "category": "Teknoloji",
+      "headline": "Hyundai, 1.130 km menzilli hidrojenli otobüsünü Güney Kore’de satışa sundu",
+      "summary": "Hyundai, 1. 130 kilometreye kadar menzil sunan hidrojenli otobüsü Elec City’yi Güney Kore’de satışa çıkardı.",
       "sources": 2
     },
     {
       "category": "Dünya",
-      "headline": "SpaceX, Starship’in 16. test uçuşunda güçlendiriciyi yakaladı",
-      "summary": "SpaceX, Starship roketinin 16. test uçuşunda Super Heavy güçlendiricisini başarıyla yakaladı.",
+      "headline": "SpaceX, Starship’in 2 aşamasını da ilk kez geri kazandı",
+      "summary": "SpaceX, Starship için tarihi bir çifte yakalama gerçekleştirdi.",
       "sources": 2
     },
     {
       "category": "Teknoloji",
-      "headline": "Volkswagen’de ocak ayında üretim durabilir",
-      "summary": "Volkswagen fabrikalarında ocak ayında üretim durabilir. IG Metall sendikasının oylamasının ardından, 1 Ocak’tan itibaren uyarı grevleri gündeme geldi.",
+      "headline": "2027 asgari ücretiyle alınabilecek telefonlar listelendi",
+      "summary": "2027 asgari ücretiyle alınabilecek telefonlara ilişkin listeler yayımlandı.",
       "sources": 2
     },
     {
-      "category": "Spor",
-      "headline": "Trabzonspor bu sezon ilk kez üst üste 3 maç kaybetti",
-      "summary": "Trabzonspor, Süper Lig'in 16. haftasında sahasında Kocaelispor'a 1-0 yenildi.",
+      "category": "Kültür",
+      "headline": "Sultan 2. Selim'in mührünü taşıyan eserler Edirne'de sergileniyor",
+      "summary": "Selimiye Camisi'nin kuruluşuna ilişkin vakfiyeler ile Sultan 2.",
+      "sources": 2
+    },
+    {
+      "category": "Teknoloji",
+      "headline": "Redmi Note 18 serisi Çin’de tanıtıldı",
+      "summary": "Xiaomi, Redmi Note 18 ve Note 18 Pro modellerini Çin’de tanıttı.",
       "sources": 2
     },
     {
@@ -51,46 +75,22 @@
       "sources": 2
     },
     {
-      "category": "Bilim",
-      "headline": "Mars Odyssey’nin 25 yıllık görevi sona erdi",
-      "summary": "NASA’nın 2001 Mars Odyssey uzay aracı, Mars çevresindeki 25 yıllık görevini 7 Aralık’ta tamamladı.",
+      "category": "Magazin",
+      "headline": "Merve Dizdar, oğlunu 5 dakikada uyuttuğunu paylaştı",
+      "summary": "Oyuncu Merve Dizdar, oğlu Metin’i 5 dakikada uyuttuğunu anlatan ve kendisini gururlu bir anne olarak gösteren bir paylaşım yaptı.",
       "sources": 2
     },
     {
-      "category": "Teknoloji",
-      "headline": "iPhone Fotoğraflar uygulamasında yeni tasarım hazırlığı",
-      "summary": "iPhone’lardaki Fotoğraflar uygulaması için yeni bir arayüz üzerinde çalışıldığı bildiriliyor.",
-      "sources": 2
-    },
-    {
-      "category": "Teknoloji",
-      "headline": "Anthropic, Claude 5.6 modellerini tanıttı",
-      "summary": "Anthropic, Claude Opus 5. 6 ve Claude Sonnet 5.",
+      "category": "Magazin",
+      "headline": "Dua Lipa, düğününden yeni fotoğraflar paylaştı",
+      "summary": "Dua Lipa, eşi Callum Turner ile düğünlerinden yeni fotoğrafları sosyal medya hesabında paylaştı.",
       "sources": 2
     },
     {
       "category": "Bilim",
-      "headline": "WStatMap anlık meteoroloji verilerini dünya haritasında sunuyor",
-      "summary": "İTÜ İklim Bilimi ve Meteoroloji Mühendisliği Bölümü araştırma görevlileri Abdurrahman Durmaz ve Sinan Şahinoğlu, WStatMap adlı bir meteoroloji platformu geliştirdi.",
-      "sources": 2
-    },
-    {
-      "category": "Gündem",
-      "headline": "THY’nin transit yolcuları Türk turizmi için hedef kitle olacak",
-      "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Antalya’daki Türk Hava Yolları Yönetim Zirvesi 2027’de turizmin yeni hedefini açıkladı.",
-      "sources": 2
-    },
-    {
-      "category": "Gündem",
-      "headline": "Sağlık Bakanlığı 8 bin 939 sürekli işçi alacak",
-      "summary": "Sağlık Bakanlığı, taşra teşkilatındaki çeşitli pozisyonlarda istihdam edilmek üzere 8 bin 939 sürekli işçi alımı yapacak.",
-      "sources": 2
-    },
-    {
-      "category": "Gündem",
-      "headline": "İstanbul’da kasım yağışları yüzde 136 arttı",
-      "summary": "İstanbul’da kasım ayındaki yağış miktarı, 2025’in aynı ayına göre 2026’da yüzde 136 arttı.",
-      "sources": 2
+      "headline": "Pakistan'da kentlerin yayılması deniz kaplumbağalarının yuvalarını tehdit ediyor",
+      "summary": "Pakistan'ın güneyindeki kumlu kıyılarda, her kış onlarca yavru kaplumbağa gece denize doğru ilerliyor.",
+      "sources": 1
     }
   ]
 }

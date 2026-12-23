@@ -1,96 +1,96 @@
 {
-  "day": "2026-12-22",
+  "day": "2026-12-23",
   "edition": "es",
   "items": [
     {
       "category": "Cultura",
-      "headline": "Carmen Maura recibirá el Goya de Honor 2027",
-      "summary": "Carmen Maura ha sido nombrada Goya de Honor 2027 por la Academia de Cine.",
-      "sources": 3
+      "headline": "Cultura adquiere el archivo de Ana María Matute por 130.000 euros",
+      "summary": "El Ministerio de Cultura ha adquirido por 130. 000 euros el archivo personal de la escritora Ana María Matute.",
+      "sources": 4
     },
     {
       "category": "Salud",
-      "headline": "La OMS confirma 3 casos de MERS en China y 1 fallecido",
-      "summary": "La Organización Mundial de la Salud ha confirmado 3 casos de coronavirus MERS en China, uno de ellos mortal.",
+      "headline": "La OMS sigue 3 casos de coronavirus MERS en China; uno de ellos ha muerto",
+      "summary": "La Organización Mundial de la Salud ha confirmado la notificación de 3 casos de coronavirus MERS en China.",
       "sources": 3
     },
     {
       "category": "Cultura",
-      "headline": "Muere a los 86 años Lance Henriksen, el androide Bishop de «Alien»",
-      "summary": "Lance Henriksen ha muerto a los 86 años. El actor estadounidense interpretó al androide Bishop en «Aliens: El regreso», la película de 1986.",
+      "headline": "Carmen Maura recibirá el Goya de Honor 2027",
+      "summary": "Carmen Maura ha sido nombrada Goya de Honor 2027. La actriz recibirá el galardón el 6 de febrero en el Navarra Arena de Pamplona.",
+      "sources": 3
+    },
+    {
+      "category": "Nacional",
+      "headline": "Vox nombra a Carlos Hernández Quero portavoz en el Congreso",
+      "summary": "Vox ha nombrado a Carlos Hernández Quero nuevo portavoz del grupo parlamentario en el Congreso.",
       "sources": 3
     },
     {
       "category": "Gente",
-      "headline": "Marta Peñate y Tony Spina dejarán el alquiler para ser propietarios",
-      "summary": "Marta Peñate ha compartido una noticia sobre su futuro con Tony Spina: dejarán de vivir de alquiler y pasarán a ser propietarios.",
+      "headline": "Mounir Nasraoui anuncia que ha ganado 60.000 euros en la Lotería de Navidad",
+      "summary": "Mounir Nasraoui, padre de Lamine Yamal, ha anunciado que le han tocado 60.",
       "sources": 2
     },
     {
-      "category": "Deportes",
-      "headline": "La Lotería de Navidad 2026 se celebra en el Teatro Real",
-      "summary": "El Sorteo Extraordinario de la Lotería de Navidad se celebró este martes, 22 de diciembre, en el Teatro Real de Madrid.",
-      "sources": 2
-    },
-    {
-      "category": "Deportes",
-      "headline": "El mercado de fichajes centra la atención en rumores, altas y bajas",
-      "summary": "El mercado de fichajes de fútbol reúne novedades sobre rumores, posibles incorporaciones y salidas.",
-      "sources": 2
-    },
-    {
-      "category": "Economía",
-      "headline": "Ana Botín compra 200.000 acciones más de Santander",
-      "summary": "Ana Botín ha comprado 200. 000 acciones más de Banco Santander.",
-      "sources": 2
-    },
-    {
-      "category": "Economía",
-      "headline": "Enagás cae un 7% tras la propuesta de recorte de la CNMC",
-      "summary": "Enagás cerró este lunes con una caída del 7% en Bolsa y se situó entre los valores más bajistas del Ibex 35.",
-      "sources": 2
-    },
-    {
-      "category": "Deportes",
-      "headline": "LaRavia da a los Lakers una victoria por 109-108 ante los Pacers",
-      "summary": "Los Lakers vencieron por 109-108 a los Indiana Pacers en Los Ángeles.",
-      "sources": 2
-    },
-    {
-      "category": "Economía",
-      "headline": "CaixaBank acuerda comprar Cetelem Portugal por 620 millones",
-      "summary": "CaixaBank ha alcanzado un acuerdo en exclusiva para comprar Cetelem Portugal, el negocio de financiación al consumo de BNP Paribas Personal Finance en el país.",
-      "sources": 2
-    },
-    {
-      "category": "Política",
-      "headline": "El Gobierno considera reconducida la crisis migratoria de Ceuta",
-      "summary": "El Gobierno considera superada o reconducida la crisis migratoria de Ceuta, después del retorno a Marruecos de 20.",
-      "sources": 2
-    },
-    {
-      "category": "Cultura",
-      "headline": "Patrimonio Nacional reúne 338 rarezas de las Colecciones Reales",
-      "summary": "Patrimonio Nacional inaugura este martes en la Galería de las Colecciones Reales una exposición con 338 piezas.",
+      "category": "Nacional",
+      "headline": "Vox forma por primera vez un grupo propio en el Senado",
+      "summary": "Vox ha constituido por primera vez un grupo parlamentario propio en el Senado.",
       "sources": 2
     },
     {
       "category": "Tecnología",
-      "headline": "Una responsable del BCE recomienda tener efectivo en casa para emergencias",
-      "summary": "Anneli Tuominen, miembro del consejo de supervisión del Banco Central Europeo, recomienda guardar en casa suficiente efectivo para afrontar una emergencia.",
-      "sources": 1
-    },
-    {
-      "category": "Ciencia",
-      "headline": "El CNIO estudia por qué las defensas pierden eficacia frente al cáncer de mama",
-      "summary": "El Centro Nacional de Investigaciones Oncológicas, el CNIO, investiga por qué las defensas del organismo pierden eficacia frente al cáncer de mama.",
-      "sources": 1
+      "headline": "Una caída global de Xbox Live impide iniciar sesión",
+      "summary": "Xbox Live ha sufrido una caída global que impide a los usuarios iniciar sesión.",
+      "sources": 2
     },
     {
       "category": "Gente",
-      "headline": "El horóscopo del martes 22 de diciembre aborda amor, trabajo y salud",
-      "summary": "El horóscopo de este martes 22 de diciembre reúne predicciones para cada signo del zodiaco.",
-      "sources": 1
+      "headline": "La felicitación navideña de la familia real noruega, sin Mette-Marit",
+      "summary": "La Casa Real noruega ha publicado su felicitación de Navidad sin la reina Mette-Marit.",
+      "sources": 2
+    },
+    {
+      "category": "Política",
+      "headline": "Álvarez de Toledo anuncia una reforma ambiciosa del Congreso y reivindica el español",
+      "summary": "Cayetana Álvarez de Toledo ha anunciado una reforma ambiciosa del Reglamento del Congreso en su primer discurso como presidenta de la Cámara Baja.",
+      "sources": 2
+    },
+    {
+      "category": "Deportes",
+      "headline": "El Barcelona aparece como el principal problema de Mourinho",
+      "summary": "El Barcelona es señalado como el principal problema de José Mourinho.",
+      "sources": 2
+    },
+    {
+      "category": "Deportes",
+      "headline": "Gavi responde a un «Hala Madrid» durante sus vacaciones en Suiza",
+      "summary": "Durante sus vacaciones navideñas en Suiza, Gavi se encontró con un aficionado que le pidió una foto.",
+      "sources": 2
+    },
+    {
+      "category": "Deportes",
+      "headline": "Mueren 3 personas al estrellarse un helicóptero de control de aludes en el Port de la Bonaigua",
+      "summary": "Un helicóptero de control de aludes se ha estrellado esta mañana en el Port de la Bonaigua, en el municipio leridano de Àlt Aneu.",
+      "sources": 2
+    },
+    {
+      "category": "Internacional",
+      "headline": "El Congreso de EE.UU. aprueba restricciones a la exportación de chips de IA",
+      "summary": "El Congreso de Estados Unidos ha aprobado restricciones a la exportación de chips de inteligencia artificial, en medio del escándalo de Nvidia.",
+      "sources": 2
+    },
+    {
+      "category": "Cultura",
+      "headline": "Muere a los 79 años Richard Portnow, actor de Los Soprano y Seven",
+      "summary": "Richard Portnow, actor estadounidense conocido por interpretar al abogado Harold «Mel» Melvoin en Los Soprano, ha muerto a los 79 años.",
+      "sources": 2
+    },
+    {
+      "category": "Nacional",
+      "headline": "Álvarez de Toledo propone reformar el Reglamento del Congreso",
+      "summary": "Álvarez de Toledo ha estrenado su cargo como presidenta del Congreso con la propuesta de una reforma ambiciosa del Reglamento.",
+      "sources": 2
     }
   ]
 }

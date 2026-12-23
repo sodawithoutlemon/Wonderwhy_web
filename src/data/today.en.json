@@ -1,95 +1,95 @@
 {
-  "day": "2026-12-22",
+  "day": "2026-12-23",
   "edition": "en",
   "items": [
     {
       "category": "Entertainment",
-      "headline": "Gene Jankowski, former CBS president, dies at 92",
-      "summary": "Gene Jankowski, the former president of the CBS Broadcast Group, has died at 92.",
+      "headline": "Leonardo DiCaprio remembers Clint Eastwood as “a legend and an absolute original”",
+      "summary": "Leonardo DiCaprio paid tribute to Clint Eastwood, his director on the 2011 biographical drama “J.",
       "sources": 3
-    },
-    {
-      "category": "Entertainment",
-      "headline": "Brian Roberts to sell his Versant stake to Len Blavatnik",
-      "summary": "Comcast chairman and CEO Brian Roberts is selling his stake in Versant Media to Len Blavatnik.",
-      "sources": 3
-    },
-    {
-      "category": "Entertainment",
-      "headline": "Richard Portnow, ‘The Sopranos’ actor, dies at 79",
-      "summary": "Richard Portnow, known for playing attorney Harold Melvoin on “The Sopranos,” has died at 79.",
-      "sources": 3
-    },
-    {
-      "category": "Sports",
-      "headline": "3 college football bowl games scheduled for December 22",
-      "summary": "The 2026 college football bowl season continues Tuesday, December 22, with 3 games scheduled.",
-      "sources": 2
-    },
-    {
-      "category": "World",
-      "headline": "SpaceX catches Starship booster during 16th test flight",
-      "summary": "SpaceX caught the Super Heavy booster during Starship’s 16th test flight.",
-      "sources": 2
     },
     {
       "category": "Technology",
-      "headline": "Xbox outage blocks sign-ins and access to games",
-      "summary": "Xbox is experiencing a major outage that is preventing some players from signing in and playing games.",
+      "headline": "Friend adds errands to its AI pendant for $999 a month",
+      "summary": "Friend, the AI companion startup known for buying 11,000 ads across the New York City subway, is shifting its pendant to a premium subscription model priced at $999 a month.",
       "sources": 2
     },
     {
       "category": "Sports",
-      "headline": "Arizona State and Washington meet in Independence Bowl",
-      "summary": "Arizona State and Washington will meet Tuesday in the Independence Bowl, bringing former Pac-12 rivals together for the first time since both left the conference.",
-      "sources": 2
-    },
-    {
-      "category": "Sports",
-      "headline": "James Trotman succeeds Leon Smith as Great Britain’s Davis Cup captain",
-      "summary": "James Trotman has succeeded Leon Smith as captain of Great Britain’s Davis Cup team.",
-      "sources": 2
-    },
-    {
-      "category": "Politics",
-      "headline": "SpaceX and Elon Musk donate shares to active Trump Accounts",
-      "summary": "SpaceX and CEO Elon Musk are donating shares to children’s Trump Accounts.",
-      "sources": 2
-    },
-    {
-      "category": "Science",
-      "headline": "NASA’s Mars Odyssey mission ends after 25 years",
-      "summary": "NASA’s 2001 Mars Odyssey orbiter ended its mission at Mars on Dec.",
+      "headline": "Air Force and UTSA set for 2026 Armed Forces Bowl",
+      "summary": "Air Force and UTSA are scheduled to meet Wednesday, December 23, in the 2026 Armed Forces Bowl.",
       "sources": 2
     },
     {
       "category": "National",
-      "headline": "U.S. revokes visas of 9 Latin Americans accused of aiding China",
-      "summary": "The Trump administration has revoked the visas of 9 former Latin American officials and current business executives from 4 countries.",
+      "headline": "UAE investors pull stake in Trump family-linked crypto firm",
+      "summary": "Investors from the United Arab Emirates are pulling their stake in World Liberty, a cryptocurrency firm linked to President Donald Trump’s family.",
       "sources": 2
     },
     {
       "category": "Politics",
-      "headline": "Trump administration proposes subsidies for some stay-at-home parents",
-      "summary": "The Trump administration has proposed using federal childcare funds to support some parents who stay home with their children.",
+      "headline": "Trump confirms deal for Red Cross headquarters sale to his library foundation",
+      "summary": "President Trump confirmed that the federal government signed an agreement to sell the American Red Cross headquarters in Washington, D.",
       "sources": 2
     },
     {
-      "category": "World",
-      "headline": "Large mosaic uncovered at ancient school in Greece",
-      "summary": "Archaeologists have uncovered a large mosaic at the royal gymnasium in Mieza, northern Greece, where Aristotle taught Alexander the Great.",
+      "category": "Entertainment",
+      "headline": "Charli XCX calls Sky Ferreira’s songwriting claims ‘hurtful and destructive’",
+      "summary": "Charli XCX and Sky Ferreira disputed the songwriting credits for “Chains of Love,” a song on the “Wuthering Heights” soundtrack.",
+      "sources": 2
+    },
+    {
+      "category": "Sports",
+      "headline": "Cal quarterback Jaron-Keawe Sagapolutele plans to enter transfer portal",
+      "summary": "Cal quarterback Jaron-Keawe Sagapolutele plans to enter the transfer portal.",
+      "sources": 2
+    },
+    {
+      "category": "Sports",
+      "headline": "Brydon Carse reprimanded over Derby nightclub incident",
+      "summary": "Cricket Regulator has reprimanded Brydon Carse for breaching the England and Wales Cricket Board’s professional conduct regulations.",
+      "sources": 2
+    },
+    {
+      "category": "Entertainment",
+      "headline": "‘Anything but Ghosts’ trailer arrives ahead of May 7 release",
+      "summary": "A trailer is out for Anything but Ghosts, the next film from director Curry Barker.",
+      "sources": 2
+    },
+    {
+      "category": "Technology",
+      "headline": "SpaceX recovers Starship and its booster together for the first time",
+      "summary": "SpaceX says it has recovered an entire Starship launch system for the first time.",
+      "sources": 2
+    },
+    {
+      "category": "Politics",
+      "headline": "Jarrod Agen tapped as White House communications director",
+      "summary": "Jarrod Agen has been tapped as the next White House communications director.",
+      "sources": 2
+    },
+    {
+      "category": "Technology",
+      "headline": "The live-action Legend of Zelda film gets its first trailer",
+      "summary": "Nintendo has released the first trailer for its upcoming live-action Legend of Zelda film.",
+      "sources": 2
+    },
+    {
+      "category": "National",
+      "headline": "Fed’s favored inflation measure shows prices rose 3.8% last month",
+      "summary": "The Federal Reserve’s favored inflation measure showed prices climbed 3.",
+      "sources": 2
+    },
+    {
+      "category": "National",
+      "headline": "U.S. and Brazil agree to recognize each other’s ambassadors",
+      "summary": "The United States and Brazil have agreed to recognize each other’s ambassadors, easing months of friction between the two countries.",
       "sources": 2
     },
     {
       "category": "Health",
-      "headline": "Tobacco delivery can violate campus rules at California colleges",
-      "summary": "Many California colleges ban tobacco products across their campuses.",
-      "sources": 1
-    },
-    {
-      "category": "Technology",
-      "headline": "Slate begins production of its $24,950 electric pickup",
-      "summary": "Slate has begun production of its no-frills electric pickup truck.",
+      "headline": "Living alone does not necessarily mean feeling lonely",
+      "summary": "A University of Michigan study involving more than 352,000 people across 58 countries found that living alone and feeling lonely are not the same thing.",
       "sources": 1
     }
   ]
