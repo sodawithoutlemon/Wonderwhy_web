@@ -9,16 +9,28 @@
       "sources": 3
     },
     {
+      "category": "National",
+      "headline": "U.S. and China extend trade truce by 6 months",
+      "summary": "The United States and China have agreed to extend their trade truce for 6 months.",
+      "sources": 3
+    },
+    {
       "category": "Entertainment",
       "headline": "Taylor Sheridan refunded Jennifer Lawrence after an acting lesson",
       "summary": "Before creating Yellowstone, Taylor Sheridan worked as an acting coach in Los Angeles.",
       "sources": 3
     },
     {
+      "category": "Entertainment",
+      "headline": "NBC will air The Traitors premiere and Ariana Grande concert film in January",
+      "summary": "NBC will air the Season 5 premiere of The Traitors and Ariana Grande’s concert film, The Eternal Sunshine Tour, in January.",
+      "sources": 2
+    },
+    {
       "category": "National",
-      "headline": "U.S. and China extend trade truce by 6 months",
-      "summary": "The United States and China have agreed to extend their trade truce for 6 months.",
-      "sources": 3
+      "headline": "Trump says he will sign chip export controls bill",
+      "summary": "President Donald Trump says he will sign a bill imposing new export controls on chips.",
+      "sources": 2
     },
     {
       "category": "Science",
@@ -33,21 +45,21 @@
       "sources": 2
     },
     {
-      "category": "Sports",
-      "headline": "Russell Hoult, West Brom’s ‘great escape’ goalkeeper, dies at 54",
-      "summary": "Former goalkeeper Russell Hoult has died at 54, West Bromwich Albion confirmed.",
-      "sources": 2
-    },
-    {
-      "category": "Sports",
-      "headline": "Anthony Barry to remain with England after Ipswich talks end",
-      "summary": "Anthony Barry will remain as England assistant manager after talks about making him Ipswich Town’s new head coach ended.",
-      "sources": 2
-    },
-    {
       "category": "Entertainment",
-      "headline": "Ashley Park says “Emily in Paris” may have room beyond Season 6",
-      "summary": "“Emily in Paris” is heading into its sixth and final season, but Ashley Park says it may not feel like the end.",
+      "headline": "Jake Paul and Cédric Doumbé set for Christmas Eve boxing match",
+      "summary": "Jake Paul is scheduled to face French boxer Cédric Doumbé in an eight-round pay-per-view boxing match on DAZN.",
+      "sources": 2
+    },
+    {
+      "category": "Sports",
+      "headline": "Arsenal targets January move for Vinicius Jr",
+      "summary": "Arsenal is targeting a January move for Vinicius Jr after a summer deal failed to come together.",
+      "sources": 2
+    },
+    {
+      "category": "Sports",
+      "headline": "Beauden Barrett’s move to Bristol prompts debate over Prem’s biggest signing",
+      "summary": "Beauden Barrett is moving to Bristol, prompting a question about where the signing ranks in Prem Rugby history.",
       "sources": 2
     },
     {
@@ -63,33 +75,21 @@
       "sources": 2
     },
     {
-      "category": "Entertainment",
-      "headline": "‘A Kingfisher Christmas’ wraps production",
-      "summary": "The “Heated Rivalry” holiday special “A Kingfisher Christmas” has finished filming.",
-      "sources": 2
+      "category": "Science",
+      "headline": "Custom proteins guide mineral growth with atomic precision",
+      "summary": "Researchers at the UW Medicine Institute for Protein Design have created custom proteins that guide mineral growth with atomic-level precision.",
+      "sources": 1
     },
     {
-      "category": "National",
-      "headline": "Trump signs 5-year farm bill expanding ethanol use and delaying SNAP changes",
-      "summary": "President Donald Trump signed a 5-year farm bill into law Wednesday.",
-      "sources": 2
+      "category": "Health",
+      "headline": "Genetic risk for depression linked to heart and metabolic disease",
+      "summary": "Genetic risk for depression is consistently linked to heart and metabolic disease.",
+      "sources": 1
     },
     {
       "category": "Culture",
-      "headline": "After 6 seasons, Emily in Paris says adieu",
-      "summary": "After 6 seasons, Emily in Paris is saying goodbye. The Guardian’s culture writer looks back at the show’s journey from a Chicago marketing executive’s arrival in Paris to a final chapter that includes a Mamma Mia holiday.",
-      "sources": 1
-    },
-    {
-      "category": "Health",
-      "headline": "Research finds volunteering can benefit older Australians",
-      "summary": "As Australians prepare to give back to their communities this Christmas, new research from Flinders University highlights benefits for older people who volunteer.",
-      "sources": 1
-    },
-    {
-      "category": "Health",
-      "headline": "Higher TyG index linked to depression and anxiety in people with lupus",
-      "summary": "A study of U. K.",
+      "headline": "Shah Rukh Khan leads a sprawling revenge thriller in King",
+      "summary": "In King, Shah Rukh Khan plays Vijay, an assassin who returns from a Polish prison after years away.",
       "sources": 1
     }
   ]

@@ -15,9 +15,27 @@
       "sources": 2
     },
     {
+      "category": "Gente",
+      "headline": "Pilar Rubio y Sergio Ramos convierten a sus hijos en protagonistas del árbol de Navidad",
+      "summary": "Pilar Rubio ha compartido en redes sociales la decoración navideña que ha elegido junto a Sergio Ramos.",
+      "sources": 2
+    },
+    {
+      "category": "Política",
+      "headline": "Felipe VI pronuncia su 13.º mensaje de Nochebuena como rey",
+      "summary": "Felipe VI pronuncia su 13. º mensaje de Nochebuena como monarca.",
+      "sources": 2
+    },
+    {
       "category": "Cultura",
       "headline": "Cultura adquiere por 130.000 euros el fondo de Ana María Matute",
       "summary": "El Ministerio de Cultura ha adquirido por 130. 000 euros materiales de la escritora Ana María Matute.",
+      "sources": 2
+    },
+    {
+      "category": "Economía",
+      "headline": "Sam Altman propone crear una agencia federal para la seguridad de la IA",
+      "summary": "Sam Altman, consejero delegado de OpenAI, ha pedido al Gobierno de Estados Unidos que cree una agencia federal dedicada a la inteligencia artificial.",
       "sources": 2
     },
     {
@@ -33,15 +51,15 @@
       "sources": 2
     },
     {
-      "category": "Internacional",
-      "headline": "Estados Unidos y China prorrogan 6 meses su tregua comercial",
-      "summary": "Estados Unidos y China han acordado prolongar otros 6 meses su tregua comercial.",
+      "category": "Deportes",
+      "headline": "Roberto, bajo interés de la Premier; los Nuggets vencen a los Lakers y Doncic se lesiona",
+      "summary": "Roberto Fernández ha marcado 10 goles antes de Navidad y el Espanyol afronta la posibilidad de perder a su máximo goleador durante el mercado de invierno, que empieza el 2 de enero.",
       "sources": 2
     },
     {
-      "category": "Nacional",
-      "headline": "Sánchez agradece a las tropas en el exterior su labor en su último mensaje navideño",
-      "summary": "Pedro Sánchez ha agradecido a los militares españoles desplegados en el extranjero su trabajo, en su último mensaje navideño como presidente del Gobierno en funciones.",
+      "category": "Internacional",
+      "headline": "Estados Unidos y China prorrogan 6 meses su tregua comercial",
+      "summary": "Estados Unidos y China han acordado prolongar otros 6 meses su tregua comercial.",
       "sources": 2
     },
     {
@@ -51,45 +69,27 @@
       "sources": 2
     },
     {
-      "category": "Deportes",
-      "headline": "Un jugador del Manresa denuncia acoso sexual en el aeropuerto de El Prat",
-      "summary": "Un jugador del Manresa denunció haber sufrido acoso sexual en un baño del aeropuerto de Barcelona.",
+      "category": "Nacional",
+      "headline": "Sánchez agradece a las tropas en el exterior su labor en su último mensaje navideño",
+      "summary": "Pedro Sánchez ha agradecido a los militares españoles desplegados en el extranjero su trabajo, en su último mensaje navideño como presidente del Gobierno en funciones.",
       "sources": 2
     },
     {
-      "category": "Salud",
-      "headline": "Luis Ayala pide que nadie sea excluido por su origen o nacionalidad",
-      "summary": "Luis Ayala, nuevo presidente de Cáritas Española, ha pedido que no se excluya a nadie por su origen o nacionalidad.",
+      "category": "Tecnología",
+      "headline": "Una tostada integral con huevo, opción de desayuno después de los 50",
+      "summary": "A partir de los 50 años, conviene prestar más atención a las proteínas para conservar la masa muscular.",
       "sources": 1
     },
     {
-      "category": "Cultura",
-      "headline": "Snapdragon, el juego inglés de Nochebuena con pasas en llamas",
-      "summary": "Durante siglos, muchas familias inglesas se entretuvieron en Nochebuena con un juego llamado Snapdragon.",
+      "category": "Ciencia",
+      "headline": "Un experimento en el Ártico añade 50 centímetros de hielo en una parcela",
+      "summary": "En Cambridge Bay, en el territorio canadiense de Nunavut, una empresa prueba una técnica para engrosar el hielo marino.",
       "sources": 1
     },
     {
       "category": "Economía",
       "headline": "Italia exigirá pagar los salarios en cuentas individuales desde julio",
       "summary": "Italia obligará, desde julio, a ingresar los salarios en una cuenta bancaria de titularidad exclusiva de cada trabajador o trabajadora.",
-      "sources": 1
-    },
-    {
-      "category": "Tecnología",
-      "headline": "Cómo purgar un radiador frío por arriba y caliente por abajo",
-      "summary": "Si la parte inferior de un radiador se calienta, pero la superior sigue fría, puede haber aire acumulado.",
-      "sources": 1
-    },
-    {
-      "category": "Tecnología",
-      "headline": "Jubilarse 6 meses antes puede reducir la pensión un 3,64%",
-      "summary": "Alfonso Muñoz, funcionario de la Seguridad Social, calcula que una persona con 42 años cotizados y una base reguladora de 2.",
-      "sources": 1
-    },
-    {
-      "category": "Ciencia",
-      "headline": "Se cierra el agujero de ozono antártico de 2026, el tercero más extenso en un solo día",
-      "summary": "El agujero de ozono sobre la Antártida se cerró el 5 de diciembre, según Copernicus.",
       "sources": 1
     }
   ]

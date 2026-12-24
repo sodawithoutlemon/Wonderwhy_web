@@ -4,9 +4,21 @@
   "items": [
     {
       "category": "Topthemen",
+      "headline": "Schnitzer hält Hausverkauf zur Pflegefinanzierung für zumutbar",
+      "summary": "Die Wirtschaftsweise Monika Schnitzer hält es für zumutbar, im Pflegefall das eigene Haus zu verkaufen, um Pflegekosten zu finanzieren.",
+      "sources": 3
+    },
+    {
+      "category": "Topthemen",
       "headline": "Steinmeier ruft in seiner Weihnachtsansprache zu Dankbarkeit auf",
       "summary": "Bundespräsident Frank-Walter Steinmeier hat in seiner letzten Weihnachtsansprache die Bedeutung von Dankbarkeit betont.",
       "sources": 3
+    },
+    {
+      "category": "Leute",
+      "headline": "Weihnachtsfoto von Donald und Melania Trump sorgt für Spott",
+      "summary": "Donald und Melania Trump haben auf Instagram ein Weihnachtsfoto veröffentlicht.",
+      "sources": 2
     },
     {
       "category": "Wirtschaft",
@@ -63,6 +75,12 @@
       "sources": 2
     },
     {
+      "category": "Politik",
+      "headline": "FDP-Mitglieder sprechen sich gegen Brandmauer zur AfD aus",
+      "summary": "In einer Mitgliederbefragung der FDP haben sich rund drei Viertel der Teilnehmenden dafür ausgesprochen, die Brandmauer zur AfD in Parlamenten aufzugeben.",
+      "sources": 2
+    },
+    {
       "category": "Topthemen",
       "headline": "USA und China verlängern Pause im Zollstreit",
       "summary": "Die USA und China verlängern ihre Pause im Zoll- und Handelsstreit.",
@@ -72,24 +90,6 @@
       "category": "Wirtschaft",
       "headline": "Sam Altman fordert eine US-Behörde zur KI-Regulierung",
       "summary": "Sam Altman, Chef von OpenAI, spricht sich für eine Behörde aus, die den Entwicklern künstlicher Intelligenz Grenzen setzt.",
-      "sources": 2
-    },
-    {
-      "category": "Topthemen",
-      "headline": "Ricarda Lang entschuldigt sich bei Friedrich Merz",
-      "summary": "Die frühere Grünenchefin Ricarda Lang hat Friedrich Merz um Entschuldigung gebeten.",
-      "sources": 2
-    },
-    {
-      "category": "Politik",
-      "headline": "FDP-Mitglieder sprechen sich gegen Brandmauer zur AfD aus",
-      "summary": "In einer Mitgliederbefragung der FDP haben sich rund drei Viertel der Teilnehmenden dafür ausgesprochen, die Brandmauer zur AfD in Parlamenten aufzugeben.",
-      "sources": 2
-    },
-    {
-      "category": "Wirtschaft",
-      "headline": "Kartellamt gibt Tesla-Übernahme von Emag frei",
-      "summary": "Das Bundeskartellamt hat Teslas Übernahme des schwäbischen Maschinenbauers Emag freigegeben.",
       "sources": 2
     }
   ]

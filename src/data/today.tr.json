@@ -3,6 +3,12 @@
   "edition": "tr",
   "items": [
     {
+      "category": "Ekonomi",
+      "headline": "BDDK, kullanılmayan kredi kartı limitlerini azaltma hükmünü kaldırdı",
+      "summary": "BDDK, mevcut kredi kartlarında kullanılmayan limitlerin azaltılmasına ilişkin hükümleri yürürlükten kaldırdı.",
+      "sources": 4
+    },
+    {
       "category": "Gündem",
       "headline": "Erdoğan, Aliyev ile telefonda görüştü",
       "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Azerbaycan Cumhurbaşkanı İlham Aliyev ile telefonda görüştü.",
@@ -15,15 +21,15 @@
       "sources": 3
     },
     {
-      "category": "Ekonomi",
-      "headline": "Akkuyu'nun ilk ünitesinde fiziksel başlatma günler içinde başlayacak",
-      "summary": "Akkuyu Nükleer Güç Santrali'nin ilk ünitesinde fiziksel başlatma aşamasına birkaç gün içinde geçilmesi bekleniyor.",
-      "sources": 3
-    },
-    {
       "category": "Teknoloji",
       "headline": "Samsung Galaxy Fit 4’ün fiyatı ve özellikleri tanıtım öncesi ortaya çıktı",
       "summary": "Samsung’un yeni akıllı bilekliği Galaxy Fit 4, resmî tanıtımından önce çevrim içi mağazalarda listelendi.",
+      "sources": 3
+    },
+    {
+      "category": "Gündem",
+      "headline": "Erdoğan, AYM Başkanı Muhterem İnce'yi kabul etti",
+      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Anayasa Mahkemesi Başkanı Muhterem İnce ile bir araya geldi.",
       "sources": 3
     },
     {
@@ -34,8 +40,8 @@
     },
     {
       "category": "Ekonomi",
-      "headline": "TCMB rezervleri 143,3 milyar dolara geriledi",
-      "summary": "Türkiye Cumhuriyet Merkez Bankasının toplam rezervleri, 18 Aralık haftasında 143 milyar 260 milyon dolar oldu.",
+      "headline": "Şimşek: İmkanların büyük bölümü emekliler için kullanılacak",
+      "summary": "Hazine ve Maliye Bakanı Mehmet Şimşek, eldeki imkanların büyük bölümünü emekliler için kullanacaklarını söyledi.",
       "sources": 3
     },
     {
@@ -45,15 +51,15 @@
       "sources": 2
     },
     {
-      "category": "Bilim",
-      "headline": "MoonFall ay görevine hazırlanıyor",
-      "summary": "NASA’nın Jet Propulsion Laboratory’deki MoonFall projesi ilerliyor.",
-      "sources": 2
-    },
-    {
       "category": "Kültür",
       "headline": "Sultan 2. Selim’in mührü Edirne’de sergileniyor",
       "summary": "Edirne’de, Sultan 2. Selim’in mührünü taşıyan tarihi eserler ziyaretçilere açıldı.",
+      "sources": 2
+    },
+    {
+      "category": "Bilim",
+      "headline": "Hubble, bir gezegenin atmosferinin yıldızına çekildiğini gözledi",
+      "summary": "Hubble Uzay Teleskobu’nu kullanan gökbilimciler, atmosferi uzaya taşınan bir gezegen belirledi.",
       "sources": 2
     },
     {
@@ -75,21 +81,15 @@
       "sources": 2
     },
     {
-      "category": "Dünya",
-      "headline": "ABD ve Çin ticaret ateşkesini 6 ay uzatıyor",
-      "summary": "ABD ile Çin, ticaret ateşkesini 6 ay uzatma konusunda anlaştı.",
+      "category": "Bilim",
+      "headline": "MoonFall ay görevine hazırlanıyor",
+      "summary": "NASA’nın Jet Propulsion Laboratory’deki MoonFall projesi ilerliyor.",
       "sources": 2
     },
     {
       "category": "Teknoloji",
-      "headline": "Fortune Seller, Epic Games Store’da 24 saatliğine ücretsiz",
-      "summary": "Gotik roguelike türündeki Fortune Seller, Epic Games Store’da yıl sonu gizemli oyun kampanyası kapsamında ücretsiz sunuluyor.",
-      "sources": 2
-    },
-    {
-      "category": "Gündem",
-      "headline": "Adalet Bakanı Akın Gürlek, Yargıda Birlik Derneğini ziyaret etti",
-      "summary": "Adalet Bakanı Akın Gürlek, Yargıda Birlik Derneğini ziyaret etti.",
+      "headline": "OpenAI, Intel Mac desteğini 15 Ocak 2027’de sonlandıracak",
+      "summary": "OpenAI, ChatGPT masaüstü uygulaması ve Codex için Intel işlemcili Mac desteğini 15 Ocak 2027’de bitirecek.",
       "sources": 2
     }
   ]
