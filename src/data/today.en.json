@@ -1,95 +1,95 @@
 {
-  "day": "2026-12-23",
+  "day": "2026-12-24",
   "edition": "en",
   "items": [
     {
-      "category": "Entertainment",
-      "headline": "Leonardo DiCaprio remembers Clint Eastwood as “a legend and an absolute original”",
-      "summary": "Leonardo DiCaprio paid tribute to Clint Eastwood, his director on the 2011 biographical drama “J.",
+      "category": "National",
+      "headline": "UAE-affiliated investors transfer stake in Trump-linked crypto firm",
+      "summary": "UAE-affiliated investors have donated their ownership interest in World Liberty Financial to an independent trust.",
       "sources": 3
     },
     {
-      "category": "Technology",
-      "headline": "Friend adds errands to its AI pendant for $999 a month",
-      "summary": "Friend, the AI companion startup known for buying 11,000 ads across the New York City subway, is shifting its pendant to a premium subscription model priced at $999 a month.",
+      "category": "Entertainment",
+      "headline": "Taylor Sheridan refunded Jennifer Lawrence after an acting lesson",
+      "summary": "Before creating Yellowstone, Taylor Sheridan worked as an acting coach in Los Angeles.",
+      "sources": 3
+    },
+    {
+      "category": "National",
+      "headline": "U.S. and China extend trade truce by 6 months",
+      "summary": "The United States and China have agreed to extend their trade truce for 6 months.",
+      "sources": 3
+    },
+    {
+      "category": "Science",
+      "headline": "MoonFall drones take shape for a 2028 lunar south pole mission",
+      "summary": "NASA’s Jet Propulsion Laboratory in Southern California is moving ahead with MoonFall, a mission to send a group of flying drones to the moon’s south pole region.",
       "sources": 2
     },
     {
       "category": "Sports",
-      "headline": "Air Force and UTSA set for 2026 Armed Forces Bowl",
-      "summary": "Air Force and UTSA are scheduled to meet Wednesday, December 23, in the 2026 Armed Forces Bowl.",
+      "headline": "Asa Tribe doubtful for England’s second Test against South Africa",
+      "summary": "Asa Tribe missed England training on Thursday and is a doubt for the team’s second Test against South Africa.",
       "sources": 2
     },
     {
-      "category": "National",
-      "headline": "UAE investors pull stake in Trump family-linked crypto firm",
-      "summary": "Investors from the United Arab Emirates are pulling their stake in World Liberty, a cryptocurrency firm linked to President Donald Trump’s family.",
+      "category": "Sports",
+      "headline": "Russell Hoult, West Brom’s ‘great escape’ goalkeeper, dies at 54",
+      "summary": "Former goalkeeper Russell Hoult has died at 54, West Bromwich Albion confirmed.",
       "sources": 2
     },
     {
-      "category": "Politics",
-      "headline": "Trump confirms deal for Red Cross headquarters sale to his library foundation",
-      "summary": "President Trump confirmed that the federal government signed an agreement to sell the American Red Cross headquarters in Washington, D.",
+      "category": "Sports",
+      "headline": "Anthony Barry to remain with England after Ipswich talks end",
+      "summary": "Anthony Barry will remain as England assistant manager after talks about making him Ipswich Town’s new head coach ended.",
       "sources": 2
     },
     {
       "category": "Entertainment",
-      "headline": "Charli XCX calls Sky Ferreira’s songwriting claims ‘hurtful and destructive’",
-      "summary": "Charli XCX and Sky Ferreira disputed the songwriting credits for “Chains of Love,” a song on the “Wuthering Heights” soundtrack.",
+      "headline": "Ashley Park says “Emily in Paris” may have room beyond Season 6",
+      "summary": "“Emily in Paris” is heading into its sixth and final season, but Ashley Park says it may not feel like the end.",
       "sources": 2
     },
     {
-      "category": "Sports",
-      "headline": "Cal quarterback Jaron-Keawe Sagapolutele plans to enter transfer portal",
-      "summary": "Cal quarterback Jaron-Keawe Sagapolutele plans to enter the transfer portal.",
+      "category": "Science",
+      "headline": "Curiosity sets record for longest-running Mars surface mission",
+      "summary": "NASA’s Curiosity rover has become the longest-operating mission on the Martian surface.",
       "sources": 2
     },
     {
-      "category": "Sports",
-      "headline": "Brydon Carse reprimanded over Derby nightclub incident",
-      "summary": "Cricket Regulator has reprimanded Brydon Carse for breaching the England and Wales Cricket Board’s professional conduct regulations.",
+      "category": "World",
+      "headline": "Trump signs nearly $1.4 trillion farm bill",
+      "summary": "President Donald Trump signed a farm bill into law. The legislation is valued at nearly $1.",
       "sources": 2
     },
     {
       "category": "Entertainment",
-      "headline": "‘Anything but Ghosts’ trailer arrives ahead of May 7 release",
-      "summary": "A trailer is out for Anything but Ghosts, the next film from director Curry Barker.",
-      "sources": 2
-    },
-    {
-      "category": "Technology",
-      "headline": "SpaceX recovers Starship and its booster together for the first time",
-      "summary": "SpaceX says it has recovered an entire Starship launch system for the first time.",
-      "sources": 2
-    },
-    {
-      "category": "Politics",
-      "headline": "Jarrod Agen tapped as White House communications director",
-      "summary": "Jarrod Agen has been tapped as the next White House communications director.",
-      "sources": 2
-    },
-    {
-      "category": "Technology",
-      "headline": "The live-action Legend of Zelda film gets its first trailer",
-      "summary": "Nintendo has released the first trailer for its upcoming live-action Legend of Zelda film.",
+      "headline": "‘A Kingfisher Christmas’ wraps production",
+      "summary": "The “Heated Rivalry” holiday special “A Kingfisher Christmas” has finished filming.",
       "sources": 2
     },
     {
       "category": "National",
-      "headline": "Fed’s favored inflation measure shows prices rose 3.8% last month",
-      "summary": "The Federal Reserve’s favored inflation measure showed prices climbed 3.",
+      "headline": "Trump signs 5-year farm bill expanding ethanol use and delaying SNAP changes",
+      "summary": "President Donald Trump signed a 5-year farm bill into law Wednesday.",
       "sources": 2
     },
     {
-      "category": "National",
-      "headline": "U.S. and Brazil agree to recognize each other’s ambassadors",
-      "summary": "The United States and Brazil have agreed to recognize each other’s ambassadors, easing months of friction between the two countries.",
-      "sources": 2
+      "category": "Culture",
+      "headline": "After 6 seasons, Emily in Paris says adieu",
+      "summary": "After 6 seasons, Emily in Paris is saying goodbye. The Guardian’s culture writer looks back at the show’s journey from a Chicago marketing executive’s arrival in Paris to a final chapter that includes a Mamma Mia holiday.",
+      "sources": 1
     },
     {
       "category": "Health",
-      "headline": "Living alone does not necessarily mean feeling lonely",
-      "summary": "A University of Michigan study involving more than 352,000 people across 58 countries found that living alone and feeling lonely are not the same thing.",
+      "headline": "Research finds volunteering can benefit older Australians",
+      "summary": "As Australians prepare to give back to their communities this Christmas, new research from Flinders University highlights benefits for older people who volunteer.",
+      "sources": 1
+    },
+    {
+      "category": "Health",
+      "headline": "Higher TyG index linked to depression and anxiety in people with lupus",
+      "summary": "A study of U. K.",
       "sources": 1
     }
   ]

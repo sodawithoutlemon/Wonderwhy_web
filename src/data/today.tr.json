@@ -1,96 +1,96 @@
 {
-  "day": "2026-12-23",
+  "day": "2026-12-24",
   "edition": "tr",
   "items": [
     {
-      "category": "Ekonomi",
-      "headline": "Hanehalkının enflasyon beklentisi yüzde 43,37’ye yükseldi",
-      "summary": "Hanehalkının 12 ay sonrası için yıllık enflasyon beklentisi aralıkta bir önceki aya göre 0,13 puan arttı ve yüzde 43,37’ye çıktı.",
+      "category": "Gündem",
+      "headline": "Erdoğan, Aliyev ile telefonda görüştü",
+      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Azerbaycan Cumhurbaşkanı İlham Aliyev ile telefonda görüştü.",
       "sources": 4
     },
     {
+      "category": "Gündem",
+      "headline": "Kalkınma Yolu Projesi için inşaat ve finansman mutabakatı imzalandı",
+      "summary": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Kalkınma Yolu Projesi için inşaat ve finansman detaylarını içeren mutabakat zaptının imzalandığını açıkladı.",
+      "sources": 3
+    },
+    {
       "category": "Ekonomi",
-      "headline": "S&P, Nvidia’nın uzun vadeli kredi notunu düşürdü",
-      "summary": "S&P Global Ratings, Nvidia’nın uzun vadeli kredi notunu “AA”dan “AA-”ye indirdi.",
-      "sources": 3
-    },
-    {
-      "category": "Ekonomi",
-      "headline": "Küresel piyasalar ABD verilerine odaklandı",
-      "summary": "Küresel piyasalarda yatırımcılar, bugün açıklanacak ABD büyüme ve kişisel tüketim harcamaları fiyat endeksi verilerini bekliyor.",
-      "sources": 3
-    },
-    {
-      "category": "Gündem",
-      "headline": "Erdoğan Ankara’da bir kafede vatandaşlarla sohbet etti",
-      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Ankara’da bir kafeyi ziyaret ederek vatandaşlarla sohbet etti.",
-      "sources": 3
-    },
-    {
-      "category": "Gündem",
-      "headline": "Erdoğan, AK Parti TBMM Grup Toplantısı'nda konuşuyor",
-      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, AK Parti'nin TBMM Grup Toplantısı'nda konuşuyor.",
-      "sources": 3
-    },
-    {
-      "category": "Gündem",
-      "headline": "Fidan bazı diplomatik temsilcilikler için yeni görevleri tebliğ etti",
-      "summary": "Dışişleri Bakanı Hakan Fidan, bazı büyükelçilik ve daimi temsilcilikler için yeni görevleri tebliğ etti.",
+      "headline": "Akkuyu'nun ilk ünitesinde fiziksel başlatma günler içinde başlayacak",
+      "summary": "Akkuyu Nükleer Güç Santrali'nin ilk ünitesinde fiziksel başlatma aşamasına birkaç gün içinde geçilmesi bekleniyor.",
       "sources": 3
     },
     {
       "category": "Teknoloji",
-      "headline": "Hyundai, 1.130 km menzilli hidrojenli otobüsünü Güney Kore’de satışa sundu",
-      "summary": "Hyundai, 1. 130 kilometreye kadar menzil sunan hidrojenli otobüsü Elec City’yi Güney Kore’de satışa çıkardı.",
-      "sources": 2
+      "headline": "Samsung Galaxy Fit 4’ün fiyatı ve özellikleri tanıtım öncesi ortaya çıktı",
+      "summary": "Samsung’un yeni akıllı bilekliği Galaxy Fit 4, resmî tanıtımından önce çevrim içi mağazalarda listelendi.",
+      "sources": 3
+    },
+    {
+      "category": "Ekonomi",
+      "headline": "Ölçü aletlerinin 2027 muayene ve damgalama bedelleri belirlendi",
+      "summary": "Ölçü ve ölçü aletleri için 2027 yılında uygulanacak muayene ve damgalama bedelleri belirlendi.",
+      "sources": 3
+    },
+    {
+      "category": "Ekonomi",
+      "headline": "TCMB rezervleri 143,3 milyar dolara geriledi",
+      "summary": "Türkiye Cumhuriyet Merkez Bankasının toplam rezervleri, 18 Aralık haftasında 143 milyar 260 milyon dolar oldu.",
+      "sources": 3
     },
     {
       "category": "Dünya",
-      "headline": "SpaceX, Starship’in 2 aşamasını da ilk kez geri kazandı",
-      "summary": "SpaceX, Starship için tarihi bir çifte yakalama gerçekleştirdi.",
-      "sources": 2
-    },
-    {
-      "category": "Teknoloji",
-      "headline": "2027 asgari ücretiyle alınabilecek telefonlar listelendi",
-      "summary": "2027 asgari ücretiyle alınabilecek telefonlara ilişkin listeler yayımlandı.",
-      "sources": 2
-    },
-    {
-      "category": "Kültür",
-      "headline": "Sultan 2. Selim'in mührünü taşıyan eserler Edirne'de sergileniyor",
-      "summary": "Selimiye Camisi'nin kuruluşuna ilişkin vakfiyeler ile Sultan 2.",
-      "sources": 2
-    },
-    {
-      "category": "Teknoloji",
-      "headline": "Redmi Note 18 serisi Çin’de tanıtıldı",
-      "summary": "Xiaomi, Redmi Note 18 ve Note 18 Pro modellerini Çin’de tanıttı.",
-      "sources": 2
-    },
-    {
-      "category": "Kültür",
-      "headline": "Cumhurbaşkanlığı Millet Kütüphanesi dünya sıralamasında 3. oldu",
-      "summary": "Cumhurbaşkanlığı Millet Kütüphanesi, dünya kütüphane sıralamasında 3.",
-      "sources": 2
-    },
-    {
-      "category": "Magazin",
-      "headline": "Merve Dizdar, oğlunu 5 dakikada uyuttuğunu paylaştı",
-      "summary": "Oyuncu Merve Dizdar, oğlu Metin’i 5 dakikada uyuttuğunu anlatan ve kendisini gururlu bir anne olarak gösteren bir paylaşım yaptı.",
-      "sources": 2
-    },
-    {
-      "category": "Magazin",
-      "headline": "Dua Lipa, düğününden yeni fotoğraflar paylaştı",
-      "summary": "Dua Lipa, eşi Callum Turner ile düğünlerinden yeni fotoğrafları sosyal medya hesabında paylaştı.",
+      "headline": "Catherine Pollard BM’nin geçici genel sekreteri oldu",
+      "summary": "BM Genel Kurulu, Catherine Pollard’ın geçici genel sekreter olarak atanmasını onayladı.",
       "sources": 2
     },
     {
       "category": "Bilim",
-      "headline": "Pakistan'da kentlerin yayılması deniz kaplumbağalarının yuvalarını tehdit ediyor",
-      "summary": "Pakistan'ın güneyindeki kumlu kıyılarda, her kış onlarca yavru kaplumbağa gece denize doğru ilerliyor.",
-      "sources": 1
+      "headline": "MoonFall ay görevine hazırlanıyor",
+      "summary": "NASA’nın Jet Propulsion Laboratory’deki MoonFall projesi ilerliyor.",
+      "sources": 2
+    },
+    {
+      "category": "Kültür",
+      "headline": "Sultan 2. Selim’in mührü Edirne’de sergileniyor",
+      "summary": "Edirne’de, Sultan 2. Selim’in mührünü taşıyan tarihi eserler ziyaretçilere açıldı.",
+      "sources": 2
+    },
+    {
+      "category": "Dünya",
+      "headline": "İspanya, İsrail’in katılımı nedeniyle 2027 Eurovision’a katılmayacak",
+      "summary": "İspanya, İsrail’in yarışmaya katılması nedeniyle 2027 Eurovision Şarkı Yarışması’nda yer almayacak.",
+      "sources": 2
+    },
+    {
+      "category": "Bilim",
+      "headline": "Curiosity, Mars yüzeyinde en uzun görev rekorunu kırdı",
+      "summary": "NASA’nın Curiosity aracı, Mars yüzeyinde en uzun süre çalışan görev rekorunu kırdı.",
+      "sources": 2
+    },
+    {
+      "category": "Teknoloji",
+      "headline": "GPT-6.3 Astra el yazısını kalem sesinden çözdü",
+      "summary": "OpenAI’ın GPT-6. 3 Astra modeli, el yazısını yalnızca kalemin çıkardığı sesi analiz ederek çözmeyi başardı.",
+      "sources": 2
+    },
+    {
+      "category": "Dünya",
+      "headline": "ABD ve Çin ticaret ateşkesini 6 ay uzatıyor",
+      "summary": "ABD ile Çin, ticaret ateşkesini 6 ay uzatma konusunda anlaştı.",
+      "sources": 2
+    },
+    {
+      "category": "Teknoloji",
+      "headline": "Fortune Seller, Epic Games Store’da 24 saatliğine ücretsiz",
+      "summary": "Gotik roguelike türündeki Fortune Seller, Epic Games Store’da yıl sonu gizemli oyun kampanyası kapsamında ücretsiz sunuluyor.",
+      "sources": 2
+    },
+    {
+      "category": "Gündem",
+      "headline": "Adalet Bakanı Akın Gürlek, Yargıda Birlik Derneğini ziyaret etti",
+      "summary": "Adalet Bakanı Akın Gürlek, Yargıda Birlik Derneğini ziyaret etti.",
+      "sources": 2
     }
   ]
 }

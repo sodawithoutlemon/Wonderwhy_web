@@ -1,96 +1,96 @@
 {
-  "day": "2026-12-23",
+  "day": "2026-12-24",
   "edition": "es",
   "items": [
     {
-      "category": "Cultura",
-      "headline": "Cultura adquiere el archivo de Ana María Matute por 130.000 euros",
-      "summary": "El Ministerio de Cultura ha adquirido por 130. 000 euros el archivo personal de la escritora Ana María Matute.",
-      "sources": 4
-    },
-    {
-      "category": "Salud",
-      "headline": "La OMS sigue 3 casos de coronavirus MERS en China; uno de ellos ha muerto",
-      "summary": "La Organización Mundial de la Salud ha confirmado la notificación de 3 casos de coronavirus MERS en China.",
-      "sources": 3
-    },
-    {
-      "category": "Cultura",
-      "headline": "Carmen Maura recibirá el Goya de Honor 2027",
-      "summary": "Carmen Maura ha sido nombrada Goya de Honor 2027. La actriz recibirá el galardón el 6 de febrero en el Navarra Arena de Pamplona.",
-      "sources": 3
-    },
-    {
       "category": "Nacional",
-      "headline": "Vox nombra a Carlos Hernández Quero portavoz en el Congreso",
-      "summary": "Vox ha nombrado a Carlos Hernández Quero nuevo portavoz del grupo parlamentario en el Congreso.",
+      "headline": "Vox nombra a Carlos Hernández Quero portavoz en el Congreso y a Pepa Millán vicepresidenta primera",
+      "summary": "Vox ha nombrado a Carlos Hernández Quero portavoz en el Congreso, en sustitución de Pepa Millán.",
       "sources": 3
     },
     {
-      "category": "Gente",
-      "headline": "Mounir Nasraoui anuncia que ha ganado 60.000 euros en la Lotería de Navidad",
-      "summary": "Mounir Nasraoui, padre de Lamine Yamal, ha anunciado que le han tocado 60.",
+      "category": "Economía",
+      "headline": "El PIB español creció un 0,7% en verano, una décima más de lo previsto",
+      "summary": "La economía española creció un 0,7% en el tercer trimestre, una décima más de lo esperado y el mismo ritmo que en el trimestre anterior.",
       "sources": 2
     },
     {
-      "category": "Nacional",
-      "headline": "Vox forma por primera vez un grupo propio en el Senado",
-      "summary": "Vox ha constituido por primera vez un grupo parlamentario propio en el Senado.",
-      "sources": 2
-    },
-    {
-      "category": "Tecnología",
-      "headline": "Una caída global de Xbox Live impide iniciar sesión",
-      "summary": "Xbox Live ha sufrido una caída global que impide a los usuarios iniciar sesión.",
-      "sources": 2
-    },
-    {
-      "category": "Gente",
-      "headline": "La felicitación navideña de la familia real noruega, sin Mette-Marit",
-      "summary": "La Casa Real noruega ha publicado su felicitación de Navidad sin la reina Mette-Marit.",
-      "sources": 2
-    },
-    {
-      "category": "Política",
-      "headline": "Álvarez de Toledo anuncia una reforma ambiciosa del Congreso y reivindica el español",
-      "summary": "Cayetana Álvarez de Toledo ha anunciado una reforma ambiciosa del Reglamento del Congreso en su primer discurso como presidenta de la Cámara Baja.",
+      "category": "Cultura",
+      "headline": "Cultura adquiere por 130.000 euros el fondo de Ana María Matute",
+      "summary": "El Ministerio de Cultura ha adquirido por 130. 000 euros materiales de la escritora Ana María Matute.",
       "sources": 2
     },
     {
       "category": "Deportes",
-      "headline": "El Barcelona aparece como el principal problema de Mourinho",
-      "summary": "El Barcelona es señalado como el principal problema de José Mourinho.",
+      "headline": "Tini Stoessel y Rodrigo de Paul comparten imágenes de su boda",
+      "summary": "Tini Stoessel y Rodrigo de Paul han compartido en redes sociales algunas imágenes de su boda.",
       "sources": 2
     },
     {
       "category": "Deportes",
-      "headline": "Gavi responde a un «Hala Madrid» durante sus vacaciones en Suiza",
-      "summary": "Durante sus vacaciones navideñas en Suiza, Gavi se encontró con un aficionado que le pidió una foto.",
-      "sources": 2
-    },
-    {
-      "category": "Deportes",
-      "headline": "Mueren 3 personas al estrellarse un helicóptero de control de aludes en el Port de la Bonaigua",
-      "summary": "Un helicóptero de control de aludes se ha estrellado esta mañana en el Port de la Bonaigua, en el municipio leridano de Àlt Aneu.",
+      "headline": "Aday Mara firma su mejor partido en la NBA con 25 puntos",
+      "summary": "Aday Mara firmó su mejor partido en la NBA en la victoria de los Thunder frente a los Pelicans, en Nueva Orleans.",
       "sources": 2
     },
     {
       "category": "Internacional",
-      "headline": "El Congreso de EE.UU. aprueba restricciones a la exportación de chips de IA",
-      "summary": "El Congreso de Estados Unidos ha aprobado restricciones a la exportación de chips de inteligencia artificial, en medio del escándalo de Nvidia.",
-      "sources": 2
-    },
-    {
-      "category": "Cultura",
-      "headline": "Muere a los 79 años Richard Portnow, actor de Los Soprano y Seven",
-      "summary": "Richard Portnow, actor estadounidense conocido por interpretar al abogado Harold «Mel» Melvoin en Los Soprano, ha muerto a los 79 años.",
+      "headline": "Estados Unidos y China prorrogan 6 meses su tregua comercial",
+      "summary": "Estados Unidos y China han acordado prolongar otros 6 meses su tregua comercial.",
       "sources": 2
     },
     {
       "category": "Nacional",
-      "headline": "Álvarez de Toledo propone reformar el Reglamento del Congreso",
-      "summary": "Álvarez de Toledo ha estrenado su cargo como presidenta del Congreso con la propuesta de una reforma ambiciosa del Reglamento.",
+      "headline": "Sánchez agradece a las tropas en el exterior su labor en su último mensaje navideño",
+      "summary": "Pedro Sánchez ha agradecido a los militares españoles desplegados en el extranjero su trabajo, en su último mensaje navideño como presidente del Gobierno en funciones.",
       "sources": 2
+    },
+    {
+      "category": "Nacional",
+      "headline": "Álvarez de Toledo defiende una reforma ambiciosa del Reglamento del Congreso",
+      "summary": "En su estreno como presidenta del Congreso, Álvarez de Toledo ha defendido una reforma ambiciosa del Reglamento de la Cámara.",
+      "sources": 2
+    },
+    {
+      "category": "Deportes",
+      "headline": "Un jugador del Manresa denuncia acoso sexual en el aeropuerto de El Prat",
+      "summary": "Un jugador del Manresa denunció haber sufrido acoso sexual en un baño del aeropuerto de Barcelona.",
+      "sources": 2
+    },
+    {
+      "category": "Salud",
+      "headline": "Luis Ayala pide que nadie sea excluido por su origen o nacionalidad",
+      "summary": "Luis Ayala, nuevo presidente de Cáritas Española, ha pedido que no se excluya a nadie por su origen o nacionalidad.",
+      "sources": 1
+    },
+    {
+      "category": "Cultura",
+      "headline": "Snapdragon, el juego inglés de Nochebuena con pasas en llamas",
+      "summary": "Durante siglos, muchas familias inglesas se entretuvieron en Nochebuena con un juego llamado Snapdragon.",
+      "sources": 1
+    },
+    {
+      "category": "Economía",
+      "headline": "Italia exigirá pagar los salarios en cuentas individuales desde julio",
+      "summary": "Italia obligará, desde julio, a ingresar los salarios en una cuenta bancaria de titularidad exclusiva de cada trabajador o trabajadora.",
+      "sources": 1
+    },
+    {
+      "category": "Tecnología",
+      "headline": "Cómo purgar un radiador frío por arriba y caliente por abajo",
+      "summary": "Si la parte inferior de un radiador se calienta, pero la superior sigue fría, puede haber aire acumulado.",
+      "sources": 1
+    },
+    {
+      "category": "Tecnología",
+      "headline": "Jubilarse 6 meses antes puede reducir la pensión un 3,64%",
+      "summary": "Alfonso Muñoz, funcionario de la Seguridad Social, calcula que una persona con 42 años cotizados y una base reguladora de 2.",
+      "sources": 1
+    },
+    {
+      "category": "Ciencia",
+      "headline": "Se cierra el agujero de ozono antártico de 2026, el tercero más extenso en un solo día",
+      "summary": "El agujero de ozono sobre la Antártida se cerró el 5 de diciembre, según Copernicus.",
+      "sources": 1
     }
   ]
 }

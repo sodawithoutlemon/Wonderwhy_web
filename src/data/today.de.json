@@ -1,95 +1,95 @@
 {
-  "day": "2026-12-23",
+  "day": "2026-12-24",
   "edition": "de",
   "items": [
     {
       "category": "Topthemen",
-      "headline": "Ricarda Lang entschuldigt sich bei Friedrich Merz für Therapie-Witz",
-      "summary": "Ricarda Lang hat sich bei Bundeskanzler Friedrich Merz entschuldigt.",
+      "headline": "Steinmeier ruft in seiner Weihnachtsansprache zu Dankbarkeit auf",
+      "summary": "Bundespräsident Frank-Walter Steinmeier hat in seiner letzten Weihnachtsansprache die Bedeutung von Dankbarkeit betont.",
       "sources": 3
     },
     {
       "category": "Wirtschaft",
-      "headline": "Immobilienpreise sinken erstmals seit 2 Jahren",
-      "summary": "Häuser und Wohnungen in Deutschland sind erstmals seit 2 Jahren günstiger geworden.",
-      "sources": 3
+      "headline": "USA planen LNG-Lieferungen für 45 Milliarden Dollar nach Europa",
+      "summary": "Die USA planen offenbar Flüssiggaslieferungen nach Europa im Wert von 45 Milliarden Dollar.",
+      "sources": 2
     },
     {
       "category": "Leute",
-      "headline": "Villa der Kessler-Zwillinge bei München steht zum Verkauf",
-      "summary": "Die Villa von Alice und Ellen Kessler bei München steht zum Verkauf.",
-      "sources": 3
+      "headline": "Haakon sorgte sich vor Mette-Marits Lungentransplantation um ihr Leben",
+      "summary": "König Haakon spricht über die schwere Zeit vor der Lungentransplantation seiner Frau, Königin Mette-Marit.",
+      "sources": 2
     },
     {
       "category": "Sport",
-      "headline": "Las Vegas bekommt ab 2029/30 ein NBA-Team",
-      "summary": "Die NBA wird um ein Team erweitert. In Las Vegas soll ab der Saison 2029/30 die 31.",
-      "sources": 3
-    },
-    {
-      "category": "Wissen",
-      "headline": "Archäologen entdecken wohl Grab von Ramses’ Familie",
-      "summary": "Südlich von Kairo haben Archäologen zwei Sarkophage entdeckt.",
-      "sources": 2
-    },
-    {
-      "category": "Politik",
-      "headline": "Trump will Gelände des Weißen Hauses erweitern",
-      "summary": "Donald Trump will den Hauptsitz des Roten Kreuzes in das Gelände des Weißen Hauses einbeziehen.",
-      "sources": 2
-    },
-    {
-      "category": "Leute",
-      "headline": "Prinz Harry verlegt offiziellen Wohnsitz zurück nach Großbritannien",
-      "summary": "Prinz Harry hat seinen offiziellen Wohnsitz von den USA zurück nach Großbritannien verlegt.",
+      "headline": "Paco Rassat gewinnt Nachtslalom in Madonna di Campiglio",
+      "summary": "Paco Rassat hat den prestigeträchtigen Nachtslalom in Madonna di Campiglio gewonnen.",
       "sources": 2
     },
     {
       "category": "Wissen",
       "headline": "Mehr als 70 Menschen in der Schweiz wegen Masern in Quarantäne",
-      "summary": "In der Schweiz sind mehr als 70 Menschen wegen Masern in Quarantäne oder Isolation.",
-      "sources": 2
-    },
-    {
-      "category": "Wirtschaft",
-      "headline": "Bundesnetzagentur plant Beteiligung von Stromerzeugern an Netzkosten ab 2029",
-      "summary": "Ab 2029 sollen sich Stromerzeuger und Betreiber von Batteriespeichern an den Kosten der Stromnetze beteiligen.",
-      "sources": 2
-    },
-    {
-      "category": "Gesundheit",
-      "headline": "Kenia erklärt sich nach 42 Tagen ohne neue Fälle für Ebola-frei",
-      "summary": "Kenia ist nach Angaben seines Gesundheitsministeriums offiziell Ebola-frei.",
-      "sources": 2
-    },
-    {
-      "category": "Kultur",
-      "headline": "Clint Eastwood: Erinnerungen an eine Hollywoodlegende",
-      "summary": "Clint Eastwood ist im Alter von 96 Jahren gestorben. Er galt als einer der größten Schauspieler und Regisseure Hollywoods.",
-      "sources": 2
-    },
-    {
-      "category": "International",
-      "headline": "Serbische Studentenbewegung nominiert Dejan Šoškić als Ministerpräsidenten",
-      "summary": "Die serbische Studentenbewegung hat den früheren Notenbankchef Dejan Šoškić als künftigen Ministerpräsidenten nominiert.",
-      "sources": 2
-    },
-    {
-      "category": "Wirtschaft",
-      "headline": "Commerzbank-Vorstände bieten UniCredit Rücktritt an",
-      "summary": "Im Übernahmekampf um die Commerzbank haben 4 Vorstände UniCredit angeboten, ihre Verträge aufheben zu lassen.",
-      "sources": 2
-    },
-    {
-      "category": "Technik",
-      "headline": "Audi und Cariad testen automatisiertes Fahren auf Autobahnen",
-      "summary": "Audi und Cariad wollen automatisiertes Fahren der Stufe 4 auf Autobahnen testen.",
+      "summary": "In der Nähe von Basel sind nach Masernfällen mehr als 70 Menschen in Quarantäne, darunter auch Deutsche.",
       "sources": 2
     },
     {
       "category": "Sport",
-      "headline": "Russische Biathleten bleiben vom Weltcup ausgeschlossen",
-      "summary": "Russische Biathletinnen und Biathleten bleiben vom Weltcup ausgeschlossen.",
+      "headline": "Darts-WM 2027 läuft mit 128 Spielern in London",
+      "summary": "Die Darts-WM 2027 läuft von Mitte Dezember bis Anfang Januar in London.",
+      "sources": 2
+    },
+    {
+      "category": "Gesundheit",
+      "headline": "Kenia erklärt sich nach 42 Tagen ohne neuen Fall für Ebola-frei",
+      "summary": "Kenia gilt nach Angaben des Gesundheitsministeriums offiziell als Ebola-frei.",
+      "sources": 2
+    },
+    {
+      "category": "Kultur",
+      "headline": "Clint Eastwood ist mit 96 Jahren gestorben",
+      "summary": "Clint Eastwood ist im Alter von 96 Jahren gestorben. Der Schauspieler und Regisseur gehörte zu den größten Namen Hollywoods.",
+      "sources": 2
+    },
+    {
+      "category": "Wissen",
+      "headline": "Starship: Erstmals beide Raketenstufen aufgefangen",
+      "summary": "Am 22. Dezember 2026 absolvierte Starship erneut einen Testflug.",
+      "sources": 2
+    },
+    {
+      "category": "Leute",
+      "headline": "Bill Kaulitz erhält nach fünfstündigem Eingriff rund um die Uhr Betreuung",
+      "summary": "Bill Kaulitz hat sich einem fünfstündigen Eingriff bei einem Schönheitschirurgen unterzogen.",
+      "sources": 2
+    },
+    {
+      "category": "Topthemen",
+      "headline": "USA und China verlängern Pause im Zollstreit",
+      "summary": "Die USA und China verlängern ihre Pause im Zoll- und Handelsstreit.",
+      "sources": 2
+    },
+    {
+      "category": "Wirtschaft",
+      "headline": "Sam Altman fordert eine US-Behörde zur KI-Regulierung",
+      "summary": "Sam Altman, Chef von OpenAI, spricht sich für eine Behörde aus, die den Entwicklern künstlicher Intelligenz Grenzen setzt.",
+      "sources": 2
+    },
+    {
+      "category": "Topthemen",
+      "headline": "Ricarda Lang entschuldigt sich bei Friedrich Merz",
+      "summary": "Die frühere Grünenchefin Ricarda Lang hat Friedrich Merz um Entschuldigung gebeten.",
+      "sources": 2
+    },
+    {
+      "category": "Politik",
+      "headline": "FDP-Mitglieder sprechen sich gegen Brandmauer zur AfD aus",
+      "summary": "In einer Mitgliederbefragung der FDP haben sich rund drei Viertel der Teilnehmenden dafür ausgesprochen, die Brandmauer zur AfD in Parlamenten aufzugeben.",
+      "sources": 2
+    },
+    {
+      "category": "Wirtschaft",
+      "headline": "Kartellamt gibt Tesla-Übernahme von Emag frei",
+      "summary": "Das Bundeskartellamt hat Teslas Übernahme des schwäbischen Maschinenbauers Emag freigegeben.",
       "sources": 2
     }
   ]
