@@ -1,95 +1,95 @@
 {
-  "day": "2026-12-24",
+  "day": "2026-12-28",
   "edition": "en",
   "items": [
     {
-      "category": "National",
-      "headline": "UAE-affiliated investors transfer stake in Trump-linked crypto firm",
-      "summary": "UAE-affiliated investors have donated their ownership interest in World Liberty Financial to an independent trust.",
-      "sources": 3
-    },
-    {
-      "category": "National",
-      "headline": "U.S. and China extend trade truce by 6 months",
-      "summary": "The United States and China have agreed to extend their trade truce for 6 months.",
-      "sources": 3
-    },
-    {
-      "category": "Entertainment",
-      "headline": "Taylor Sheridan refunded Jennifer Lawrence after an acting lesson",
-      "summary": "Before creating Yellowstone, Taylor Sheridan worked as an acting coach in Los Angeles.",
-      "sources": 3
-    },
-    {
-      "category": "Entertainment",
-      "headline": "NBC will air The Traitors premiere and Ariana Grande concert film in January",
-      "summary": "NBC will air the Season 5 premiere of The Traitors and Ariana Grande’s concert film, The Eternal Sunshine Tour, in January.",
-      "sources": 2
-    },
-    {
-      "category": "National",
-      "headline": "Trump says he will sign chip export controls bill",
-      "summary": "President Donald Trump says he will sign a bill imposing new export controls on chips.",
-      "sources": 2
-    },
-    {
-      "category": "Science",
-      "headline": "MoonFall drones take shape for a 2028 lunar south pole mission",
-      "summary": "NASA’s Jet Propulsion Laboratory in Southern California is moving ahead with MoonFall, a mission to send a group of flying drones to the moon’s south pole region.",
+      "category": "Sports",
+      "headline": "Lions host Giants in Week 16 Monday night game",
+      "summary": "The Detroit Lions are set to face the New York Giants in an NFL Week 16 game on Monday Night Football.",
       "sources": 2
     },
     {
       "category": "Sports",
-      "headline": "Asa Tribe doubtful for England’s second Test against South Africa",
-      "summary": "Asa Tribe missed England training on Thursday and is a doubt for the team’s second Test against South Africa.",
+      "headline": "Tom English reviews a dramatic year in Scottish football",
+      "summary": "BBC Scotland chief sports writer Tom English presents an A-to-Z guide to Scottish football in 2026.",
+      "sources": 2
+    },
+    {
+      "category": "Sports",
+      "headline": "Giants-Lions matchup draws Monday night betting picks",
+      "summary": "New York and Detroit meet in a Week 16 Monday Night Football matchup, and betting previews are focused on player props and wagers tied to the game.",
       "sources": 2
     },
     {
       "category": "Entertainment",
-      "headline": "Jake Paul and Cédric Doumbé set for Christmas Eve boxing match",
-      "summary": "Jake Paul is scheduled to face French boxer Cédric Doumbé in an eight-round pay-per-view boxing match on DAZN.",
+      "headline": "Bing Crosby’s ‘Ultimate Christmas’ tops the Billboard 200",
+      "summary": "Bing Crosby has reached No. 1 on the Billboard 200 with “Ultimate Christmas.",
       "sources": 2
     },
     {
-      "category": "Sports",
-      "headline": "Arsenal targets January move for Vinicius Jr",
-      "summary": "Arsenal is targeting a January move for Vinicius Jr after a summer deal failed to come together.",
+      "category": "Entertainment",
+      "headline": "Billie Lourd reflects on grief 10 years after Carrie Fisher’s death",
+      "summary": "Billie Lourd marked the 10th anniversary of her mother Carrie Fisher’s death with a tribute.",
       "sources": 2
     },
     {
-      "category": "Sports",
-      "headline": "Beauden Barrett’s move to Bristol prompts debate over Prem’s biggest signing",
-      "summary": "Beauden Barrett is moving to Bristol, prompting a question about where the signing ranks in Prem Rugby history.",
+      "category": "Entertainment",
+      "headline": "Kit Harington says he has his own feelings about the J.K. Rowling controversy",
+      "summary": "Kit Harington says he has his own feelings about J. K.",
       "sources": 2
     },
     {
-      "category": "Science",
-      "headline": "Curiosity sets record for longest-running Mars surface mission",
-      "summary": "NASA’s Curiosity rover has become the longest-operating mission on the Martian surface.",
+      "category": "National",
+      "headline": "Trump says he will let chip export control bill become law without signing it",
+      "summary": "President Donald Trump said Sunday he would not sign a bill creating new controls on chip exports, but would allow it to become law.",
       "sources": 2
     },
     {
-      "category": "World",
-      "headline": "Trump signs nearly $1.4 trillion farm bill",
-      "summary": "President Donald Trump signed a farm bill into law. The legislation is valued at nearly $1.",
-      "sources": 2
-    },
-    {
-      "category": "Science",
-      "headline": "Custom proteins guide mineral growth with atomic precision",
-      "summary": "Researchers at the UW Medicine Institute for Protein Design have created custom proteins that guide mineral growth with atomic-level precision.",
+      "category": "Business",
+      "headline": "Parents plan to sell $850,000 house to broke son at a discount",
+      "summary": "A person says their brother is broke, and their parents plan to sell him their $850,000 house at a discount.",
       "sources": 1
     },
     {
-      "category": "Health",
-      "headline": "Genetic risk for depression linked to heart and metabolic disease",
-      "summary": "Genetic risk for depression is consistently linked to heart and metabolic disease.",
+      "category": "Technology",
+      "headline": "AI enters the world of mathematics in 2026",
+      "summary": "In 2026, artificial intelligence turned its attention to mathematicians, bringing a familiar question into a new field: Is anyone safe from AI?",
       "sources": 1
     },
     {
       "category": "Culture",
-      "headline": "Shah Rukh Khan leads a sprawling revenge thriller in King",
-      "summary": "In King, Shah Rukh Khan plays Vijay, an assassin who returns from a Polish prison after years away.",
+      "headline": "Murray Hill charts his own course in “Showbiz!”",
+      "summary": "Murray Hill says he is showing up as his full, authentic self in “Showbiz!",
+      "sources": 1
+    },
+    {
+      "category": "Technology",
+      "headline": "Older Samsung Galaxy phones can serve new purposes",
+      "summary": "An older Samsung Galaxy phone may still be useful, even if you no longer rely on it as your main device.",
+      "sources": 1
+    },
+    {
+      "category": "Science",
+      "headline": "Membrane lipid helps a GABA receptor respond faster",
+      "summary": "Researchers from the University of Osaka and their collaborators found that a lipid in the cell membrane helps a type of GABAA receptor respond rapidly to GABA.",
+      "sources": 1
+    },
+    {
+      "category": "Business",
+      "headline": "Woman weighs leaving work to care for future grandchild",
+      "summary": "A woman is considering whether to leave her job to care for a future grandchild.",
+      "sources": 1
+    },
+    {
+      "category": "Culture",
+      "headline": "Lucas Schaefer’s debut novel follows a missing teenager in Austin",
+      "summary": "Lucas Schaefer’s debut novel, The Slip, centers on Nathaniel Rothstein, a 16-year-old who disappears in Austin in 1998.",
+      "sources": 1
+    },
+    {
+      "category": "Science",
+      "headline": "Straw offers clues to when China’s Library Cave was sealed",
+      "summary": "Bits of straw are helping researchers determine when the Library Cave in northwestern China was sealed.",
       "sources": 1
     }
   ]

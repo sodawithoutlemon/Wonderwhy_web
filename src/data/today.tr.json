@@ -1,96 +1,96 @@
 {
-  "day": "2026-12-24",
+  "day": "2026-12-28",
   "edition": "tr",
   "items": [
     {
       "category": "Ekonomi",
-      "headline": "BDDK, kullanılmayan kredi kartı limitlerini azaltma hükmünü kaldırdı",
-      "summary": "BDDK, mevcut kredi kartlarında kullanılmayan limitlerin azaltılmasına ilişkin hükümleri yürürlükten kaldırdı.",
-      "sources": 4
+      "headline": "TCMB analizine göre Türkiye yapay zekâ ihracatındaki artıştan yararlanamıyor",
+      "summary": "TCMB’nin Merkezin Güncesi blogunda yayımlanan analiz, yapay zekâyla ilişkili ürünlerin dünya ticaretindeki ağırlığının arttığını belirtiyor.",
+      "sources": 3
     },
     {
-      "category": "Gündem",
-      "headline": "Erdoğan, Aliyev ile telefonda görüştü",
-      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Azerbaycan Cumhurbaşkanı İlham Aliyev ile telefonda görüştü.",
-      "sources": 4
+      "category": "Ekonomi",
+      "headline": "Akkuyu'da ilk elektriğin 2027 baharında şebekeye verilmesi bekleniyor",
+      "summary": "Rosatom Genel Müdürü Aleksey Likhachev, Mersin'deki Akkuyu Nükleer Güç Santrali'nde üretilecek ilk elektriğin Türkiye'nin elektrik şebekesine mart sonu ile nisan başı arasında verilmesini beklediklerini söyledi.",
+      "sources": 3
     },
     {
-      "category": "Gündem",
-      "headline": "Kalkınma Yolu Projesi için inşaat ve finansman mutabakatı imzalandı",
-      "summary": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Kalkınma Yolu Projesi için inşaat ve finansman detaylarını içeren mutabakat zaptının imzalandığını açıkladı.",
+      "category": "Ekonomi",
+      "headline": "Küresel birleşme ve satın almalar 5,61 trilyon dolara ulaştı",
+      "summary": "Küresel birleşme ve satın alma işlemlerinin toplam değeri bu yıl yüzde 9 artarak 5,61 trilyon dolara çıktı.",
       "sources": 3
     },
     {
       "category": "Teknoloji",
-      "headline": "Samsung Galaxy Fit 4’ün fiyatı ve özellikleri tanıtım öncesi ortaya çıktı",
-      "summary": "Samsung’un yeni akıllı bilekliği Galaxy Fit 4, resmî tanıtımından önce çevrim içi mağazalarda listelendi.",
+      "headline": "Galaxy S27 Ultra’nın 5 renk seçeneği sızdı",
+      "summary": "Samsung Galaxy S27 Ultra’nın renk seçenekleri gündeme geldi.",
       "sources": 3
     },
     {
       "category": "Gündem",
-      "headline": "Erdoğan, AYM Başkanı Muhterem İnce'yi kabul etti",
-      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Anayasa Mahkemesi Başkanı Muhterem İnce ile bir araya geldi.",
+      "headline": "Tekin: Ara tatilleri kaldırmak gündemimizde yok",
+      "summary": "Milli Eğitim Bakanı Yusuf Tekin, ara tatillerin kaldırılmasının şu an için gündemde olmadığını söyledi.",
       "sources": 3
     },
     {
-      "category": "Ekonomi",
-      "headline": "Ölçü aletlerinin 2027 muayene ve damgalama bedelleri belirlendi",
-      "summary": "Ölçü ve ölçü aletleri için 2027 yılında uygulanacak muayene ve damgalama bedelleri belirlendi.",
-      "sources": 3
+      "category": "Kültür",
+      "headline": "Meşariku'l-Envari'n-Nebeviyye'nin tıpkıbasımı tanıtıldı",
+      "summary": "Okçular Vakfı ile Türkiye Yazma Eserler Kurumu Başkanlığı, Meşariku'l-Envari'n-Nebeviyye adlı eserin tıpkıbasımını tanıttı.",
+      "sources": 2
     },
     {
-      "category": "Ekonomi",
-      "headline": "Şimşek: İmkanların büyük bölümü emekliler için kullanılacak",
-      "summary": "Hazine ve Maliye Bakanı Mehmet Şimşek, eldeki imkanların büyük bölümünü emekliler için kullanacaklarını söyledi.",
-      "sources": 3
+      "category": "Teknoloji",
+      "headline": "İkinci el otomobilde Tesla Model Y yükseldi, Skoda Superb geriledi",
+      "summary": "Türkiye’de 2026 yılı verilerine göre ikinci el otomobillerin medyan satış fiyatı 1 milyon 499 bin TL’ye ulaştı.",
+      "sources": 2
     },
     {
-      "category": "Dünya",
-      "headline": "Catherine Pollard BM’nin geçici genel sekreteri oldu",
-      "summary": "BM Genel Kurulu, Catherine Pollard’ın geçici genel sekreter olarak atanmasını onayladı.",
+      "category": "Spor",
+      "headline": "Türkiye Kupası'nda son 16 turu 12 Ocak'ta başlayacak",
+      "summary": "Ziraat Türkiye Kupası'nda son 16 turu maçlarının programı açıklandı.",
+      "sources": 2
+    },
+    {
+      "category": "Gündem",
+      "headline": "Göktaş, çocukları dijital risklerden koruma hedefini vurguladı",
+      "summary": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, çocukların dijital dünyadan uzaklaştırılmasını değil, bu dünyanın imkanlarından güvenle yararlanmasını hedeflediklerini söyledi.",
+      "sources": 2
+    },
+    {
+      "category": "Teknoloji",
+      "headline": "SK hynix, HBM4E belleklerinin seri üretimine başladı",
+      "summary": "Güney Koreli çip üreticisi SK hynix, yeni nesil HBM4E belleklerinin seri üretimine geçti.",
+      "sources": 2
+    },
+    {
+      "category": "Gündem",
+      "headline": "Hudut birlikleri Van’da eksi 20 derecede görev yapıyor",
+      "summary": "Van’da, Türkiye-İran sınırındaki Kurudere Hudut Karakolu’nda görev yapan askerler, sıcaklığın eksi 20 dereceye kadar düştüğü bölgede nöbet tutuyor.",
+      "sources": 2
+    },
+    {
+      "category": "Magazin",
+      "headline": "Halil Ergün, Ali Rıza karakterinin sokaktaki etkisini anlattı",
+      "summary": "Halil Ergün, “Yaprak Dökümü” dizisinde canlandırdığı Ali Rıza karakteri nedeniyle sokakta yürümekte zorlandığını söyledi.",
       "sources": 2
     },
     {
       "category": "Kültür",
-      "headline": "Sultan 2. Selim’in mührü Edirne’de sergileniyor",
-      "summary": "Edirne’de, Sultan 2. Selim’in mührünü taşıyan tarihi eserler ziyaretçilere açıldı.",
+      "headline": "2026'da müzelere 11 bin 300 eser kazandırıldı",
+      "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Türkiye genelinde 2026'da 795 arkeolojik kazı ve araştırma yürütüldüğünü açıkladı.",
       "sources": 2
     },
     {
       "category": "Bilim",
-      "headline": "Hubble, bir gezegenin atmosferinin yıldızına çekildiğini gözledi",
-      "summary": "Hubble Uzay Teleskobu’nu kullanan gökbilimciler, atmosferi uzaya taşınan bir gezegen belirledi.",
-      "sources": 2
+      "headline": "Mıknatıslar belirli metalleri uzaktan çekebilir",
+      "summary": "Mıknatıslar, belirli metalleri temas etmeden çekebilir. Her mıknatısın kuzey ve güney olarak adlandırılan 2 kutbu vardır.",
+      "sources": 1
     },
     {
-      "category": "Dünya",
-      "headline": "İspanya, İsrail’in katılımı nedeniyle 2027 Eurovision’a katılmayacak",
-      "summary": "İspanya, İsrail’in yarışmaya katılması nedeniyle 2027 Eurovision Şarkı Yarışması’nda yer almayacak.",
-      "sources": 2
-    },
-    {
-      "category": "Bilim",
-      "headline": "Curiosity, Mars yüzeyinde en uzun görev rekorunu kırdı",
-      "summary": "NASA’nın Curiosity aracı, Mars yüzeyinde en uzun süre çalışan görev rekorunu kırdı.",
-      "sources": 2
-    },
-    {
-      "category": "Teknoloji",
-      "headline": "GPT-6.3 Astra el yazısını kalem sesinden çözdü",
-      "summary": "OpenAI’ın GPT-6. 3 Astra modeli, el yazısını yalnızca kalemin çıkardığı sesi analiz ederek çözmeyi başardı.",
-      "sources": 2
-    },
-    {
-      "category": "Bilim",
-      "headline": "MoonFall ay görevine hazırlanıyor",
-      "summary": "NASA’nın Jet Propulsion Laboratory’deki MoonFall projesi ilerliyor.",
-      "sources": 2
-    },
-    {
-      "category": "Teknoloji",
-      "headline": "OpenAI, Intel Mac desteğini 15 Ocak 2027’de sonlandıracak",
-      "summary": "OpenAI, ChatGPT masaüstü uygulaması ve Codex için Intel işlemcili Mac desteğini 15 Ocak 2027’de bitirecek.",
-      "sources": 2
+      "category": "Spor",
+      "headline": "Yomif Kejelcha maratonda 2 saat sınırını geçti",
+      "summary": "Maratonda 2 saatin altında koşmak, sporcuların yıllardır peşinde olduğu bir hedefti.",
+      "sources": 1
     }
   ]
 }

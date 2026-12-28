@@ -1,95 +1,95 @@
 {
-  "day": "2026-12-24",
+  "day": "2026-12-28",
   "edition": "es",
   "items": [
     {
-      "category": "Nacional",
-      "headline": "Vox nombra a Carlos Hernández Quero portavoz en el Congreso y a Pepa Millán vicepresidenta primera",
-      "summary": "Vox ha nombrado a Carlos Hernández Quero portavoz en el Congreso, en sustitución de Pepa Millán.",
-      "sources": 3
+      "category": "Salud",
+      "headline": "Sanidad retira cuatro modelos de cigarrillos electrónicos tras cinco posibles intoxicaciones en Logroño",
+      "summary": "Sanidad ha ampliado la alerta y ha retirado cuatro modelos de cigarrillos electrónicos de la marca ROLLZ.",
+      "sources": 2
     },
     {
-      "category": "Economía",
-      "headline": "El PIB español creció un 0,7% en verano, una décima más de lo previsto",
-      "summary": "La economía española creció un 0,7% en el tercer trimestre, una décima más de lo esperado y el mismo ritmo que en el trimestre anterior.",
+      "category": "Deportes",
+      "headline": "El Real Madrid vence al Barcelona por 89-107 y sigue invicto en la ACB",
+      "summary": "El Real Madrid ganó al Barcelona por 89-107 en el Palau Blaugrana.",
       "sources": 2
     },
     {
       "category": "Gente",
-      "headline": "Pilar Rubio y Sergio Ramos convierten a sus hijos en protagonistas del árbol de Navidad",
-      "summary": "Pilar Rubio ha compartido en redes sociales la decoración navideña que ha elegido junto a Sergio Ramos.",
-      "sources": 2
-    },
-    {
-      "category": "Política",
-      "headline": "Felipe VI pronuncia su 13.º mensaje de Nochebuena como rey",
-      "summary": "Felipe VI pronuncia su 13. º mensaje de Nochebuena como monarca.",
-      "sources": 2
-    },
-    {
-      "category": "Cultura",
-      "headline": "Cultura adquiere por 130.000 euros el fondo de Ana María Matute",
-      "summary": "El Ministerio de Cultura ha adquirido por 130. 000 euros materiales de la escritora Ana María Matute.",
+      "headline": "Billie Lourd recuerda a Carrie Fisher 10 años después de su muerte",
+      "summary": "Billie Lourd ha rendido homenaje a su madre, Carrie Fisher, al cumplirse 10 años de su muerte.",
       "sources": 2
     },
     {
       "category": "Economía",
-      "headline": "Sam Altman propone crear una agencia federal para la seguridad de la IA",
-      "summary": "Sam Altman, consejero delegado de OpenAI, ha pedido al Gobierno de Estados Unidos que cree una agencia federal dedicada a la inteligencia artificial.",
+      "headline": "El Supremo exige facturas en papel sin consentimiento expreso",
+      "summary": "El Tribunal Supremo ha ordenado a Telefónica y Yoigo enviar facturas en papel a los clientes que no hayan dado su consentimiento expreso para recibirlas en formato electrónico.",
+      "sources": 2
+    },
+    {
+      "category": "Gente",
+      "headline": "Philippos de Grecia presenta a su hijo, nacido por gestación subrogada",
+      "summary": "Philippos de Grecia, primo de Felipe VI y sobrino de la reina Sofía, ha presentado a su hijo Kimon.",
+      "sources": 2
+    },
+    {
+      "category": "Economía",
+      "headline": "Scope prevé más fusiones de telecos en Europa, pero menos margen en España",
+      "summary": "Scope Ratings prevé nuevas fusiones en el sector de las telecomunicaciones europeo, aunque considera que el margen para operaciones dentro de España es menor que en otros grandes mercados.",
+      "sources": 2
+    },
+    {
+      "category": "Economía",
+      "headline": "Trump permitirá que entre en vigor la ley sobre exportación de chips, pero no la firmará",
+      "summary": "Donald Trump ha anunciado que no firmará la ley que restringe las exportaciones de chips, aunque permitirá que entre en vigor.",
       "sources": 2
     },
     {
       "category": "Deportes",
-      "headline": "Tini Stoessel y Rodrigo de Paul comparten imágenes de su boda",
-      "summary": "Tini Stoessel y Rodrigo de Paul han compartido en redes sociales algunas imágenes de su boda.",
-      "sources": 2
-    },
-    {
-      "category": "Deportes",
-      "headline": "Aday Mara firma su mejor partido en la NBA con 25 puntos",
-      "summary": "Aday Mara firmó su mejor partido en la NBA en la victoria de los Thunder frente a los Pelicans, en Nueva Orleans.",
-      "sources": 2
-    },
-    {
-      "category": "Deportes",
-      "headline": "Roberto, bajo interés de la Premier; los Nuggets vencen a los Lakers y Doncic se lesiona",
-      "summary": "Roberto Fernández ha marcado 10 goles antes de Navidad y el Espanyol afronta la posibilidad de perder a su máximo goleador durante el mercado de invierno, que empieza el 2 de enero.",
-      "sources": 2
-    },
-    {
-      "category": "Internacional",
-      "headline": "Estados Unidos y China prorrogan 6 meses su tregua comercial",
-      "summary": "Estados Unidos y China han acordado prolongar otros 6 meses su tregua comercial.",
+      "headline": "Seguimiento en directo del mercado de fichajes de fútbol",
+      "summary": "El mercado de fichajes de fútbol centra la actualidad del 27 de diciembre de 2026.",
       "sources": 2
     },
     {
       "category": "Nacional",
-      "headline": "Álvarez de Toledo defiende una reforma ambiciosa del Reglamento del Congreso",
-      "summary": "En su estreno como presidenta del Congreso, Álvarez de Toledo ha defendido una reforma ambiciosa del Reglamento de la Cámara.",
+      "headline": "ERC, EH Bildu y BNG crean el grupo Naciones por la Soberanía en el Senado",
+      "summary": "ERC, EH Bildu y BNG han constituido un grupo conjunto en el Senado, que se llamará Naciones por la Soberanía.",
       "sources": 2
     },
     {
       "category": "Nacional",
-      "headline": "Sánchez agradece a las tropas en el exterior su labor en su último mensaje navideño",
-      "summary": "Pedro Sánchez ha agradecido a los militares españoles desplegados en el extranjero su trabajo, en su último mensaje navideño como presidente del Gobierno en funciones.",
+      "headline": "El PP acusa a Sánchez de ocultar información sobre el presupuesto europeo",
+      "summary": "El PP acusa al Gobierno de Pedro Sánchez de ocultar información clave antes de negociar el presupuesto europeo para 2028-2034.",
       "sources": 2
     },
     {
-      "category": "Tecnología",
-      "headline": "Una tostada integral con huevo, opción de desayuno después de los 50",
-      "summary": "A partir de los 50 años, conviene prestar más atención a las proteínas para conservar la masa muscular.",
+      "category": "Nacional",
+      "headline": "Feijóo pide a los partidos que reconsideren no acudir a la ronda del Rey",
+      "summary": "Alberto Núñez Feijóo ha pedido a los grupos parlamentarios que han anunciado que no asistirán a la ronda de contactos del Rey que reconsideren su decisión.",
+      "sources": 2
+    },
+    {
+      "category": "Salud",
+      "headline": "El viento del norte activa avisos en 3 comunidades y superará los 70 km/h en varias zonas",
+      "summary": "Este lunes, el viento de componente norte dejará rachas superiores a 70 kilómetros por hora en Baleares, el Ampurdán y las montañas del nordeste.",
       "sources": 1
     },
     {
       "category": "Ciencia",
-      "headline": "Un experimento en el Ártico añade 50 centímetros de hielo en una parcela",
-      "summary": "En Cambridge Bay, en el territorio canadiense de Nunavut, una empresa prueba una técnica para engrosar el hielo marino.",
+      "headline": "Los delfines mulares reconocen a antiguos compañeros tras 20 años",
+      "summary": "Un experimento indica que los delfines mulares pueden reconocer a antiguos compañeros después de al menos 20 años separados.",
       "sources": 1
     },
     {
-      "category": "Economía",
-      "headline": "Italia exigirá pagar los salarios en cuentas individuales desde julio",
-      "summary": "Italia obligará, desde julio, a ingresar los salarios en una cuenta bancaria de titularidad exclusiva de cada trabajador o trabajadora.",
+      "category": "Ciencia",
+      "headline": "Una combinación genética de las células NK se asocia con mayor supervivencia en cáncer hematológico",
+      "summary": "Un equipo de la Universidad de Murcia, el Hospital Clínico Universitario Virgen de la Arrixaca y el Instituto Murciano de Investigación Biosanitaria Pascual Parrilla ha identificado una combinación genética del sistema inmunitario asociada con una mayor supervivencia en paciente…",
+      "sources": 1
+    },
+    {
+      "category": "Política",
+      "headline": "El Obispillo de Burgos pide al Ayuntamiento favores para los niños",
+      "summary": "Daniel Agüero López, de 9 años, recorrió el 28 de diciembre las calles de Burgos como Obispillo 2026, una tradición navideña vinculada al Día de los Santos Inocentes.",
       "sources": 1
     }
   ]

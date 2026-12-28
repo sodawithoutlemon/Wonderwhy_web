@@ -1,96 +1,96 @@
 {
-  "day": "2026-12-24",
+  "day": "2026-12-28",
   "edition": "de",
   "items": [
     {
-      "category": "Topthemen",
-      "headline": "Schnitzer hält Hausverkauf zur Pflegefinanzierung für zumutbar",
-      "summary": "Die Wirtschaftsweise Monika Schnitzer hält es für zumutbar, im Pflegefall das eigene Haus zu verkaufen, um Pflegekosten zu finanzieren.",
-      "sources": 3
-    },
-    {
-      "category": "Topthemen",
-      "headline": "Steinmeier ruft in seiner Weihnachtsansprache zu Dankbarkeit auf",
-      "summary": "Bundespräsident Frank-Walter Steinmeier hat in seiner letzten Weihnachtsansprache die Bedeutung von Dankbarkeit betont.",
-      "sources": 3
-    },
-    {
       "category": "Leute",
-      "headline": "Weihnachtsfoto von Donald und Melania Trump sorgt für Spott",
-      "summary": "Donald und Melania Trump haben auf Instagram ein Weihnachtsfoto veröffentlicht.",
-      "sources": 2
-    },
-    {
-      "category": "Wirtschaft",
-      "headline": "USA planen LNG-Lieferungen für 45 Milliarden Dollar nach Europa",
-      "summary": "Die USA planen offenbar Flüssiggaslieferungen nach Europa im Wert von 45 Milliarden Dollar.",
-      "sources": 2
-    },
-    {
-      "category": "Leute",
-      "headline": "Haakon sorgte sich vor Mette-Marits Lungentransplantation um ihr Leben",
-      "summary": "König Haakon spricht über die schwere Zeit vor der Lungentransplantation seiner Frau, Königin Mette-Marit.",
+      "headline": "Alexander Klaws nimmt Abschied von Judith Lefeber",
+      "summary": "Alexander Klaws trauert um Judith Lefeber und hat auf Instagram ein altes Foto geteilt.",
       "sources": 2
     },
     {
       "category": "Sport",
-      "headline": "Paco Rassat gewinnt Nachtslalom in Madonna di Campiglio",
-      "summary": "Paco Rassat hat den prestigeträchtigen Nachtslalom in Madonna di Campiglio gewonnen.",
+      "headline": "Darts-WM 2027 läuft in London",
+      "summary": "Die Darts-WM 2027 läuft in London. Von Mitte Dezember bis Anfang Januar treten 128 Spieler im Ally Pally gegeneinander an.",
       "sources": 2
     },
     {
-      "category": "Wissen",
-      "headline": "Mehr als 70 Menschen in der Schweiz wegen Masern in Quarantäne",
-      "summary": "In der Nähe von Basel sind nach Masernfällen mehr als 70 Menschen in Quarantäne, darunter auch Deutsche.",
+      "category": "Leute",
+      "headline": "William Shatner lebte nach „Star Trek“ in einem Truck",
+      "summary": "William Shatner wurde als Captain James T. Kirk in „Star Trek“ berühmt.",
       "sources": 2
     },
     {
       "category": "Sport",
-      "headline": "Darts-WM 2027 läuft mit 128 Spielern in London",
-      "summary": "Die Darts-WM 2027 läuft von Mitte Dezember bis Anfang Januar in London.",
+      "headline": "Emma Aicher scheidet im Riesenslalom von Gosau aus",
+      "summary": "Emma Aicher ist beim Riesenslalom in Gosau ausgeschieden. Deutschlands beste Skirennfahrerin verpasste damit das Ziel und reagierte mit einem Frustschrei.",
       "sources": 2
     },
     {
-      "category": "Gesundheit",
-      "headline": "Kenia erklärt sich nach 42 Tagen ohne neuen Fall für Ebola-frei",
-      "summary": "Kenia gilt nach Angaben des Gesundheitsministeriums offiziell als Ebola-frei.",
+      "category": "Sport",
+      "headline": "Jocher setzt in Bormio ein Zeichen, Odermatt gewinnt die Abfahrt",
+      "summary": "Beim schweren Abfahrtsklassiker in Bormio gelingt Deutschlands Skifahrern ein kleiner Achtungserfolg.",
+      "sources": 2
+    },
+    {
+      "category": "Topthemen",
+      "headline": "Martin Schindler wirft als erster Deutscher einen Neun-Darter bei der Darts-WM",
+      "summary": "Martin Schindler hat bei der Darts-WM als erster Deutscher einen Neun-Darter geworfen.",
+      "sources": 2
+    },
+    {
+      "category": "Topthemen",
+      "headline": "Lufthansa-Kabinenpersonal lehnt Tarifpaket ab",
+      "summary": "Das vereinbarte Tarifpaket für das Kabinenpersonal der Lufthansa ist gescheitert.",
+      "sources": 2
+    },
+    {
+      "category": "Topthemen",
+      "headline": "Patrick Schnieder kennt die Gründe für Merz’ Schritt bis heute nicht",
+      "summary": "Der frühere Verkehrsminister Patrick Schnieder weiß nach eigenen Angaben bis heute nicht, warum Kanzler Friedrich Merz ihn im Sommer aus dem Amt drängen wollte.",
       "sources": 2
     },
     {
       "category": "Kultur",
-      "headline": "Clint Eastwood ist mit 96 Jahren gestorben",
-      "summary": "Clint Eastwood ist im Alter von 96 Jahren gestorben. Der Schauspieler und Regisseur gehörte zu den größten Namen Hollywoods.",
-      "sources": 2
-    },
-    {
-      "category": "Wissen",
-      "headline": "Starship: Erstmals beide Raketenstufen aufgefangen",
-      "summary": "Am 22. Dezember 2026 absolvierte Starship erneut einen Testflug.",
-      "sources": 2
-    },
-    {
-      "category": "Leute",
-      "headline": "Bill Kaulitz erhält nach fünfstündigem Eingriff rund um die Uhr Betreuung",
-      "summary": "Bill Kaulitz hat sich einem fünfstündigen Eingriff bei einem Schönheitschirurgen unterzogen.",
-      "sources": 2
-    },
-    {
-      "category": "Politik",
-      "headline": "FDP-Mitglieder sprechen sich gegen Brandmauer zur AfD aus",
-      "summary": "In einer Mitgliederbefragung der FDP haben sich rund drei Viertel der Teilnehmenden dafür ausgesprochen, die Brandmauer zur AfD in Parlamenten aufzugeben.",
-      "sources": 2
-    },
-    {
-      "category": "Topthemen",
-      "headline": "USA und China verlängern Pause im Zollstreit",
-      "summary": "Die USA und China verlängern ihre Pause im Zoll- und Handelsstreit.",
-      "sources": 2
+      "headline": "Burkhard Spinnen wird 70: Ein privates Paradies als Handlungsort",
+      "summary": "Der Schriftsteller Burkhard Spinnen wird 70 Jahre alt. Er zählt zu den produktivsten Autoren im deutschsprachigen Raum.",
+      "sources": 1
     },
     {
       "category": "Wirtschaft",
-      "headline": "Sam Altman fordert eine US-Behörde zur KI-Regulierung",
-      "summary": "Sam Altman, Chef von OpenAI, spricht sich für eine Behörde aus, die den Entwicklern künstlicher Intelligenz Grenzen setzt.",
-      "sources": 2
+      "headline": "Unternehmen erwarten in mehr Branchen eine höhere Produktion",
+      "summary": "Die Stimmung in der deutschen Wirtschaft bessert sich. Unternehmen aus immer mehr Branchen erwarten für das neue Jahr eine höhere Produktion.",
+      "sources": 1
+    },
+    {
+      "category": "Technik",
+      "headline": "Nothing untersucht nächtlichen Akkuverlust bei Phone 3a und 4a",
+      "summary": "Bei den Nothing-Smartphones Phone 3a und 4a verlieren manche Geräte nachts Akku.",
+      "sources": 1
+    },
+    {
+      "category": "Technik",
+      "headline": "Trump sagt, die USA hätten Kuba angegriffen",
+      "summary": "US-Präsident Donald Trump hat erklärt, die USA hätten Kuba angegriffen.",
+      "sources": 1
+    },
+    {
+      "category": "Leute",
+      "headline": "Video zeigt Hochzeitszeremonie von Kanye West und Bianca Censori",
+      "summary": "Kanye West und Bianca Censori haben kurz vor Weihnachten ihre Hochzeitszeremonie gefeiert.",
+      "sources": 1
+    },
+    {
+      "category": "Kultur",
+      "headline": "Wolfgang Seibel warnt vor Missbrauch der Verwaltung in Sachsen-Anhalt",
+      "summary": "Kann eine AfD-Landesregierung in Sachsen-Anhalt die öffentliche Verwaltung für politische Zwecke einsetzen?",
+      "sources": 1
+    },
+    {
+      "category": "Gesundheit",
+      "headline": "Adenosin verabreicht, Wirkung nicht dokumentiert",
+      "summary": "In einem klinischen Fall wurde Adenosin verabreicht, doch die Wirkung ist nicht dokumentiert.",
+      "sources": 1
     }
   ]
 }
