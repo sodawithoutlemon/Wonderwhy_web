@@ -9,6 +9,12 @@
       "sources": 3
     },
     {
+      "category": "Salud",
+      "headline": "Sanidad alerta del riesgo de sobrecalentamiento en algunos modelos de gafas Meta",
+      "summary": "Sanidad ha alertado del riesgo de lesiones en la piel y sobrecalentamiento asociado a algunos modelos de gafas inteligentes Meta.",
+      "sources": 2
+    },
+    {
       "category": "Economía",
       "headline": "Los peajes de varias autopistas subirán en 2027",
       "summary": "Los peajes de varias autopistas subirán el 1 de enero de 2027.",
@@ -27,6 +33,12 @@
       "sources": 2
     },
     {
+      "category": "Deportes",
+      "headline": "Chicote aclara sus contratos mientras Atresmedia sortea 100.000 euros en las Campanadas",
+      "summary": "Alberto Chicote ha desmentido los rumores sobre una supuesta diferencia salarial con Cristina Pedroche por presentar las Campanadas.",
+      "sources": 2
+    },
+    {
       "category": "Economía",
       "headline": "El empleo público alcanza los 3,7 millones de personas en el tercer trimestre",
       "summary": "El sector público tenía 3. 733.",
@@ -39,21 +51,15 @@
       "sources": 2
     },
     {
-      "category": "Deportes",
-      "headline": "Cristina Pedroche y la evolución de sus vestidos de Nochevieja",
-      "summary": "Cristina Pedroche presenta las campanadas desde 2014 y sus vestidos se han convertido en uno de los grandes focos de la Nochevieja en España.",
-      "sources": 2
-    },
-    {
-      "category": "Salud",
-      "headline": "Sanidad alerta del riesgo de sobrecalentamiento en algunos modelos de gafas Meta",
-      "summary": "Sanidad ha alertado del riesgo de lesiones en la piel y sobrecalentamiento asociado a algunos modelos de gafas inteligentes Meta.",
-      "sources": 2
-    },
-    {
       "category": "Cultura",
       "headline": "Muere Carlos Robles a los 46 años tras caer de un tejado en Toledo",
       "summary": "Carlos Robles, actor y especialista de acción, ha muerto a los 46 años tras caer del tejado de una nave industrial en Toledo.",
+      "sources": 2
+    },
+    {
+      "category": "Deportes",
+      "headline": "Cristina Pedroche y la evolución de sus vestidos de Nochevieja",
+      "summary": "Cristina Pedroche presenta las campanadas desde 2014 y sus vestidos se han convertido en uno de los grandes focos de la Nochevieja en España.",
       "sources": 2
     },
     {
@@ -75,21 +81,15 @@
       "sources": 1
     },
     {
-      "category": "Tecnología",
-      "headline": "Lewandowski recuerda el recibimiento de Gavi en el Barcelona",
-      "summary": "Robert Lewandowski ha recordado cómo fue su llegada al Barcelona tras 12 años en la Bundesliga.",
-      "sources": 1
-    },
-    {
       "category": "Ciencia",
       "headline": "Sanidad pide evitar alimentos de la alerta aunque se cocinen",
       "summary": "El Ministerio de Sanidad y la Agencia Española de Seguridad Alimentaria y Nutrición, AESAN, piden no consumir los alimentos incluidos en una alerta por la posible presencia de semillas de Abrus precatorius.",
       "sources": 1
     },
     {
-      "category": "Política",
-      "headline": "Salvador Bartolozzi y la cabalgata de Reyes que regalaba libros",
-      "summary": "El 5 de enero de 1935, Salvador Bartolozzi, Ramón Gómez de la Serna y Antonio Robles organizaron en Madrid una cabalgata de Reyes que, en lugar de caramelos, repartía libros.",
+      "category": "Ciencia",
+      "headline": "Un campo eléctrico uniformiza una capa clave en módulos de perovskita",
+      "summary": "Un equipo de Nanjing ha aplicado un campo eléctrico mientras extendía una capa de moléculas de pocos nanómetros en la fabricación de módulos de perovskita.",
       "sources": 1
     }
   ]

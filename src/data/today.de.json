@@ -34,12 +34,6 @@
     },
     {
       "category": "Sport",
-      "headline": "Liverpool dreht Rückstand gegen Aston Villa – Wirtz trifft und legt vor",
-      "summary": "Der FC Liverpool hat bei Aston Villa einen Rückstand von 0:2 gedreht und das Spiel gewonnen.",
-      "sources": 2
-    },
-    {
-      "category": "Sport",
       "headline": "Frauen-Qualifikation zur Vierschanzentournee bei Regen und Wind",
       "summary": "Die Frauen setzen die Vierschanzentournee an Silvester in Garmisch-Partenkirchen fort.",
       "sources": 2
@@ -63,6 +57,12 @@
       "sources": 2
     },
     {
+      "category": "Sport",
+      "headline": "Anna-Fay Scharfenberg holt deutschen Podestplatz bei der Vierschanzentournee",
+      "summary": "Anna-Fay Scharfenberg hat Deutschland den ersten Podestplatz bei der Vierschanzentournee der Frauen beschert.",
+      "sources": 2
+    },
+    {
       "category": "Politik",
       "headline": "Siegmund bittet in erster Neujahrsansprache um eine faire Chance",
       "summary": "Sachsen-Anhalts Ministerpräsident Siegmund von der AfD hat seine erste Neujahrsansprache gehalten.",
@@ -82,8 +82,8 @@
     },
     {
       "category": "Topthemen",
-      "headline": "Nick Park wird für seine Arbeit zum Ritter geschlagen",
-      "summary": "Nick Park, der Schöpfer von „Wallace & Gromit“, soll zum Ritter geschlagen werden.",
+      "headline": "Tankrabatt endet nach langen Schlangen an Tankstellen",
+      "summary": "Zum Jahreswechsel endet der Tankrabatt. Viele Autofahrer haben den Silvestertag genutzt, um noch einmal vollzutanken.",
       "sources": 2
     },
     {

@@ -4,6 +4,12 @@
   "items": [
     {
       "category": "Ekonomi",
+      "headline": "TCMB rezervleri 146,4 milyar dolara yükseldi",
+      "summary": "Türkiye Cumhuriyet Merkez Bankasının toplam rezervleri, 25 Aralık haftasında 3 milyar 182 milyon dolar arttı.",
+      "sources": 4
+    },
+    {
+      "category": "Ekonomi",
       "headline": "Olpak, Türkiye’nin Made in EU düzenlemesine alınmasını istedi",
       "summary": "DEİK Başkanı Nail Olpak, Türkiye’nin Made in EU düzenlemesi kapsamına müzakereler yoluyla alınmasını öncelikli hedef olarak açıkladı.",
       "sources": 4
@@ -22,14 +28,8 @@
     },
     {
       "category": "Ekonomi",
-      "headline": "Türkiye, 2027'de enerji üretimini artırmayı planlıyor",
-      "summary": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin enerjide 2026 yılı değerlendirmesini ve 2027 hedeflerini paylaştı.",
-      "sources": 3
-    },
-    {
-      "category": "Ekonomi",
-      "headline": "Türkiye ile Ukrayna arasında serbest ticaret anlaşması yürürlüğe girdi",
-      "summary": "Türkiye ile Ukrayna arasındaki Serbest Ticaret Anlaşması, 1 Ekim itibarıyla yürürlüğe girdi.",
+      "headline": "Genel KDV uygulamalarının esasları yeniden düzenlendi",
+      "summary": "Hazine ve Maliye Bakanlığı Gelir İdaresi Başkanlığı, genel katma değer vergisi uygulamalarının esaslarını yeniden düzenledi.",
       "sources": 3
     },
     {
@@ -37,12 +37,6 @@
       "headline": "Şükran Doğan AYM üyeliğine seçildi",
       "summary": "Danıştay Üyesi Şükran Doğan, Anayasa Mahkemesi üyeliğine seçildi.",
       "sources": 3
-    },
-    {
-      "category": "Teknoloji",
-      "headline": "Huawei Nova 17, 12.100 mAh bataryayla geliyor",
-      "summary": "Huawei’nin yeni Nova telefonunda 12. 100 mAh kapasiteli batarya bulunacak.",
-      "sources": 2
     },
     {
       "category": "Spor",
@@ -57,9 +51,21 @@
       "sources": 2
     },
     {
+      "category": "Teknoloji",
+      "headline": "Epic Games Store’da yılbaşı ücretsiz oyunu erişime açıldı",
+      "summary": "Epic Games Store, yılbaşı dönemindeki ücretsiz oyun kampanyasını sürdürüyor.",
+      "sources": 2
+    },
+    {
       "category": "Bilim",
       "headline": "BiGG Yatırım Programı'nda 103 girişimciye Mükemmeliyet Mührü verildi",
       "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, TÜBİTAK BiGG Yatırım Programı'nın 2026 yılı ikinci çağrısının sonucunu açıkladı.",
+      "sources": 2
+    },
+    {
+      "category": "Teknoloji",
+      "headline": "2027'de yurt dışı çıkış harcı 1.590 TL oldu",
+      "summary": "2027'de uygulanacak yeni vergi ve harç tarifesi Resmi Gazete'de yayımlandı.",
       "sources": 2
     },
     {
@@ -75,21 +81,15 @@
       "sources": 2
     },
     {
+      "category": "Gündem",
+      "headline": "Gabar’da günlük petrol üretimi 86 bin 600 varili aştı",
+      "summary": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar’daki günlük petrol üretiminin 86 bin 600 varili aştığını açıkladı.",
+      "sources": 2
+    },
+    {
       "category": "Magazin",
       "headline": "Fahriye Evcen’in aile pozu sosyal medyada gündem oldu",
       "summary": "Oyuncu Fahriye Evcen, eşi Burak Özçivit ve çocuklarıyla birlikte bir aile pozu paylaştı.",
-      "sources": 2
-    },
-    {
-      "category": "Gündem",
-      "headline": "KAAN P1 ikinci uçuşunu yaptı",
-      "summary": "Türkiye’nin milli muharip uçağı KAAN’ın P1 prototipi ikinci uçuşunu gerçekleştirdi.",
-      "sources": 2
-    },
-    {
-      "category": "Teknoloji",
-      "headline": "iOS 28 için 3 yenilik iddiası gündemde",
-      "summary": "iOS 28 ile iPhone’lara 3 yenilik gelebileceği konuşuluyor. Haziranda tanıtılması beklenen sürümde yeni bir çoklu görev sistemi, yenilenmiş bildirimler ve kendi başına iş yapabilen Siri bulunabileceği öne sürülüyor.",
       "sources": 2
     }
   ]

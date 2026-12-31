@@ -4,6 +4,12 @@
   "items": [
     {
       "category": "Entertainment",
+      "headline": "Caroline Thompson, screenwriter of ‘Edward Scissorhands,’ dies at 70",
+      "summary": "Screenwriter Caroline Thompson died of ALS on Dec. 29 at her ranch in Santa Ynez, California.",
+      "sources": 3
+    },
+    {
+      "category": "Entertainment",
       "headline": "India denies certification to Robert Eggers’ “Werwulf”",
       "summary": "India’s Central Board of Film Certification has denied a certificate to Robert Eggers’ horror film “Werwulf,” blocking its planned Jan.",
       "sources": 2
@@ -34,20 +40,26 @@
     },
     {
       "category": "National",
+      "headline": "Trump signs law barring Chinese vehicles from U.S. for at least 15 years",
+      "summary": "President Donald Trump has signed a bill into law that bars Chinese vehicles from the United States for at least 15 years.",
+      "sources": 2
+    },
+    {
+      "category": "Politics",
+      "headline": "50% U.S. tariffs on Canadian autos and steel set for Jan. 1",
+      "summary": "New U. S.",
+      "sources": 2
+    },
+    {
+      "category": "Entertainment",
+      "headline": "Actor Peter Walker, known as the Marlboro Man, dies at 99",
+      "summary": "Peter Walker, an actor and model known as the Marlboro Man, has died at 99.",
+      "sources": 2
+    },
+    {
+      "category": "National",
       "headline": "Trump signs order banning U.S. money transfers to Somalia",
       "summary": "President Donald Trump signed an executive order on Wednesday banning money transfers from the United States to Somalia.",
-      "sources": 2
-    },
-    {
-      "category": "Entertainment",
-      "headline": "Woody Allen rejects claim he married his daughter",
-      "summary": "Woody Allen has rejected the claim that he married his daughter.",
-      "sources": 2
-    },
-    {
-      "category": "Entertainment",
-      "headline": "Margaret Cho says producer offered her $1 million for sex",
-      "summary": "Comedian Margaret Cho says a very famous producer once offered her $1 million to have sex.",
       "sources": 2
     },
     {
@@ -57,39 +69,27 @@
       "sources": 2
     },
     {
+      "category": "Health",
+      "headline": "Brain cooling shows mixed results in stroke trials",
+      "summary": "Clinical trials of brain cooling during stroke treatment have shown mixed results.",
+      "sources": 1
+    },
+    {
+      "category": "Business",
+      "headline": "U.S. jobless claims hit a 57-year low by one measure",
+      "summary": "A measure of U. S.",
+      "sources": 1
+    },
+    {
       "category": "Business",
       "headline": "MarketWatch invites readers to join its 2027 Money Challenge",
       "summary": "MarketWatch is inviting people to join its Money Challenge for 2027.",
       "sources": 1
     },
     {
-      "category": "Business",
-      "headline": "Walmart worker’s letter was the year’s most popular Moneyist story",
-      "summary": "MarketWatch’s most popular Moneyist letter of the year came from a Walmart worker in his 70s.",
-      "sources": 1
-    },
-    {
-      "category": "Science",
-      "headline": "New model tracks deep grooves in freezing alloys",
-      "summary": "When a molten alloy freezes, the boundary between solid and liquid can break into rows of tiny fingers.",
-      "sources": 1
-    },
-    {
-      "category": "Health",
-      "headline": "AI scans medical records to find where breast cancer has spread",
-      "summary": "An artificial intelligence system is being used to scan medical records for signs of where breast cancer has spread.",
-      "sources": 1
-    },
-    {
-      "category": "Culture",
-      "headline": "NPR Arts recommends 12 picture books for winter break",
-      "summary": "NPR Arts has selected 12 picture books for families looking to keep children occupied during winter break.",
-      "sources": 1
-    },
-    {
-      "category": "Politics",
-      "headline": "CIA assessed Cuban-made drones could not reach the United States",
-      "summary": "The CIA assessed that drones made in Cuba were not capable of reaching the United States.",
+      "category": "Technology",
+      "headline": "AI may be developing unfamiliar mathematical ideas",
+      "summary": "Artificial intelligence may be coming up with ideas of its own, including a strange new kind of math.",
       "sources": 1
     }
   ]
