@@ -1,95 +1,95 @@
 {
-  "day": "2026-12-28",
+  "day": "2026-12-31",
   "edition": "es",
   "items": [
     {
-      "category": "Salud",
-      "headline": "Sanidad retira cuatro modelos de cigarrillos electrónicos tras cinco posibles intoxicaciones en Logroño",
-      "summary": "Sanidad ha ampliado la alerta y ha retirado cuatro modelos de cigarrillos electrónicos de la marca ROLLZ.",
-      "sources": 2
-    },
-    {
-      "category": "Deportes",
-      "headline": "El Real Madrid vence al Barcelona por 89-107 y sigue invicto en la ACB",
-      "summary": "El Real Madrid ganó al Barcelona por 89-107 en el Palau Blaugrana.",
-      "sources": 2
-    },
-    {
-      "category": "Gente",
-      "headline": "Billie Lourd recuerda a Carrie Fisher 10 años después de su muerte",
-      "summary": "Billie Lourd ha rendido homenaje a su madre, Carrie Fisher, al cumplirse 10 años de su muerte.",
-      "sources": 2
+      "category": "Cultura",
+      "headline": "La bola negra ya es la segunda película española más taquillera de la historia",
+      "summary": "La bola negra, dirigida por Javier Calvo y Javier Ambrossi, ha superado a Lo imposible y ocupa el segundo puesto entre las películas españolas más taquilleras en España.",
+      "sources": 3
     },
     {
       "category": "Economía",
-      "headline": "El Supremo exige facturas en papel sin consentimiento expreso",
-      "summary": "El Tribunal Supremo ha ordenado a Telefónica y Yoigo enviar facturas en papel a los clientes que no hayan dado su consentimiento expreso para recibirlas en formato electrónico.",
-      "sources": 2
-    },
-    {
-      "category": "Gente",
-      "headline": "Philippos de Grecia presenta a su hijo, nacido por gestación subrogada",
-      "summary": "Philippos de Grecia, primo de Felipe VI y sobrino de la reina Sofía, ha presentado a su hijo Kimon.",
-      "sources": 2
-    },
-    {
-      "category": "Economía",
-      "headline": "Scope prevé más fusiones de telecos en Europa, pero menos margen en España",
-      "summary": "Scope Ratings prevé nuevas fusiones en el sector de las telecomunicaciones europeo, aunque considera que el margen para operaciones dentro de España es menor que en otros grandes mercados.",
-      "sources": 2
-    },
-    {
-      "category": "Economía",
-      "headline": "Trump permitirá que entre en vigor la ley sobre exportación de chips, pero no la firmará",
-      "summary": "Donald Trump ha anunciado que no firmará la ley que restringe las exportaciones de chips, aunque permitirá que entre en vigor.",
-      "sources": 2
-    },
-    {
-      "category": "Deportes",
-      "headline": "Seguimiento en directo del mercado de fichajes de fútbol",
-      "summary": "El mercado de fichajes de fútbol centra la actualidad del 27 de diciembre de 2026.",
-      "sources": 2
-    },
-    {
-      "category": "Nacional",
-      "headline": "ERC, EH Bildu y BNG crean el grupo Naciones por la Soberanía en el Senado",
-      "summary": "ERC, EH Bildu y BNG han constituido un grupo conjunto en el Senado, que se llamará Naciones por la Soberanía.",
-      "sources": 2
-    },
-    {
-      "category": "Nacional",
-      "headline": "El PP acusa a Sánchez de ocultar información sobre el presupuesto europeo",
-      "summary": "El PP acusa al Gobierno de Pedro Sánchez de ocultar información clave antes de negociar el presupuesto europeo para 2028-2034.",
-      "sources": 2
-    },
-    {
-      "category": "Nacional",
-      "headline": "Feijóo pide a los partidos que reconsideren no acudir a la ronda del Rey",
-      "summary": "Alberto Núñez Feijóo ha pedido a los grupos parlamentarios que han anunciado que no asistirán a la ronda de contactos del Rey que reconsideren su decisión.",
+      "headline": "Los peajes de varias autopistas subirán en 2027",
+      "summary": "Los peajes de varias autopistas subirán el 1 de enero de 2027.",
       "sources": 2
     },
     {
       "category": "Salud",
-      "headline": "El viento del norte activa avisos en 3 comunidades y superará los 70 km/h en varias zonas",
-      "summary": "Este lunes, el viento de componente norte dejará rachas superiores a 70 kilómetros por hora en Baleares, el Ampurdán y las montañas del nordeste.",
+      "headline": "Consumo amplía a 20 marcas la alerta por semillas tóxicas en sazonadores",
+      "summary": "Consumo ha ampliado la alerta por la presencia de semillas tóxicas en sazonadores con pimientas, que afecta ya a 20 marcas.",
+      "sources": 2
+    },
+    {
+      "category": "Deportes",
+      "headline": "Hallan sin vida a Diógenes Vinicius, portero del Santos",
+      "summary": "Diógenes Vinicius, portero del Santos y compañero de Neymar, ha sido encontrado sin vida tras un accidente náutico.",
+      "sources": 2
+    },
+    {
+      "category": "Economía",
+      "headline": "El empleo público alcanza los 3,7 millones de personas en el tercer trimestre",
+      "summary": "El sector público tenía 3. 733.",
+      "sources": 2
+    },
+    {
+      "category": "Gente",
+      "headline": "Lara Álvarez y Francisco Cacho rompen su relación",
+      "summary": "Lara Álvarez y Francisco Cacho han roto su relación. La presentadora y el meteorólogo habían llamado la atención como pareja sorpresa del otoño, pero la ruptura llega en invierno.",
+      "sources": 2
+    },
+    {
+      "category": "Deportes",
+      "headline": "Cristina Pedroche y la evolución de sus vestidos de Nochevieja",
+      "summary": "Cristina Pedroche presenta las campanadas desde 2014 y sus vestidos se han convertido en uno de los grandes focos de la Nochevieja en España.",
+      "sources": 2
+    },
+    {
+      "category": "Salud",
+      "headline": "Sanidad alerta del riesgo de sobrecalentamiento en algunos modelos de gafas Meta",
+      "summary": "Sanidad ha alertado del riesgo de lesiones en la piel y sobrecalentamiento asociado a algunos modelos de gafas inteligentes Meta.",
+      "sources": 2
+    },
+    {
+      "category": "Cultura",
+      "headline": "Muere Carlos Robles a los 46 años tras caer de un tejado en Toledo",
+      "summary": "Carlos Robles, actor y especialista de acción, ha muerto a los 46 años tras caer del tejado de una nave industrial en Toledo.",
+      "sources": 2
+    },
+    {
+      "category": "Política",
+      "headline": "Qué supermercados abren en Granada el 1 de enero",
+      "summary": "El 1 de enero, la mayoría de los comercios de Granada permanecerá cerrada por ser festivo.",
+      "sources": 2
+    },
+    {
+      "category": "Internacional",
+      "headline": "Netanyahu sigue en la residencia oficial destinada a Eisenkot",
+      "summary": "Gadi Eisenkot, líder de la oposición israelí, vive en una vivienda provisional mientras Benjamin Netanyahu permanece en la residencia oficial de Jerusalén.",
+      "sources": 2
+    },
+    {
+      "category": "Política",
+      "headline": "Daniel Fontanals cifra en 3.500 o 4.000 euros los ingresos con una jornada normal",
+      "summary": "Daniel Fontanals, detective privado, calcula que con una jornada normal se pueden ingresar entre 3.",
+      "sources": 1
+    },
+    {
+      "category": "Tecnología",
+      "headline": "Lewandowski recuerda el recibimiento de Gavi en el Barcelona",
+      "summary": "Robert Lewandowski ha recordado cómo fue su llegada al Barcelona tras 12 años en la Bundesliga.",
       "sources": 1
     },
     {
       "category": "Ciencia",
-      "headline": "Los delfines mulares reconocen a antiguos compañeros tras 20 años",
-      "summary": "Un experimento indica que los delfines mulares pueden reconocer a antiguos compañeros después de al menos 20 años separados.",
-      "sources": 1
-    },
-    {
-      "category": "Ciencia",
-      "headline": "Una combinación genética de las células NK se asocia con mayor supervivencia en cáncer hematológico",
-      "summary": "Un equipo de la Universidad de Murcia, el Hospital Clínico Universitario Virgen de la Arrixaca y el Instituto Murciano de Investigación Biosanitaria Pascual Parrilla ha identificado una combinación genética del sistema inmunitario asociada con una mayor supervivencia en paciente…",
+      "headline": "Sanidad pide evitar alimentos de la alerta aunque se cocinen",
+      "summary": "El Ministerio de Sanidad y la Agencia Española de Seguridad Alimentaria y Nutrición, AESAN, piden no consumir los alimentos incluidos en una alerta por la posible presencia de semillas de Abrus precatorius.",
       "sources": 1
     },
     {
       "category": "Política",
-      "headline": "El Obispillo de Burgos pide al Ayuntamiento favores para los niños",
-      "summary": "Daniel Agüero López, de 9 años, recorrió el 28 de diciembre las calles de Burgos como Obispillo 2026, una tradición navideña vinculada al Día de los Santos Inocentes.",
+      "headline": "Salvador Bartolozzi y la cabalgata de Reyes que regalaba libros",
+      "summary": "El 5 de enero de 1935, Salvador Bartolozzi, Ramón Gómez de la Serna y Antonio Robles organizaron en Madrid una cabalgata de Reyes que, en lugar de caramelos, repartía libros.",
       "sources": 1
     }
   ]

@@ -1,95 +1,95 @@
 {
-  "day": "2026-12-28",
+  "day": "2026-12-31",
   "edition": "en",
   "items": [
     {
-      "category": "Sports",
-      "headline": "Lions host Giants in Week 16 Monday night game",
-      "summary": "The Detroit Lions are set to face the New York Giants in an NFL Week 16 game on Monday Night Football.",
-      "sources": 2
-    },
-    {
-      "category": "Sports",
-      "headline": "Tom English reviews a dramatic year in Scottish football",
-      "summary": "BBC Scotland chief sports writer Tom English presents an A-to-Z guide to Scottish football in 2026.",
+      "category": "Entertainment",
+      "headline": "India denies certification to Robert Eggers’ “Werwulf”",
+      "summary": "India’s Central Board of Film Certification has denied a certificate to Robert Eggers’ horror film “Werwulf,” blocking its planned Jan.",
       "sources": 2
     },
     {
       "category": "Sports",
-      "headline": "Giants-Lions matchup draws Monday night betting picks",
-      "summary": "New York and Detroit meet in a Week 16 Monday Night Football matchup, and betting previews are focused on player props and wagers tied to the game.",
-      "sources": 2
-    },
-    {
-      "category": "Entertainment",
-      "headline": "Bing Crosby’s ‘Ultimate Christmas’ tops the Billboard 200",
-      "summary": "Bing Crosby has reached No. 1 on the Billboard 200 with “Ultimate Christmas.",
-      "sources": 2
-    },
-    {
-      "category": "Entertainment",
-      "headline": "Billie Lourd reflects on grief 10 years after Carrie Fisher’s death",
-      "summary": "Billie Lourd marked the 10th anniversary of her mother Carrie Fisher’s death with a tribute.",
-      "sources": 2
-    },
-    {
-      "category": "Entertainment",
-      "headline": "Kit Harington says he has his own feelings about the J.K. Rowling controversy",
-      "summary": "Kit Harington says he has his own feelings about J. K.",
+      "headline": "Panel says Manchester United penalty at Arsenal was incorrect",
+      "summary": "Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on December 2.",
       "sources": 2
     },
     {
       "category": "National",
-      "headline": "Trump says he will let chip export control bill become law without signing it",
-      "summary": "President Donald Trump said Sunday he would not sign a bill creating new controls on chip exports, but would allow it to become law.",
+      "headline": "Ocmulgee Mounds becomes Georgia's first national park",
+      "summary": "The Ocmulgee Mounds in Macon, central Georgia, have become the state's first national park.",
+      "sources": 2
+    },
+    {
+      "category": "Sports",
+      "headline": "Max Dowman signs first professional contract with Arsenal",
+      "summary": "Max Dowman has signed his first professional contract with Arsenal.",
+      "sources": 2
+    },
+    {
+      "category": "Sports",
+      "headline": "BBC Scotland looks back at its most-read sports stories of 2026",
+      "summary": "As 2026 comes to a close, BBC Scotland is looking back at the Scottish sports stories that drew the most readers during the year.",
+      "sources": 2
+    },
+    {
+      "category": "National",
+      "headline": "Trump signs order banning U.S. money transfers to Somalia",
+      "summary": "President Donald Trump signed an executive order on Wednesday banning money transfers from the United States to Somalia.",
+      "sources": 2
+    },
+    {
+      "category": "Entertainment",
+      "headline": "Woody Allen rejects claim he married his daughter",
+      "summary": "Woody Allen has rejected the claim that he married his daughter.",
+      "sources": 2
+    },
+    {
+      "category": "Entertainment",
+      "headline": "Margaret Cho says producer offered her $1 million for sex",
+      "summary": "Comedian Margaret Cho says a very famous producer once offered her $1 million to have sex.",
       "sources": 2
     },
     {
       "category": "Business",
-      "headline": "Parents plan to sell $850,000 house to broke son at a discount",
-      "summary": "A person says their brother is broke, and their parents plan to sell him their $850,000 house at a discount.",
-      "sources": 1
+      "headline": "Retailers adjust hours as Wall Street takes a holiday weekend",
+      "summary": "Many major retailers and grocery chains will be open on New Year’s Eve, though some will close early.",
+      "sources": 2
     },
     {
-      "category": "Technology",
-      "headline": "AI enters the world of mathematics in 2026",
-      "summary": "In 2026, artificial intelligence turned its attention to mathematicians, bringing a familiar question into a new field: Is anyone safe from AI?",
-      "sources": 1
-    },
-    {
-      "category": "Culture",
-      "headline": "Murray Hill charts his own course in “Showbiz!”",
-      "summary": "Murray Hill says he is showing up as his full, authentic self in “Showbiz!",
-      "sources": 1
-    },
-    {
-      "category": "Technology",
-      "headline": "Older Samsung Galaxy phones can serve new purposes",
-      "summary": "An older Samsung Galaxy phone may still be useful, even if you no longer rely on it as your main device.",
-      "sources": 1
-    },
-    {
-      "category": "Science",
-      "headline": "Membrane lipid helps a GABA receptor respond faster",
-      "summary": "Researchers from the University of Osaka and their collaborators found that a lipid in the cell membrane helps a type of GABAA receptor respond rapidly to GABA.",
+      "category": "Business",
+      "headline": "MarketWatch invites readers to join its 2027 Money Challenge",
+      "summary": "MarketWatch is inviting people to join its Money Challenge for 2027.",
       "sources": 1
     },
     {
       "category": "Business",
-      "headline": "Woman weighs leaving work to care for future grandchild",
-      "summary": "A woman is considering whether to leave her job to care for a future grandchild.",
-      "sources": 1
-    },
-    {
-      "category": "Culture",
-      "headline": "Lucas Schaefer’s debut novel follows a missing teenager in Austin",
-      "summary": "Lucas Schaefer’s debut novel, The Slip, centers on Nathaniel Rothstein, a 16-year-old who disappears in Austin in 1998.",
+      "headline": "Walmart worker’s letter was the year’s most popular Moneyist story",
+      "summary": "MarketWatch’s most popular Moneyist letter of the year came from a Walmart worker in his 70s.",
       "sources": 1
     },
     {
       "category": "Science",
-      "headline": "Straw offers clues to when China’s Library Cave was sealed",
-      "summary": "Bits of straw are helping researchers determine when the Library Cave in northwestern China was sealed.",
+      "headline": "New model tracks deep grooves in freezing alloys",
+      "summary": "When a molten alloy freezes, the boundary between solid and liquid can break into rows of tiny fingers.",
+      "sources": 1
+    },
+    {
+      "category": "Health",
+      "headline": "AI scans medical records to find where breast cancer has spread",
+      "summary": "An artificial intelligence system is being used to scan medical records for signs of where breast cancer has spread.",
+      "sources": 1
+    },
+    {
+      "category": "Culture",
+      "headline": "NPR Arts recommends 12 picture books for winter break",
+      "summary": "NPR Arts has selected 12 picture books for families looking to keep children occupied during winter break.",
+      "sources": 1
+    },
+    {
+      "category": "Politics",
+      "headline": "CIA assessed Cuban-made drones could not reach the United States",
+      "summary": "The CIA assessed that drones made in Cuba were not capable of reaching the United States.",
       "sources": 1
     }
   ]

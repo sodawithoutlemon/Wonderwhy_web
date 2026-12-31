@@ -1,95 +1,95 @@
 {
-  "day": "2026-12-28",
+  "day": "2026-12-31",
   "edition": "de",
   "items": [
     {
-      "category": "Leute",
-      "headline": "Alexander Klaws nimmt Abschied von Judith Lefeber",
-      "summary": "Alexander Klaws trauert um Judith Lefeber und hat auf Instagram ein altes Foto geteilt.",
-      "sources": 2
-    },
-    {
-      "category": "Sport",
-      "headline": "Darts-WM 2027 läuft in London",
-      "summary": "Die Darts-WM 2027 läuft in London. Von Mitte Dezember bis Anfang Januar treten 128 Spieler im Ally Pally gegeneinander an.",
-      "sources": 2
-    },
-    {
-      "category": "Leute",
-      "headline": "William Shatner lebte nach „Star Trek“ in einem Truck",
-      "summary": "William Shatner wurde als Captain James T. Kirk in „Star Trek“ berühmt.",
-      "sources": 2
-    },
-    {
-      "category": "Sport",
-      "headline": "Emma Aicher scheidet im Riesenslalom von Gosau aus",
-      "summary": "Emma Aicher ist beim Riesenslalom in Gosau ausgeschieden. Deutschlands beste Skirennfahrerin verpasste damit das Ziel und reagierte mit einem Frustschrei.",
-      "sources": 2
-    },
-    {
-      "category": "Sport",
-      "headline": "Jocher setzt in Bormio ein Zeichen, Odermatt gewinnt die Abfahrt",
-      "summary": "Beim schweren Abfahrtsklassiker in Bormio gelingt Deutschlands Skifahrern ein kleiner Achtungserfolg.",
-      "sources": 2
-    },
-    {
-      "category": "Topthemen",
-      "headline": "Martin Schindler wirft als erster Deutscher einen Neun-Darter bei der Darts-WM",
-      "summary": "Martin Schindler hat bei der Darts-WM als erster Deutscher einen Neun-Darter geworfen.",
-      "sources": 2
-    },
-    {
-      "category": "Topthemen",
-      "headline": "Lufthansa-Kabinenpersonal lehnt Tarifpaket ab",
-      "summary": "Das vereinbarte Tarifpaket für das Kabinenpersonal der Lufthansa ist gescheitert.",
-      "sources": 2
-    },
-    {
-      "category": "Topthemen",
-      "headline": "Patrick Schnieder kennt die Gründe für Merz’ Schritt bis heute nicht",
-      "summary": "Der frühere Verkehrsminister Patrick Schnieder weiß nach eigenen Angaben bis heute nicht, warum Kanzler Friedrich Merz ihn im Sommer aus dem Amt drängen wollte.",
-      "sources": 2
-    },
-    {
-      "category": "Kultur",
-      "headline": "Burkhard Spinnen wird 70: Ein privates Paradies als Handlungsort",
-      "summary": "Der Schriftsteller Burkhard Spinnen wird 70 Jahre alt. Er zählt zu den produktivsten Autoren im deutschsprachigen Raum.",
-      "sources": 1
+      "category": "Technik",
+      "headline": "SpaceX plant Lunarlink mit 605 Satelliten für den Mond",
+      "summary": "SpaceX plant ein Satellitennetz namens Lunarlink, das den Mond mit Internet versorgen soll.",
+      "sources": 3
     },
     {
       "category": "Wirtschaft",
-      "headline": "Unternehmen erwarten in mehr Branchen eine höhere Produktion",
-      "summary": "Die Stimmung in der deutschen Wirtschaft bessert sich. Unternehmen aus immer mehr Branchen erwarten für das neue Jahr eine höhere Produktion.",
-      "sources": 1
+      "headline": "Verband erwartet höhere Spritpreise zum Jahreswechsel",
+      "summary": "Zum Jahreswechsel dürften Benzin und Diesel deutlich teurer werden.",
+      "sources": 2
     },
     {
-      "category": "Technik",
-      "headline": "Nothing untersucht nächtlichen Akkuverlust bei Phone 3a und 4a",
-      "summary": "Bei den Nothing-Smartphones Phone 3a und 4a verlieren manche Geräte nachts Akku.",
-      "sources": 1
-    },
-    {
-      "category": "Technik",
-      "headline": "Trump sagt, die USA hätten Kuba angegriffen",
-      "summary": "US-Präsident Donald Trump hat erklärt, die USA hätten Kuba angegriffen.",
-      "sources": 1
+      "category": "Sport",
+      "headline": "Darts-WM 2027: 128 Spieler treten in London an",
+      "summary": "Die Darts-WM 2027 läuft in London. 128 Spieler treten von Mitte Dezember bis Anfang Januar im Ally Pally an.",
+      "sources": 2
     },
     {
       "category": "Leute",
-      "headline": "Video zeigt Hochzeitszeremonie von Kanye West und Bianca Censori",
-      "summary": "Kanye West und Bianca Censori haben kurz vor Weihnachten ihre Hochzeitszeremonie gefeiert.",
-      "sources": 1
+      "headline": "Evelyn Burdecki bei Unfall in Istanbul verletzt",
+      "summary": "Evelyn Burdecki ist bei einem schweren Autounfall in Istanbul verletzt worden.",
+      "sources": 2
     },
     {
       "category": "Kultur",
-      "headline": "Wolfgang Seibel warnt vor Missbrauch der Verwaltung in Sachsen-Anhalt",
-      "summary": "Kann eine AfD-Landesregierung in Sachsen-Anhalt die öffentliche Verwaltung für politische Zwecke einsetzen?",
-      "sources": 1
+      "headline": "Harry-Potter-Serie startet bei HBO mit Rekordzahlen",
+      "summary": "Die neue „Harry Potter“-Serie hat bei HBO einen Rekordstart hingelegt.",
+      "sources": 2
     },
     {
-      "category": "Gesundheit",
-      "headline": "Adenosin verabreicht, Wirkung nicht dokumentiert",
-      "summary": "In einem klinischen Fall wurde Adenosin verabreicht, doch die Wirkung ist nicht dokumentiert.",
+      "category": "Sport",
+      "headline": "Liverpool dreht Rückstand gegen Aston Villa – Wirtz trifft und legt vor",
+      "summary": "Der FC Liverpool hat bei Aston Villa einen Rückstand von 0:2 gedreht und das Spiel gewonnen.",
+      "sources": 2
+    },
+    {
+      "category": "Sport",
+      "headline": "Frauen-Qualifikation zur Vierschanzentournee bei Regen und Wind",
+      "summary": "Die Frauen setzen die Vierschanzentournee an Silvester in Garmisch-Partenkirchen fort.",
+      "sources": 2
+    },
+    {
+      "category": "Wirtschaft",
+      "headline": "Trump verhängt Zölle auf Kupfer, Preise steigen deutlich",
+      "summary": "Donald Trump hat Zölle auf Kupfer verhängt. Ab Januar 2027 sollen zunächst 15 Prozent fällig werden.",
+      "sources": 2
+    },
+    {
+      "category": "Leute",
+      "headline": "Susanne Holst verabschiedet sich von der „Tagesschau“",
+      "summary": "Susanne Holst moderiert nicht mehr die „Tagesschau“ am Nachmittag.",
+      "sources": 2
+    },
+    {
+      "category": "Leute",
+      "headline": "Maria Furtwängler schätzt Freundschaften zu Frauen besonders",
+      "summary": "Maria Furtwängler hält Freundschaften zwischen Frauen für besonders beständig.",
+      "sources": 2
+    },
+    {
+      "category": "Politik",
+      "headline": "Siegmund bittet in erster Neujahrsansprache um eine faire Chance",
+      "summary": "Sachsen-Anhalts Ministerpräsident Siegmund von der AfD hat seine erste Neujahrsansprache gehalten.",
+      "sources": 2
+    },
+    {
+      "category": "Topthemen",
+      "headline": "Zverev verliert beim Six Kings Slam zweimal gegen Topspieler",
+      "summary": "Alexander Zverev hat beim Six Kings Slam zwei Niederlagen gegen Topspieler kassiert.",
+      "sources": 2
+    },
+    {
+      "category": "Topthemen",
+      "headline": "Merz wirbt in Neujahrsansprache für Geduld bei Reformen",
+      "summary": "Bundeskanzler Friedrich Merz hat in seiner Neujahrsansprache um Verständnis für schrittweise Reformen gebeten.",
+      "sources": 2
+    },
+    {
+      "category": "Topthemen",
+      "headline": "Nick Park wird für seine Arbeit zum Ritter geschlagen",
+      "summary": "Nick Park, der Schöpfer von „Wallace & Gromit“, soll zum Ritter geschlagen werden.",
+      "sources": 2
+    },
+    {
+      "category": "International",
+      "headline": "9 Kultur-Highlights prägen das Jahr 2027",
+      "summary": "2027 wird ein besonderes Jahr für Kulturfans. Im Mittelpunkt stehen Jubiläen und Veranstaltungen rund um Beethoven und David Bowie.",
       "sources": 1
     }
   ]

@@ -1,96 +1,96 @@
 {
-  "day": "2026-12-28",
+  "day": "2026-12-31",
   "edition": "tr",
   "items": [
     {
       "category": "Ekonomi",
-      "headline": "TCMB analizine göre Türkiye yapay zekâ ihracatındaki artıştan yararlanamıyor",
-      "summary": "TCMB’nin Merkezin Güncesi blogunda yayımlanan analiz, yapay zekâyla ilişkili ürünlerin dünya ticaretindeki ağırlığının arttığını belirtiyor.",
-      "sources": 3
+      "headline": "Olpak, Türkiye’nin Made in EU düzenlemesine alınmasını istedi",
+      "summary": "DEİK Başkanı Nail Olpak, Türkiye’nin Made in EU düzenlemesi kapsamına müzakereler yoluyla alınmasını öncelikli hedef olarak açıkladı.",
+      "sources": 4
     },
     {
-      "category": "Ekonomi",
-      "headline": "Akkuyu'da ilk elektriğin 2027 baharında şebekeye verilmesi bekleniyor",
-      "summary": "Rosatom Genel Müdürü Aleksey Likhachev, Mersin'deki Akkuyu Nükleer Güç Santrali'nde üretilecek ilk elektriğin Türkiye'nin elektrik şebekesine mart sonu ile nisan başı arasında verilmesini beklediklerini söyledi.",
-      "sources": 3
-    },
-    {
-      "category": "Ekonomi",
-      "headline": "Küresel birleşme ve satın almalar 5,61 trilyon dolara ulaştı",
-      "summary": "Küresel birleşme ve satın alma işlemlerinin toplam değeri bu yıl yüzde 9 artarak 5,61 trilyon dolara çıktı.",
+      "category": "Gündem",
+      "headline": "Adalet Bakanlığı 1000 hakim ve savcı yardımcısı alacak",
+      "summary": "Adalet Bakanı Akın Gürlek, 1000 hakim ve savcı yardımcısı alımına ilişkin sınav ilanının yayımlandığını açıkladı.",
       "sources": 3
     },
     {
       "category": "Teknoloji",
-      "headline": "Galaxy S27 Ultra’nın 5 renk seçeneği sızdı",
-      "summary": "Samsung Galaxy S27 Ultra’nın renk seçenekleri gündeme geldi.",
+      "headline": "Galaxy S27 serisinin tanıtımı 17 Şubat 2027’de yapılabilir",
+      "summary": "Samsung’un Galaxy S27 serisini 17 Şubat 2027’deki Galaxy Unpacked etkinliğinde tanıtacağı öne sürüldü.",
+      "sources": 3
+    },
+    {
+      "category": "Ekonomi",
+      "headline": "Türkiye, 2027'de enerji üretimini artırmayı planlıyor",
+      "summary": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin enerjide 2026 yılı değerlendirmesini ve 2027 hedeflerini paylaştı.",
+      "sources": 3
+    },
+    {
+      "category": "Ekonomi",
+      "headline": "Türkiye ile Ukrayna arasında serbest ticaret anlaşması yürürlüğe girdi",
+      "summary": "Türkiye ile Ukrayna arasındaki Serbest Ticaret Anlaşması, 1 Ekim itibarıyla yürürlüğe girdi.",
       "sources": 3
     },
     {
       "category": "Gündem",
-      "headline": "Tekin: Ara tatilleri kaldırmak gündemimizde yok",
-      "summary": "Milli Eğitim Bakanı Yusuf Tekin, ara tatillerin kaldırılmasının şu an için gündemde olmadığını söyledi.",
+      "headline": "Şükran Doğan AYM üyeliğine seçildi",
+      "summary": "Danıştay Üyesi Şükran Doğan, Anayasa Mahkemesi üyeliğine seçildi.",
       "sources": 3
     },
     {
-      "category": "Kültür",
-      "headline": "Meşariku'l-Envari'n-Nebeviyye'nin tıpkıbasımı tanıtıldı",
-      "summary": "Okçular Vakfı ile Türkiye Yazma Eserler Kurumu Başkanlığı, Meşariku'l-Envari'n-Nebeviyye adlı eserin tıpkıbasımını tanıttı.",
-      "sources": 2
-    },
-    {
       "category": "Teknoloji",
-      "headline": "İkinci el otomobilde Tesla Model Y yükseldi, Skoda Superb geriledi",
-      "summary": "Türkiye’de 2026 yılı verilerine göre ikinci el otomobillerin medyan satış fiyatı 1 milyon 499 bin TL’ye ulaştı.",
+      "headline": "Huawei Nova 17, 12.100 mAh bataryayla geliyor",
+      "summary": "Huawei’nin yeni Nova telefonunda 12. 100 mAh kapasiteli batarya bulunacak.",
       "sources": 2
     },
     {
       "category": "Spor",
-      "headline": "Türkiye Kupası'nda son 16 turu 12 Ocak'ta başlayacak",
-      "summary": "Ziraat Türkiye Kupası'nda son 16 turu maçlarının programı açıklandı.",
-      "sources": 2
-    },
-    {
-      "category": "Gündem",
-      "headline": "Göktaş, çocukları dijital risklerden koruma hedefini vurguladı",
-      "summary": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, çocukların dijital dünyadan uzaklaştırılmasını değil, bu dünyanın imkanlarından güvenle yararlanmasını hedeflediklerini söyledi.",
-      "sources": 2
-    },
-    {
-      "category": "Teknoloji",
-      "headline": "SK hynix, HBM4E belleklerinin seri üretimine başladı",
-      "summary": "Güney Koreli çip üreticisi SK hynix, yeni nesil HBM4E belleklerinin seri üretimine geçti.",
-      "sources": 2
-    },
-    {
-      "category": "Gündem",
-      "headline": "Hudut birlikleri Van’da eksi 20 derecede görev yapıyor",
-      "summary": "Van’da, Türkiye-İran sınırındaki Kurudere Hudut Karakolu’nda görev yapan askerler, sıcaklığın eksi 20 dereceye kadar düştüğü bölgede nöbet tutuyor.",
+      "headline": "Geleneksel Türk okçuluğunda lisanslı sporcu sayısı yaklaşık 40 bine ulaştı",
+      "summary": "Türkiye Geleneksel Türk Okçuluk Federasyonu Başkanı Cengiz Toksöz, geleneksel Türk okçuluğunun her yıl gelişimini sürdürdüğünü açıkladı.",
       "sources": 2
     },
     {
       "category": "Magazin",
-      "headline": "Halil Ergün, Ali Rıza karakterinin sokaktaki etkisini anlattı",
-      "summary": "Halil Ergün, “Yaprak Dökümü” dizisinde canlandırdığı Ali Rıza karakteri nedeniyle sokakta yürümekte zorlandığını söyledi.",
-      "sources": 2
-    },
-    {
-      "category": "Kültür",
-      "headline": "2026'da müzelere 11 bin 300 eser kazandırıldı",
-      "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, Türkiye genelinde 2026'da 795 arkeolojik kazı ve araştırma yürütüldüğünü açıkladı.",
+      "headline": "Hande Erçel, 2026'ya esprili bir paylaşımla veda etti",
+      "summary": "Oyuncu Hande Erçel, sosyal medya hesabından yaptığı paylaşımla 2026'ya veda etti.",
       "sources": 2
     },
     {
       "category": "Bilim",
-      "headline": "Mıknatıslar belirli metalleri uzaktan çekebilir",
-      "summary": "Mıknatıslar, belirli metalleri temas etmeden çekebilir. Her mıknatısın kuzey ve güney olarak adlandırılan 2 kutbu vardır.",
-      "sources": 1
+      "headline": "BiGG Yatırım Programı'nda 103 girişimciye Mükemmeliyet Mührü verildi",
+      "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, TÜBİTAK BiGG Yatırım Programı'nın 2026 yılı ikinci çağrısının sonucunu açıkladı.",
+      "sources": 2
     },
     {
-      "category": "Spor",
-      "headline": "Yomif Kejelcha maratonda 2 saat sınırını geçti",
-      "summary": "Maratonda 2 saatin altında koşmak, sporcuların yıllardır peşinde olduğu bir hedefti.",
-      "sources": 1
+      "category": "Sağlık",
+      "headline": "Sağlık tesisleri 6 göstergeyle 100 puan üzerinden değerlendirilecek",
+      "summary": "Sağlık Bakanlığının hazırladığı yeni yönetmelikle sağlık tesislerinin değerlendirilmesinde risk odaklı modele geçiliyor.",
+      "sources": 2
+    },
+    {
+      "category": "Magazin",
+      "headline": "Neymar beşinci kez baba oldu",
+      "summary": "Brezilyalı futbol yıldızı Neymar, beşinci kez baba oldu. Sevgilisi Bruna Biancardi ile üçüncü ortak çocuklarını kucaklarına alan Neymar’ın kızına Mariah adı verildi.",
+      "sources": 2
+    },
+    {
+      "category": "Magazin",
+      "headline": "Fahriye Evcen’in aile pozu sosyal medyada gündem oldu",
+      "summary": "Oyuncu Fahriye Evcen, eşi Burak Özçivit ve çocuklarıyla birlikte bir aile pozu paylaştı.",
+      "sources": 2
+    },
+    {
+      "category": "Gündem",
+      "headline": "KAAN P1 ikinci uçuşunu yaptı",
+      "summary": "Türkiye’nin milli muharip uçağı KAAN’ın P1 prototipi ikinci uçuşunu gerçekleştirdi.",
+      "sources": 2
+    },
+    {
+      "category": "Teknoloji",
+      "headline": "iOS 28 için 3 yenilik iddiası gündemde",
+      "summary": "iOS 28 ile iPhone’lara 3 yenilik gelebileceği konuşuluyor. Haziranda tanıtılması beklenen sürümde yeni bir çoklu görev sistemi, yenilenmiş bildirimler ve kendi başına iş yapabilen Siri bulunabileceği öne sürülüyor.",
+      "sources": 2
     }
   ]
 }
