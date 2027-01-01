@@ -1,95 +1,95 @@
 {
-  "day": "2026-12-31",
+  "day": "2027-01-01",
   "edition": "es",
   "items": [
     {
       "category": "Cultura",
-      "headline": "La bola negra ya es la segunda película española más taquillera de la historia",
-      "summary": "La bola negra, dirigida por Javier Calvo y Javier Ambrossi, ha superado a Lo imposible y ocupa el segundo puesto entre las películas españolas más taquilleras en España.",
+      "headline": "‘La bola negra’ supera a ‘Lo imposible’ en taquilla",
+      "summary": "La bola negra ha superado a Lo imposible y ocupa ya el segundo puesto entre las películas españolas más taquilleras de la historia en España.",
       "sources": 3
+    },
+    {
+      "category": "Gente",
+      "headline": "Javier Calvo reúne en Nochevieja a Blanca Romero, Úrsula Corberó y Massiel",
+      "summary": "Javier Calvo organizó una reunión de Nochevieja en un local de Madrid, con muchos amigos.",
+      "sources": 2
+    },
+    {
+      "category": "Deportes",
+      "headline": "Marcos Alonso genera polémica con un mensaje de Año Nuevo",
+      "summary": "Marcos Alonso ha empezado 2027 entre críticas tras publicar en Instagram un mensaje para despedir el año y dar la bienvenida al nuevo.",
+      "sources": 2
+    },
+    {
+      "category": "Nacional",
+      "headline": "Vera es la primera bebé nacida en España en 2027",
+      "summary": "Vera nació a las 00. 00 horas del 1 de enero y se convirtió en la primera bebé de 2027 en España.",
+      "sources": 2
     },
     {
       "category": "Salud",
       "headline": "Sanidad alerta del riesgo de sobrecalentamiento en algunos modelos de gafas Meta",
-      "summary": "Sanidad ha alertado del riesgo de lesiones en la piel y sobrecalentamiento asociado a algunos modelos de gafas inteligentes Meta.",
+      "summary": "Sanidad ha alertado del riesgo de lesiones en la piel y sobrecalentamiento en algunos modelos de gafas inteligentes Meta.",
       "sources": 2
     },
     {
       "category": "Economía",
-      "headline": "Los peajes de varias autopistas subirán en 2027",
+      "headline": "Los peajes de varias autopistas subirán en 2027 entre un 4,54% y un 5,67%",
       "summary": "Los peajes de varias autopistas subirán el 1 de enero de 2027.",
       "sources": 2
     },
     {
-      "category": "Salud",
-      "headline": "Consumo amplía a 20 marcas la alerta por semillas tóxicas en sazonadores",
-      "summary": "Consumo ha ampliado la alerta por la presencia de semillas tóxicas en sazonadores con pimientas, que afecta ya a 20 marcas.",
-      "sources": 2
-    },
-    {
-      "category": "Deportes",
-      "headline": "Hallan sin vida a Diógenes Vinicius, portero del Santos",
-      "summary": "Diógenes Vinicius, portero del Santos y compañero de Neymar, ha sido encontrado sin vida tras un accidente náutico.",
-      "sources": 2
-    },
-    {
-      "category": "Deportes",
-      "headline": "Chicote aclara sus contratos mientras Atresmedia sortea 100.000 euros en las Campanadas",
-      "summary": "Alberto Chicote ha desmentido los rumores sobre una supuesta diferencia salarial con Cristina Pedroche por presentar las Campanadas.",
+      "category": "Gente",
+      "headline": "La viuda de Diógenes Vinícius habla tras el naufragio en el que murió su hijo",
+      "summary": "Dos días después del naufragio en el que murieron el portero Diógenes Vinícius, su hijo de 11 meses, su madre y la niñera del bebé, su mujer ha publicado un comunicado.",
       "sources": 2
     },
     {
       "category": "Economía",
-      "headline": "El empleo público alcanza los 3,7 millones de personas en el tercer trimestre",
-      "summary": "El sector público tenía 3. 733.",
-      "sources": 2
-    },
-    {
-      "category": "Gente",
-      "headline": "Lara Álvarez y Francisco Cacho rompen su relación",
-      "summary": "Lara Álvarez y Francisco Cacho han roto su relación. La presentadora y el meteorólogo habían llamado la atención como pareja sorpresa del otoño, pero la ruptura llega en invierno.",
-      "sources": 2
-    },
-    {
-      "category": "Cultura",
-      "headline": "Muere Carlos Robles a los 46 años tras caer de un tejado en Toledo",
-      "summary": "Carlos Robles, actor y especialista de acción, ha muerto a los 46 años tras caer del tejado de una nave industrial en Toledo.",
+      "headline": "El SMI sube un 5,3% en 2027, hasta 1.286 euros mensuales",
+      "summary": "El Salario Mínimo Interprofesional sube un 5,3% desde el 1 de enero de 2027, hasta los 1.",
       "sources": 2
     },
     {
       "category": "Deportes",
-      "headline": "Cristina Pedroche y la evolución de sus vestidos de Nochevieja",
-      "summary": "Cristina Pedroche presenta las campanadas desde 2014 y sus vestidos se han convertido en uno de los grandes focos de la Nochevieja en España.",
-      "sources": 2
-    },
-    {
-      "category": "Política",
-      "headline": "Qué supermercados abren en Granada el 1 de enero",
-      "summary": "El 1 de enero, la mayoría de los comercios de Granada permanecerá cerrada por ser festivo.",
+      "headline": "Endrick será operado y estará de baja entre 3 y 5 meses",
+      "summary": "Endrick estará entre 3 y 5 meses de baja por una fractura en la base del primer metatarso del pie izquierdo.",
       "sources": 2
     },
     {
       "category": "Internacional",
-      "headline": "Netanyahu sigue en la residencia oficial destinada a Eisenkot",
-      "summary": "Gadi Eisenkot, líder de la oposición israelí, vive en una vivienda provisional mientras Benjamin Netanyahu permanece en la residencia oficial de Jerusalén.",
+      "headline": "Reino Unido retira provisionalmente a su personal de Irán",
+      "summary": "Reino Unido ha retirado provisionalmente a su personal de Irán por la situación de seguridad.",
+      "sources": 2
+    },
+    {
+      "category": "Deportes",
+      "headline": "Ducati entendió la retirada de Marc Márquez",
+      "summary": "El jefe del equipo oficial de Ducati ha dicho que entendieron la decisión de Marc Márquez de retirarse.",
+      "sources": 2
+    },
+    {
+      "category": "Economía",
+      "headline": "El calendario laboral de 2027 tendrá 9 festivos comunes en toda España",
+      "summary": "El calendario laboral de 2027 tendrá 9 festivos comunes en toda España y varios fines de semana largos.",
+      "sources": 2
+    },
+    {
+      "category": "Cultura",
+      "headline": "Muere Carlos Robles, actor y especialista de acción, tras caer de un tejado en Toledo",
+      "summary": "Carlos Robles, actor y especialista de acción, ha muerto a los 46 años tras caer del tejado de una nave industrial en Toledo.",
+      "sources": 2
+    },
+    {
+      "category": "Internacional",
+      "headline": "Grecia prohíbe las cuentas en redes sociales a menores de 15 años",
+      "summary": "Desde el 1 de enero, Grecia prohíbe las cuentas en redes sociales a menores de 15 años.",
       "sources": 2
     },
     {
       "category": "Política",
-      "headline": "Daniel Fontanals cifra en 3.500 o 4.000 euros los ingresos con una jornada normal",
-      "summary": "Daniel Fontanals, detective privado, calcula que con una jornada normal se pueden ingresar entre 3.",
-      "sources": 1
-    },
-    {
-      "category": "Ciencia",
-      "headline": "Sanidad pide evitar alimentos de la alerta aunque se cocinen",
-      "summary": "El Ministerio de Sanidad y la Agencia Española de Seguridad Alimentaria y Nutrición, AESAN, piden no consumir los alimentos incluidos en una alerta por la posible presencia de semillas de Abrus precatorius.",
-      "sources": 1
-    },
-    {
-      "category": "Ciencia",
-      "headline": "Un campo eléctrico uniformiza una capa clave en módulos de perovskita",
-      "summary": "Un equipo de Nanjing ha aplicado un campo eléctrico mientras extendía una capa de moléculas de pocos nanómetros en la fabricación de módulos de perovskita.",
+      "headline": "Alcaraz comparte un resumen de 2026 con imágenes de Navidad y de su temporada",
+      "summary": "Carlos Alcaraz publicó en Instagram un resumen de 2026 con 16 fotografías.",
       "sources": 1
     }
   ]

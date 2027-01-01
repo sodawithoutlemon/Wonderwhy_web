@@ -1,95 +1,95 @@
 {
-  "day": "2026-12-31",
+  "day": "2027-01-01",
   "edition": "tr",
   "items": [
     {
       "category": "Ekonomi",
-      "headline": "TCMB rezervleri 146,4 milyar dolara yükseldi",
-      "summary": "Türkiye Cumhuriyet Merkez Bankasının toplam rezervleri, 25 Aralık haftasında 3 milyar 182 milyon dolar arttı.",
+      "headline": "Bakanlık, beyaz et arzında kesinti beklemiyor",
+      "summary": "Tarım ve Orman Bakanlığı, Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliği’nin üretimi durdurma girişiminin beyaz et arzını kesintiye uğratmasının beklenmediğini açıkladı.",
       "sources": 4
     },
     {
       "category": "Ekonomi",
-      "headline": "Olpak, Türkiye’nin Made in EU düzenlemesine alınmasını istedi",
-      "summary": "DEİK Başkanı Nail Olpak, Türkiye’nin Made in EU düzenlemesi kapsamına müzakereler yoluyla alınmasını öncelikli hedef olarak açıkladı.",
+      "headline": "Şimşek 2027 önceliklerini açıkladı",
+      "summary": "Hazine ve Maliye Bakanı Mehmet Şimşek, ekonomik kazanımların vatandaşların refahına daha güçlü yansıması için çalışmayı sürdüreceklerini söyledi.",
       "sources": 4
     },
     {
-      "category": "Gündem",
-      "headline": "Adalet Bakanlığı 1000 hakim ve savcı yardımcısı alacak",
-      "summary": "Adalet Bakanı Akın Gürlek, 1000 hakim ve savcı yardımcısı alımına ilişkin sınav ilanının yayımlandığını açıkladı.",
+      "category": "Ekonomi",
+      "headline": "TMO, ocakta hububat satışlarının kapsamını genişletecek",
+      "summary": "Toprak Mahsulleri Ofisi, ocak ayından itibaren hububat satışlarının kapsamını genişletecek.",
       "sources": 3
     },
     {
       "category": "Teknoloji",
-      "headline": "Galaxy S27 serisinin tanıtımı 17 Şubat 2027’de yapılabilir",
-      "summary": "Samsung’un Galaxy S27 serisini 17 Şubat 2027’deki Galaxy Unpacked etkinliğinde tanıtacağı öne sürüldü.",
-      "sources": 3
-    },
-    {
-      "category": "Ekonomi",
-      "headline": "Genel KDV uygulamalarının esasları yeniden düzenlendi",
-      "summary": "Hazine ve Maliye Bakanlığı Gelir İdaresi Başkanlığı, genel katma değer vergisi uygulamalarının esaslarını yeniden düzenledi.",
+      "headline": "PAYDAY 3, Epic Games Store’da ücretsiz erişime açıldı",
+      "summary": "PAYDAY 3, Epic Games Store’da ücretsiz oldu. New York’ta geçen oyun, eşli soygun oynanışına dayanıyor.",
       "sources": 3
     },
     {
       "category": "Gündem",
-      "headline": "Şükran Doğan AYM üyeliğine seçildi",
-      "summary": "Danıştay Üyesi Şükran Doğan, Anayasa Mahkemesi üyeliğine seçildi.",
+      "headline": "Kekova batığı BBC’nin 2026 bilim keşifleri listesinde ilk sırada",
+      "summary": "Antalya’daki Kekova Adası açıklarında bulunan antik gemi batığı, BBC’nin 2026’nın en önemli 7 bilimsel keşfini sıraladığı listenin ilk sırasında yer aldı.",
       "sources": 3
     },
     {
+      "category": "Kültür",
+      "headline": "2026’da sinemalarda en çok izlenen film “2 Aile Arasında” oldu",
+      "summary": "Türkiye’de sinema salonları bu yıl 33 milyondan fazla izleyici ağırladı.",
+      "sources": 2
+    },
+    {
       "category": "Spor",
-      "headline": "Geleneksel Türk okçuluğunda lisanslı sporcu sayısı yaklaşık 40 bine ulaştı",
-      "summary": "Türkiye Geleneksel Türk Okçuluk Federasyonu Başkanı Cengiz Toksöz, geleneksel Türk okçuluğunun her yıl gelişimini sürdürdüğünü açıkladı.",
+      "headline": "2026-2027 sezonunda ara transfer dönemi başladı",
+      "summary": "Futbolda 2026-2027 sezonunun ikinci transfer ve tescil dönemi başladı.",
       "sources": 2
     },
     {
       "category": "Magazin",
-      "headline": "Hande Erçel, 2026'ya esprili bir paylaşımla veda etti",
-      "summary": "Oyuncu Hande Erçel, sosyal medya hesabından yaptığı paylaşımla 2026'ya veda etti.",
+      "headline": "İsmail Yüksek baba olmaya hazırlanıyor",
+      "summary": "Fenerbahçe'nin milli futbolcusu İsmail Yüksek, 2027'ye eşi Esen Matraş ile bebek beklediklerini duyurarak girdi.",
       "sources": 2
     },
     {
-      "category": "Teknoloji",
-      "headline": "Epic Games Store’da yılbaşı ücretsiz oyunu erişime açıldı",
-      "summary": "Epic Games Store, yılbaşı dönemindeki ücretsiz oyun kampanyasını sürdürüyor.",
+      "category": "Kültür",
+      "headline": "2027 için TV ve kurgu dışı kitap önerileri",
+      "summary": "2027 için hazırlanan kültür önizlemelerinde hem televizyon dizileri hem de kurgu dışı kitaplar öne çıkıyor.",
       "sources": 2
     },
     {
       "category": "Bilim",
-      "headline": "BiGG Yatırım Programı'nda 103 girişimciye Mükemmeliyet Mührü verildi",
-      "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, TÜBİTAK BiGG Yatırım Programı'nın 2026 yılı ikinci çağrısının sonucunu açıkladı.",
-      "sources": 2
-    },
-    {
-      "category": "Teknoloji",
-      "headline": "2027'de yurt dışı çıkış harcı 1.590 TL oldu",
-      "summary": "2027'de uygulanacak yeni vergi ve harç tarifesi Resmi Gazete'de yayımlandı.",
-      "sources": 2
-    },
-    {
-      "category": "Sağlık",
-      "headline": "Sağlık tesisleri 6 göstergeyle 100 puan üzerinden değerlendirilecek",
-      "summary": "Sağlık Bakanlığının hazırladığı yeni yönetmelikle sağlık tesislerinin değerlendirilmesinde risk odaklı modele geçiliyor.",
+      "headline": "BiGG Yatırım Programı’nda 103 girişimciye Mükemmeliyet Mührü verildi",
+      "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, TÜBİTAK BiGG Yatırım Programı’nın 2026 yılı 2.",
       "sources": 2
     },
     {
       "category": "Magazin",
-      "headline": "Neymar beşinci kez baba oldu",
-      "summary": "Brezilyalı futbol yıldızı Neymar, beşinci kez baba oldu. Sevgilisi Bruna Biancardi ile üçüncü ortak çocuklarını kucaklarına alan Neymar’ın kızına Mariah adı verildi.",
+      "headline": "Survivor 2027 ve Kanlı Nigar Müzikali’nde sunucu ve oyuncu değişikliği",
+      "summary": "Survivor 2027’nin yayın tarihindeki değişikliğin ardından sunucu koltuğunda da yenilik olacak.",
       "sources": 2
     },
     {
       "category": "Gündem",
-      "headline": "Gabar’da günlük petrol üretimi 86 bin 600 varili aştı",
-      "summary": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar’daki günlük petrol üretiminin 86 bin 600 varili aştığını açıkladı.",
+      "headline": "Erdoğan, cuma namazını Rize Sahil Camii’nde kıldı",
+      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, memleketi Rize’ye gitti.",
+      "sources": 2
+    },
+    {
+      "category": "Teknoloji",
+      "headline": "2027’de yurt dışı çıkış harcı 1.590 TL oldu",
+      "summary": "2027’de yurt dışına çıkış harcı 1. 250 TL’den 1.",
       "sources": 2
     },
     {
       "category": "Magazin",
-      "headline": "Fahriye Evcen’in aile pozu sosyal medyada gündem oldu",
-      "summary": "Oyuncu Fahriye Evcen, eşi Burak Özçivit ve çocuklarıyla birlikte bir aile pozu paylaştı.",
+      "headline": "Yıldız Çağrı Atiksoy ve Berk Oktay 2027'yi Dubai'de karşıladı",
+      "summary": "Oyuncu Berk Oktay ve Yıldız Çağrı Atiksoy, 2027'ye Dubai'de girdi.",
+      "sources": 2
+    },
+    {
+      "category": "Gündem",
+      "headline": "2027'nin ilk bebekleri Türkiye'nin farklı illerinde doğdu",
+      "summary": "2027'nin ilk dakikalarında Türkiye'nin farklı illerindeki hastanelerde yeni yılın ilk bebekleri dünyaya geldi.",
       "sources": 2
     }
   ]
